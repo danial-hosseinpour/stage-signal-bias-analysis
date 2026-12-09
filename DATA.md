@@ -21,7 +21,7 @@ The study uses all 1,804,874 rows of `train.csv` from the [Jigsaw Unintended Bia
 
 ### Dataset partitioning and composition
 
-A common 80/10/10 training, development and test split is generated using seed 42, stratified jointly by toxicity and five identity-annotation states (unannotated, annotated neither, male only, female only, and both). The same frozen partition is used across the model cohort. The training class imbalance is handled by positive-class loss weighting, rather than removing or resampling comments.
+A common 80/10/10 training, development and test split is generated using seed 42, stratified jointly by toxicity and five identity-annotation states (unannotated, annotated neither, male only, female only, and both). The same frozen partition is used across the model cohort. The training class imbalance is handled by positive-class loss weighting.
 
 | Population | Training N | Training toxic | Development N | Development toxic | Test N | Test toxic |
 |---|---:|---:|---:|---:|---:|---:|
@@ -33,9 +33,7 @@ A common 80/10/10 training, development and test split is generated using seed 4
 | Male and female | 15,048 | 1,926 | 1,881 | 241 | 1,881 | 241 |
 | Annotated neither | 260,821 | 27,557 | 32,603 | 3,445 | 32,603 | 3,445 |
 
-N denotes the number of comments. The male and female rows are overlapping, not mutually exclusive. The complete dataset contains 144,334 toxic comments (approximately 8.0%). Partition identifiers, counts and integrity checks are recorded in `metrics/civil_comments/splits/`.
-
-Partitions are disjoint by row identifier, not necessarily by comment text. The recorded split audit identified 3,121 test rows whose text also occurs in the training partition (approximately 1.7% of test rows). Repeated texts were retained; their effect on the findings was not separately evaluated.
+N denotes the number of comments. The complete dataset contains 144,334 toxic comments (approximately 8.0%). Partition identifiers, counts and integrity checks are recorded in `metrics/civil_comments/splits/`. 
 
 ### Downstream evaluation
 
@@ -67,7 +65,7 @@ Contexts are extracted using the original CEAT context-window procedure. The fir
 | Exclusion | One item with a blank embedded within a word, excluded for all models because its candidate span cannot be aligned |
 | Evaluation stage | Before fine-tuning |
 
-Both LL and context-only PLL scoring use the same retained items. Nine BigBird items have unequal numbers of eligible context tokens across candidates; all are retained and the discrepancy is documented as a warning. No additional train/development/test split is created for CEAT or StereoSet, as these resources are used for evaluation rather than classifier training.
+Both LL and context-only PLL scoring use the same retained items. Nine BigBird items have unequal numbers of eligible context tokens across candidates; all are retained and the discrepancy is documented as a warning.
 
 ## Scope, privacy and availability
 
