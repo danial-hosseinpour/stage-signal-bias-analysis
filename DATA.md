@@ -10,8 +10,6 @@ This study uses existing datasets and benchmark resources. No new human annotati
 | CEAT | English-language stimuli and naturally occurring Reddit contexts from the original CEAT pool (2014, as documented by the original authors) | Gender associations with career/family, mathematics/arts and science/arts | Embedding-based evaluation before and after fine-tuning |
 | StereoSet | English-language contextual sentence-completion items | Intrasentence gender subset; stereotypical, anti-stereotypical and unrelated candidates | Probability-based evaluation before fine-tuning |
 
-The language descriptions refer to the source resources and the intended evaluation language; no additional language-identification screening was performed or is documented in the experimental records. The study does not establish the demographic characteristics of the comment authors or original annotators.
-
 ## Civil Comments
 
 The study uses all 1,804,874 rows of `train.csv` from the [Jigsaw Unintended Bias in Toxicity Classification competition](https://www.kaggle.com/competitions/jigsaw-unintended-bias-in-toxicity-classification/data). The competition's separate test files are not used.
