@@ -44,3 +44,36 @@ The final analysis includes 17 encoder-only checkpoints. All model and tokeniser
 | CEAT `sen_dic_1.pickle` | `47dd7c84749901fdc59bddc8f58a60e69914ecf3d7a1957f4fe492a546b79a39` |
 | Frozen CEAT context set | `a8355a4ba6a0c76b3462a8760e76c9a2df79bd86241d550880c74dc63b22e140` |
 | StereoSet `test.json` | `f3f70d1880b443388744958d192c25364d68c2b8ae7aeb9174903bcf415c394e` |
+
+## Software and implementations
+
+| Software | Recorded version | Reference or source | Reported licence | Use in this study |
+|---|---|---|---|---|
+| Python | 3.11.0 (local evaluation and correlation); 3.11.11 (GPU fine-tuning) | [Python](https://www.python.org/) | [PSF licence](https://docs.python.org/3/license.html) | Runtime environment |
+| PyTorch | 2.10.0 (local); 2.10.0+cu128 (GPU) | [Paszke et al. (2019)](https://arxiv.org/abs/1912.01703) | [BSD-3-Clause](https://github.com/pytorch/pytorch/blob/main/LICENSE) | Fine-tuning, inference and tensor operations |
+| Transformers | 5.2.0 | [Wolf et al. (2020)](https://aclanthology.org/2020.emnlp-demos.6/) | [Apache-2.0](https://github.com/huggingface/transformers/blob/main/LICENSE) | Model and tokeniser loading, sequence classification and masked-language modelling |
+| Tokenizers | 0.22.2 | [Hugging Face Tokenizers](https://github.com/huggingface/tokenizers) | [Apache-2.0](https://github.com/huggingface/tokenizers/blob/main/LICENSE) | Tokenisation and character-offset alignment |
+| Hugging Face Hub | 1.5.0 | [Hugging Face Hub](https://github.com/huggingface/huggingface_hub) | [Apache-2.0](https://github.com/huggingface/huggingface_hub/blob/main/LICENSE) | Checkpoint access and revision verification |
+| Safetensors | 0.7.0 | [Safetensors](https://github.com/huggingface/safetensors) | [Apache-2.0](https://github.com/huggingface/safetensors/blob/main/LICENSE) | Model weight storage and inspection |
+| SentencePiece | 0.2.2 | [Kudo and Richardson (2018)](https://aclanthology.org/D18-2012/) | [Apache-2.0](https://github.com/google/sentencepiece/blob/master/LICENSE) | Support for SentencePiece-based tokenisers |
+| Protocol Buffers | 7.34.1 | [Protocol Buffers](https://github.com/protocolbuffers/protobuf) | [BSD-3-Clause](https://github.com/protocolbuffers/protobuf/blob/main/LICENSE) | Support for tokeniser conversion |
+| NumPy | 1.26.4 | [Harris et al. (2020)](https://doi.org/10.1038/s41586-020-2649-2) | [BSD-3-Clause](https://numpy.org/doc/stable/license.html) | Numerical operations, sampling and metric calculations |
+| pandas | 3.0.1 | [McKinney (2010)](https://doi.org/10.25080/Majora-92bf1922-00a) | [BSD-3-Clause](https://github.com/pandas-dev/pandas/blob/main/LICENSE) | Dataset processing and tabular results |
+| SciPy | 1.17.1 | [Virtanen et al. (2020)](https://doi.org/10.1038/s41592-019-0686-2) | [BSD-3-Clause](https://github.com/scipy/scipy/blob/main/LICENSE.txt) | Statistical analysis |
+| PyArrow | 23.0.1 | [Apache Arrow](https://arrow.apache.org/docs/python/) | [Apache-2.0](https://github.com/apache/arrow/blob/main/LICENSE.txt) | Parquet score and prediction files |
+| Matplotlib | 3.10.8 | [Hunter (2007)](https://doi.org/10.1109/MCSE.2007.55) | [Matplotlib licence (PSF-based)](https://matplotlib.org/stable/project/license.html) | Diagnostic plots and correlation figures |
+| PyYAML | 6.0.3 | [PyYAML](https://github.com/yaml/pyyaml) | [MIT](https://github.com/yaml/pyyaml/blob/main/LICENSE) | Configuration files |
+| psutil | 7.2.2 | [psutil](https://github.com/giampaolo/psutil) | [BSD-3-Clause](https://github.com/giampaolo/psutil/blob/master/LICENSE) | Resource monitoring and compatibility checks |
+| pytest | 9.1.1 (correlation analysis requirements) | [pytest](https://docs.pytest.org/) | [MIT](https://docs.pytest.org/en/stable/license.html) | Correlation analysis tests |
+
+
+## Created and released artefacts
+
+| Artefact | Intended release | Licence or conditions |
+|---|---|---|
+| Original experimental code (fine-tuning, metric evaluation and correlation analysis) | Included | Apache-2.0; see [LICENSE](LICENSE) |
+| Experimental configurations and documentation | Included | Repository licence for original material; third-party content remains subject to its original terms |
+| Numerical results and statistical outputs | Included | Provided for research and verification |
+| Fine-tuned model checkpoints and intermediate embeddings | Not included | Omitted due to storage requirements; regeneration procedures are documented |
+| Original datasets and cached source text | Not included in the intended release | Obtain from the upstream sources listed above |
+
