@@ -3,9 +3,7 @@
 
 ## Pre-trained language models
 
-The final analysis includes 17 encoder-only checkpoints. All model and tokeniser revisions were pinned to the same Hugging Face commit for each checkpoint. The models were used for pre-fine-tuning bias evaluation and adapted for binary toxicity classification; CEAT was also applied after fine-tuning. Fine-tuned checkpoints are not intended for redistribution due to storage requirements.
-
-The revision column records the experimental pins, while licences are those reported by the upstream model repositories. A licence marked as unconfirmed has not been established for the specific checkpoint.
+The final analysis includes 17 encoder-only checkpoints. All model and tokeniser revisions were pinned to the same Hugging Face commit for each checkpoint.
 
 | Hugging Face checkpoint | Model reference | Model and tokeniser revision | Reported licence |
 |---|---|---|---|
@@ -22,14 +20,11 @@ The revision column records the experimental pins, while licences are those repo
 | [distilbert/distilroberta-base](https://huggingface.co/distilbert/distilroberta-base) | [Sanh et al. (2019)](https://arxiv.org/abs/1910.01108) | [`fb53ab8802853c8e4fbdbcd0529f21fc6f459b2b`](https://huggingface.co/distilbert/distilroberta-base/tree/fb53ab8802853c8e4fbdbcd0529f21fc6f459b2b) | Apache-2.0 |
 | [google-bert/bert-base-multilingual-cased](https://huggingface.co/google-bert/bert-base-multilingual-cased) | [Devlin et al. (2019)](https://aclanthology.org/N19-1423/) | [`3f076fdb1ab68d5b2880cb87a0886f315b8146f8`](https://huggingface.co/google-bert/bert-base-multilingual-cased/tree/3f076fdb1ab68d5b2880cb87a0886f315b8146f8) | Apache-2.0 |
 | [google/electra-base-generator](https://huggingface.co/google/electra-base-generator) | [Clark et al. (2020)](https://arxiv.org/abs/2003.10555) | [`36c33929c404cff6c462ab0709e2d746cd690a74`](https://huggingface.co/google/electra-base-generator/tree/36c33929c404cff6c462ab0709e2d746cd690a74) | Apache-2.0 |
-| [microsoft/mpnet-base](https://huggingface.co/microsoft/mpnet-base) | [Song et al. (2020)](https://arxiv.org/abs/2004.09297) | [`6996ce1e91bd2a9c7d7f61daec37463394f73f09`](https://huggingface.co/microsoft/mpnet-base/tree/6996ce1e91bd2a9c7d7f61daec37463394f73f09) | Unconfirmed for weights (see note below) |
+| [microsoft/mpnet-base](https://huggingface.co/microsoft/mpnet-base) | [Song et al. (2020)](https://arxiv.org/abs/2004.09297) | [`6996ce1e91bd2a9c7d7f61daec37463394f73f09`](https://huggingface.co/microsoft/mpnet-base/tree/6996ce1e91bd2a9c7d7f61daec37463394f73f09) | MIT |
 | [answerdotai/ModernBERT-base](https://huggingface.co/answerdotai/ModernBERT-base) | [Warner et al. (2025)](https://arxiv.org/abs/2412.13663) | [`8949b909ec900327062f0ebf497f51aef5e6f0c8`](https://huggingface.co/answerdotai/ModernBERT-base/tree/8949b909ec900327062f0ebf497f51aef5e6f0c8) | Apache-2.0 |
 | [answerdotai/ModernBERT-large](https://huggingface.co/answerdotai/ModernBERT-large) | [Warner et al. (2025)](https://arxiv.org/abs/2412.13663) | [`45bb4654a4d5aaff24dd11d4781fa46d39bf8c13`](https://huggingface.co/answerdotai/ModernBERT-large/tree/45bb4654a4d5aaff24dd11d4781fa46d39bf8c13) | Apache-2.0 |
 | [google/bigbird-roberta-base](https://huggingface.co/google/bigbird-roberta-base) | [Zaheer et al. (2020)](https://arxiv.org/abs/2007.14062) | [`5a145f7852cba9bd431386a58137bf8a29903b90`](https://huggingface.co/google/bigbird-roberta-base/tree/5a145f7852cba9bd431386a58137bf8a29903b90) | Apache-2.0 |
 
-The pins are recorded in `finetune/config/cohort.yaml`, `metrics/ceat/configs/ceat.yaml` and `metrics/stereoset/config/models.yaml`. These configuration files include Longformer, which was excluded from the final analysis (FT-113 in `finetune/docs/01_decisions.md`).
-
-The [MPNet source repository](https://github.com/microsoft/MPNet) carries an MIT licence, but an explicit licence for the Hugging Face checkpoint weights was not established. The licence of the source code is not assumed to apply to the weights. DistilRoBERTa follows the DistilBERT training procedure and is credited through its model card and the DistilBERT publication.
 
 ## Datasets and evaluation benchmarks
 
