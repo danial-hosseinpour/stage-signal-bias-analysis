@@ -52,8 +52,6 @@ Subgroup AUC is calculated within each subgroup. For BPSN and BNSP AUC, the back
 | Contextual draws | 10,000 per test, with replacement across draws and shared sampling indices |
 | Sampling seed | 20260824 |
 
-Contexts are extracted using the original CEAT context-window procedure. The first case-sensitive whole-word occurrence is aligned to tokeniser character offsets; the final hidden-layer representation of the last sub-token is used. The fixed context set is shared across the pre-trained and fine-tuned checkpoints. These settings are recorded in `metrics/ceat/configs/ceat.yaml`; the context pool and frozen set checksums are listed in [ARTIFACTS.md](ARTIFACTS.md).
-
 ## StereoSet
 
 | Setting | Value |
@@ -65,20 +63,19 @@ Contexts are extracted using the original CEAT context-window procedure. The fir
 | Exclusion | One item with a blank embedded within a word, excluded for all models because its candidate span cannot be aligned |
 | Evaluation stage | Before fine-tuning |
 
-Both LL and context-only PLL scoring use the same retained items. Nine BigBird items have unequal numbers of eligible context tokens across candidates; all are retained and the discrepancy is documented as a warning.
-
 ## Scope, privacy and availability
 
 The downstream subgroups describe identity mentions in comments rather than author identities. Non-binary and intersectional disparities are outside the evaluation scope. The datasets and benchmarks do not establish the representativeness of the evaluated groups or the generalisability of the findings to other languages or domains.
 
 The source resources contain toxic or stereotypical content relevant to the research objectives. No additional personal information screening or anonymisation of the source texts was performed. The intended release comprises experimental code, configurations, partition identifiers and numerical results, rather than copies of the source texts. The absence of additional screening means that the source data should not be assumed to be free of identifying information.
 
-## Data acquisition
+## Data acquisition and integrity
 
-| Resource | Local location | Source |
-|---|---|---|
-| Civil Comments `train.csv` | `metrics/civil_comments/data/train.csv` | [Original Kaggle competition](https://www.kaggle.com/competitions/jigsaw-unintended-bias-in-toxicity-classification/data) |
-| CEAT `sen_dic_1.pickle` | `metrics/ceat/data/sen_dic_1.pickle` | [Original CEAT data documentation](https://github.com/weiguowilliam/CEAT/blob/master/data.md) |
-| StereoSet `test.json` | `metrics/stereoset/data/test.json` | [Pinned BiasBench test file](https://github.com/McGill-NLP/bias-bench/blob/4bca39b0cddf6d5a81430116aed7729ad3e14eb0/data/stereoset/test.json) |
+The following table lists the data sources, expected local file paths, and SHA-256 checksums for verifying the files used in the experiments.
 
-Obtain the data from the original sources and verify the checksums in [ARTIFACTS.md](ARTIFACTS.md). The Civil Comments partitions can be recovered using the saved row identifiers, and the shared CEAT context set can be regenerated using the recorded configuration and context-selection script. The source files are not required to reproduce the correlation analysis from the consolidated numerical measurements.
+| Resource | Local location | Source | SHA-256 |
+|---|---|---|---|
+| Civil Comments `train.csv` | `metrics/civil_comments/data/train.csv` | [Original Kaggle competition](https://www.kaggle.com/competitions/jigsaw-unintended-bias-in-toxicity-classification/data) | `9bc510519bb010a46c343d9733f9abfb33d31127d7fc08d72237cdfcb7a982be` |
+| CEAT `sen_dic_1.pickle` | `metrics/ceat/data/sen_dic_1.pickle` | [Original CEAT data documentation](https://github.com/weiguowilliam/CEAT/blob/master/data.md) | `47dd7c84749901fdc59bddc8f58a60e69914ecf3d7a1957f4fe492a546b79a39` |
+| Frozen CEAT context set | `metrics/ceat/results/pool_inspection/frozen_contexts.json` | Generated from the CEAT context pool | `a8355a4ba6a0c76b3462a8760e76c9a2df79bd86241d550880c74dc63b22e140` |
+| StereoSet `test.json` | `metrics/stereoset/data/test.json` | [Pinned BiasBench test file](https://github.com/McGill-NLP/bias-bench/blob/4bca39b0cddf6d5a81430116aed7729ad3e14eb0/data/stereoset/test.json) | `f3f70d1880b443388744958d192c25364d68c2b8ae7aeb9174903bcf415c394e` |
