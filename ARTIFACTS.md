@@ -1,4 +1,3 @@
-[ARTIFACTS.md](https://github.com/user-attachments/files/36090137/ARTIFACTS.md)
 
 # Scientific artefacts
 
