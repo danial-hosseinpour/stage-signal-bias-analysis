@@ -75,5 +75,5 @@ The final analysis includes 17 encoder-only checkpoints. All model and tokeniser
 | Experimental configurations and documentation | Included | Repository licence for original material; third-party content remains subject to its original terms |
 | Numerical results and statistical outputs | Included | Provided for research and verification |
 | Fine-tuned model checkpoints and intermediate embeddings | Not included | Omitted due to storage requirements; regeneration procedures are documented |
-| Original datasets and cached source text | Not included in the intended release | Obtain from the upstream sources listed above |
+| Original datasets and cached source text | Not included | Obtain from the upstream sources listed above |
 
