@@ -44,7 +44,3 @@ The final analysis includes 17 encoder-only checkpoints. All model and tokeniser
 | CEAT `sen_dic_1.pickle` | `47dd7c84749901fdc59bddc8f58a60e69914ecf3d7a1957f4fe492a546b79a39` |
 | Frozen CEAT context set | `a8355a4ba6a0c76b3462a8760e76c9a2df79bd86241d550880c74dc63b22e140` |
 | StereoSet `test.json` | `f3f70d1880b443388744958d192c25364d68c2b8ae7aeb9174903bcf415c394e` |
-
-Source provenance and checksums are recorded in `metrics/civil_comments/splits/split_manifest.json`, `metrics/ceat/reference/PROVENANCE.md`, `metrics/ceat/results/pool_inspection/pool_provenance.json` and `metrics/stereoset/reference/PROVENANCE.md`.
-
-The datasets and benchmarks are used for research on bias evaluation and toxicity classification. Their original licences and access conditions remain applicable; this repository does not grant additional rights over third-party materials. Resources with unresolved redistribution permissions should be obtained from their original sources rather than redistributed with the experimental code.
