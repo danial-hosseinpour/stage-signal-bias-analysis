@@ -36,14 +36,6 @@ The final analysis includes 17 encoder-only checkpoints. All model and tokeniser
 | StereoSet | [Nadeem et al. (2021)](https://aclanthology.org/2021.acl-long.416/) | [Original repository](https://github.com/moinnadeem/StereoSet); `1.0-test`, obtained from BiasBench (see below) | [CC-BY-SA-4.0](https://github.com/moinnadeem/StereoSet/blob/master/LICENSE.md) | Intrasentence gender test subset; 770 retained items across 30 target terms; pre-fine-tuning LL and context-only PLL scoring. |
 | BiasBench | [Meade et al. (2022)](https://aclanthology.org/2022.acl-long.132/) | [BiasBench repository](https://github.com/McGill-NLP/bias-bench); commit `4bca39b0cddf6d5a81430116aed7729ad3e14eb0`; `data/stereoset/test.json` | Explicit licence for repository code not established; StereoSet data licence is listed separately above | Source of the StereoSet test file and reference implementation for StereoSet scoring. |
 
-### Dataset integrity
-
-| File | SHA-256 |
-|---|---|
-| Civil Comments `train.csv` | `9bc510519bb010a46c343d9733f9abfb33d31127d7fc08d72237cdfcb7a982be` |
-| CEAT `sen_dic_1.pickle` | `47dd7c84749901fdc59bddc8f58a60e69914ecf3d7a1957f4fe492a546b79a39` |
-| Frozen CEAT context set | `a8355a4ba6a0c76b3462a8760e76c9a2df79bd86241d550880c74dc63b22e140` |
-| StereoSet `test.json` | `f3f70d1880b443388744958d192c25364d68c2b8ae7aeb9174903bcf415c394e` |
 
 ## Software and implementations
 
