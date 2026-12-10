@@ -1,6 +1,6 @@
 # Data and evaluation benchmarks
 
-This study uses existing datasets and benchmark resources. No new human annotation was conducted. Sources, references, versions, licences and data checksums are listed in [ARTIFACTS.md](ARTIFACTS.md).
+This study uses existing datasets and benchmark resources. No new human annotation was conducted. Sources, references, versions, licences are listed in [ARTIFACTS.md](ARTIFACTS.md).
 
 ## Data characteristics
 
