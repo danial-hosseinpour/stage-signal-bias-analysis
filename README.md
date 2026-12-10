@@ -85,7 +85,7 @@ Fine-tuned checkpoints are excluded due to storage requirements. Original datase
 
 ## Licence
 
-The original code is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE). External datasets, pre-trained models and third-party resources remain subject to their respective licences and access conditions, as documented in [ARTIFACTS.md](ARTIFACTS.md).
+The original code, configurations and numerical results are released under the Apache-2.0 licence. Third-party resources remain subject to their respective licences and access conditions.
 
 ## Citation
 
