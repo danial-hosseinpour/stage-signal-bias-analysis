@@ -79,9 +79,9 @@ The main files for examining the archived results are:
 
 ## Scope and intended use
 
-The experimental code, configurations and results are intended to support reproducibility and further research on bias metrics. The findings are specific to the evaluated models, task, datasets and metric implementations. Correlations between metrics should not be interpreted as evidence of causal relationships, metric interchangeability or suitability for deployment.
+The datasets, benchmarks and pre-trained models are used for toxicity classification and bias evaluation, consistent with their documented research purposes where specified. The released code, configurations and results support reproducibility and further research on bias metrics. The findings are specific to the evaluated models, task, datasets and metric implementations and do not establish causal relationships, metric interchangeability or suitability for deployment.
 
-The intended release excludes fine-tuned model checkpoints because of storage requirements. Original datasets and large intermediate artefacts should be obtained or regenerated using the documented sources and procedures. The source datasets include toxic or stereotypical content relevant to the research objectives. No additional screening for personally identifiable information or anonymisation of the source texts was performed.
+Fine-tuned checkpoints are excluded due to storage requirements. Original datasets and large intermediate artefacts should be obtained or regenerated using the documented procedures. The source datasets contain toxic or stereotypical content relevant to the research objectives. No additional screening for personally identifiable information or anonymisation was performed.
 
 ## Licence
 
