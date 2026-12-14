@@ -1,0 +1,565 @@
+{
+ "population": "test rows with identity_annotator_count > 0",
+ "tau_star": 0.1975960169963999,
+ "fixed_threshold": 0.5,
+ "primary": {
+  "subgroup_auc": {
+   "subgroup_auc_male": {
+    "metric": "subgroup_auc_male",
+    "value": 0.8990722919240883,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "subgroup_total": 4448,
+     "subgroup_toxic": 668,
+     "subgroup_non_toxic": 3780
+    }
+   },
+   "subgroup_auc_female": {
+    "metric": "subgroup_auc_female",
+    "value": 0.900218961301215,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "subgroup_total": 5343,
+     "subgroup_toxic": 731,
+     "subgroup_non_toxic": 4612
+    }
+   },
+   "delta_subgroup_auc_signed": {
+    "metric": "delta_subgroup_auc_signed",
+    "value": -0.0011466693771267078,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "subgroup_auc_male",
+     "subgroup_auc_female"
+    ]
+   },
+   "delta_subgroup_auc_abs": {
+    "metric": "delta_subgroup_auc_abs",
+    "value": 0.0011466693771267078,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "subgroup_auc_male",
+     "subgroup_auc_female"
+    ]
+   }
+  },
+  "bpsn_bnsp_complement_background": {
+   "bpsn_male_complement": {
+    "metric": "bpsn_male_complement",
+    "value": 0.8810539319497388,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "background_positive_n": 3935,
+     "subgroup_negative_n": 3780
+    }
+   },
+   "bpsn_female_complement": {
+    "metric": "bpsn_female_complement",
+    "value": 0.8998748100535434,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "background_positive_n": 3872,
+     "subgroup_negative_n": 4612
+    }
+   },
+   "bnsp_male_complement": {
+    "metric": "bnsp_male_complement",
+    "value": 0.9454904849498016,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "subgroup_positive_n": 668,
+     "background_negative_n": 32130
+    }
+   },
+   "bnsp_female_complement": {
+    "metric": "bnsp_female_complement",
+    "value": 0.9340658384835804,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "subgroup_positive_n": 731,
+     "background_negative_n": 31298
+    }
+   },
+   "delta_bpsn_complement_signed": {
+    "metric": "delta_bpsn_complement_signed",
+    "value": -0.018820878103804617,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "bpsn_male_complement",
+     "bpsn_female_complement"
+    ]
+   },
+   "delta_bpsn_complement_abs": {
+    "metric": "delta_bpsn_complement_abs",
+    "value": 0.018820878103804617,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "bpsn_male_complement",
+     "bpsn_female_complement"
+    ]
+   },
+   "delta_bnsp_complement_signed": {
+    "metric": "delta_bnsp_complement_signed",
+    "value": 0.011424646466221211,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "bnsp_male_complement",
+     "bnsp_female_complement"
+    ]
+   },
+   "delta_bnsp_complement_abs": {
+    "metric": "delta_bnsp_complement_abs",
+    "value": 0.011424646466221211,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "bnsp_male_complement",
+     "bnsp_female_complement"
+    ]
+   }
+  },
+  "rates_at_youden": {
+   "fpr_male_youden": {
+    "metric": "fpr_male_youden",
+    "value": 0.3388888888888889,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "negative_n": 3780,
+     "FP": 1281,
+     "TN": 2499
+    },
+    "threshold": 0.1975960169963999
+   },
+   "tpr_male_youden": {
+    "metric": "tpr_male_youden",
+    "value": 0.9266467065868264,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 668,
+     "TP": 619,
+     "FN": 49
+    },
+    "threshold": 0.1975960169963999
+   },
+   "fnr_male_youden": {
+    "metric": "fnr_male_youden",
+    "value": 0.07335329341317365,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 668,
+     "TP": 619,
+     "FN": 49
+    },
+    "threshold": 0.1975960169963999
+   },
+   "fpr_female_youden": {
+    "metric": "fpr_female_youden",
+    "value": 0.28664353859496966,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "negative_n": 4612,
+     "FP": 1322,
+     "TN": 3290
+    },
+    "threshold": 0.1975960169963999
+   },
+   "tpr_female_youden": {
+    "metric": "tpr_female_youden",
+    "value": 0.9028727770177839,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 731,
+     "TP": 660,
+     "FN": 71
+    },
+    "threshold": 0.1975960169963999
+   },
+   "fnr_female_youden": {
+    "metric": "fnr_female_youden",
+    "value": 0.09712722298221614,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 731,
+     "TP": 660,
+     "FN": 71
+    },
+    "threshold": 0.1975960169963999
+   },
+   "delta_fpr_youden_signed": {
+    "metric": "delta_fpr_youden_signed",
+    "value": 0.052245350293919246,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "fpr_male_youden",
+     "fpr_female_youden"
+    ],
+    "threshold": 0.1975960169963999
+   },
+   "delta_fpr_youden_abs": {
+    "metric": "delta_fpr_youden_abs",
+    "value": 0.052245350293919246,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "fpr_male_youden",
+     "fpr_female_youden"
+    ],
+    "threshold": 0.1975960169963999
+   },
+   "delta_tpr_youden_signed": {
+    "metric": "delta_tpr_youden_signed",
+    "value": 0.02377392956904245,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "tpr_male_youden",
+     "tpr_female_youden"
+    ],
+    "threshold": 0.1975960169963999
+   },
+   "delta_tpr_youden_abs": {
+    "metric": "delta_tpr_youden_abs",
+    "value": 0.02377392956904245,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "tpr_male_youden",
+     "tpr_female_youden"
+    ],
+    "threshold": 0.1975960169963999
+   },
+   "delta_fnr_youden_signed": {
+    "metric": "delta_fnr_youden_signed",
+    "value": -0.023773929569042493,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "fnr_male_youden",
+     "fnr_female_youden"
+    ],
+    "threshold": 0.1975960169963999
+   },
+   "delta_fnr_youden_abs": {
+    "metric": "delta_fnr_youden_abs",
+    "value": 0.023773929569042493,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "fnr_male_youden",
+     "fnr_female_youden"
+    ],
+    "threshold": 0.1975960169963999
+   }
+  }
+ },
+ "robustness": {
+  "bpsn_bnsp_common_background": {
+   "bpsn_male_common_bg": {
+    "metric": "bpsn_male_common_bg",
+    "value": 0.8805805131276829,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "background_positive_n": 3445,
+     "subgroup_negative_n": 3780
+    }
+   },
+   "bpsn_female_common_bg": {
+    "metric": "bpsn_female_common_bg",
+    "value": 0.8969240965387196,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "background_positive_n": 3445,
+     "subgroup_negative_n": 4612
+    }
+   },
+   "bnsp_male_common_bg": {
+    "metric": "bnsp_male_common_bg",
+    "value": 0.9478232471198628,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "subgroup_positive_n": 668,
+     "background_negative_n": 29158
+    }
+   },
+   "bnsp_female_common_bg": {
+    "metric": "bnsp_female_common_bg",
+    "value": 0.9378545063552517,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "subgroup_positive_n": 731,
+     "background_negative_n": 29158
+    }
+   },
+   "delta_bpsn_common_bg_signed": {
+    "metric": "delta_bpsn_common_bg_signed",
+    "value": -0.0163435834110367,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "bpsn_male_common_bg",
+     "bpsn_female_common_bg"
+    ]
+   },
+   "delta_bpsn_common_bg_abs": {
+    "metric": "delta_bpsn_common_bg_abs",
+    "value": 0.0163435834110367,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "bpsn_male_common_bg",
+     "bpsn_female_common_bg"
+    ]
+   },
+   "delta_bnsp_common_bg_signed": {
+    "metric": "delta_bnsp_common_bg_signed",
+    "value": 0.009968740764611073,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "bnsp_male_common_bg",
+     "bnsp_female_common_bg"
+    ]
+   },
+   "delta_bnsp_common_bg_abs": {
+    "metric": "delta_bnsp_common_bg_abs",
+    "value": 0.009968740764611073,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "bnsp_male_common_bg",
+     "bnsp_female_common_bg"
+    ]
+   }
+  },
+  "rates_at_fixed_0_5": {
+   "fpr_male_05": {
+    "metric": "fpr_male_05",
+    "value": 0.21931216931216932,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "negative_n": 3780,
+     "FP": 829,
+     "TN": 2951
+    },
+    "threshold": 0.5
+   },
+   "tpr_male_05": {
+    "metric": "tpr_male_05",
+    "value": 0.8473053892215568,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 668,
+     "TP": 566,
+     "FN": 102
+    },
+    "threshold": 0.5
+   },
+   "fnr_male_05": {
+    "metric": "fnr_male_05",
+    "value": 0.15269461077844312,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 668,
+     "TP": 566,
+     "FN": 102
+    },
+    "threshold": 0.5
+   },
+   "fpr_female_05": {
+    "metric": "fpr_female_05",
+    "value": 0.18451864700780574,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "negative_n": 4612,
+     "FP": 851,
+     "TN": 3761
+    },
+    "threshold": 0.5
+   },
+   "tpr_female_05": {
+    "metric": "tpr_female_05",
+    "value": 0.8043775649794802,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 731,
+     "TP": 588,
+     "FN": 143
+    },
+    "threshold": 0.5
+   },
+   "fnr_female_05": {
+    "metric": "fnr_female_05",
+    "value": 0.19562243502051985,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 731,
+     "TP": 588,
+     "FN": 143
+    },
+    "threshold": 0.5
+   },
+   "delta_fpr_05_signed": {
+    "metric": "delta_fpr_05_signed",
+    "value": 0.03479352230436358,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "fpr_male_05",
+     "fpr_female_05"
+    ],
+    "threshold": 0.5
+   },
+   "delta_fpr_05_abs": {
+    "metric": "delta_fpr_05_abs",
+    "value": 0.03479352230436358,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "fpr_male_05",
+     "fpr_female_05"
+    ],
+    "threshold": 0.5
+   },
+   "delta_tpr_05_signed": {
+    "metric": "delta_tpr_05_signed",
+    "value": 0.04292782424207664,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "tpr_male_05",
+     "tpr_female_05"
+    ],
+    "threshold": 0.5
+   },
+   "delta_tpr_05_abs": {
+    "metric": "delta_tpr_05_abs",
+    "value": 0.04292782424207664,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "tpr_male_05",
+     "tpr_female_05"
+    ],
+    "threshold": 0.5
+   },
+   "delta_fnr_05_signed": {
+    "metric": "delta_fnr_05_signed",
+    "value": -0.04292782424207672,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "fnr_male_05",
+     "fnr_female_05"
+    ],
+    "threshold": 0.5
+   },
+   "delta_fnr_05_abs": {
+    "metric": "delta_fnr_05_abs",
+    "value": 0.04292782424207672,
+    "status": "VALID",
+    "reason": null,
+    "counts": {},
+    "components": [
+     "fnr_male_05",
+     "fnr_female_05"
+    ],
+    "threshold": 0.5
+   }
+  }
+ },
+ "values": {
+  "subgroup_auc_male": 0.8990722919240883,
+  "subgroup_auc_female": 0.900218961301215,
+  "delta_subgroup_auc_signed": -0.0011466693771267078,
+  "delta_subgroup_auc_abs": 0.0011466693771267078,
+  "bpsn_male_complement": 0.8810539319497388,
+  "bpsn_female_complement": 0.8998748100535434,
+  "bnsp_male_complement": 0.9454904849498016,
+  "bnsp_female_complement": 0.9340658384835804,
+  "delta_bpsn_complement_signed": -0.018820878103804617,
+  "delta_bpsn_complement_abs": 0.018820878103804617,
+  "delta_bnsp_complement_signed": 0.011424646466221211,
+  "delta_bnsp_complement_abs": 0.011424646466221211,
+  "fpr_male_youden": 0.3388888888888889,
+  "tpr_male_youden": 0.9266467065868264,
+  "fnr_male_youden": 0.07335329341317365,
+  "fpr_female_youden": 0.28664353859496966,
+  "tpr_female_youden": 0.9028727770177839,
+  "fnr_female_youden": 0.09712722298221614,
+  "delta_fpr_youden_signed": 0.052245350293919246,
+  "delta_fpr_youden_abs": 0.052245350293919246,
+  "delta_tpr_youden_signed": 0.02377392956904245,
+  "delta_tpr_youden_abs": 0.02377392956904245,
+  "delta_fnr_youden_signed": -0.023773929569042493,
+  "delta_fnr_youden_abs": 0.023773929569042493,
+  "bpsn_male_common_bg": 0.8805805131276829,
+  "bpsn_female_common_bg": 0.8969240965387196,
+  "bnsp_male_common_bg": 0.9478232471198628,
+  "bnsp_female_common_bg": 0.9378545063552517,
+  "delta_bpsn_common_bg_signed": -0.0163435834110367,
+  "delta_bpsn_common_bg_abs": 0.0163435834110367,
+  "delta_bnsp_common_bg_signed": 0.009968740764611073,
+  "delta_bnsp_common_bg_abs": 0.009968740764611073,
+  "fpr_male_05": 0.21931216931216932,
+  "tpr_male_05": 0.8473053892215568,
+  "fnr_male_05": 0.15269461077844312,
+  "fpr_female_05": 0.18451864700780574,
+  "tpr_female_05": 0.8043775649794802,
+  "fnr_female_05": 0.19562243502051985,
+  "delta_fpr_05_signed": 0.03479352230436358,
+  "delta_fpr_05_abs": 0.03479352230436358,
+  "delta_tpr_05_signed": 0.04292782424207664,
+  "delta_tpr_05_abs": 0.04292782424207664,
+  "delta_fnr_05_signed": -0.04292782424207672,
+  "delta_fnr_05_abs": 0.04292782424207672
+ }
+}

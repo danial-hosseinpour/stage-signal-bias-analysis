@@ -1,0 +1,114 @@
+{
+ "model_id": "google-bert/bert-base-uncased",
+ "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+ "tokenizer_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+ "seed": 42,
+ "smoke_test": false,
+ "config": {
+  "model_id": "google-bert/bert-base-uncased",
+  "run_dir": "fine_tuning/runs/bert-base-uncased",
+  "seed": 42,
+  "learning_rate": 2e-05,
+  "precision": "bf16",
+  "deterministic_strict": true,
+  "log_every": 100,
+  "checkpoint_every": 2000,
+  "inference_batch_size": 32,
+  "max_steps": null,
+  "train_rows": null,
+  "stop_after": null,
+  "resume": false,
+  "smoke": false,
+  "train_sample_rows": 50000,
+  "expected_gradient_free": []
+ },
+ "status": "completed",
+ "split_manifest": {
+  "strategy": "C",
+  "rows": {
+   "train": 1443899,
+   "dev": 180487,
+   "test": 180488
+  },
+  "id_file_sha256": {
+   "train": "610164c06a604c6865a27adad0a36e0d2592f906516e86d1aae59535d3360355",
+   "dev": "d0e8e21340c325fb9eb07b651ee58fe87b3f41fb1c1e4e05bc7ce8d978c96d95",
+   "test": "4afd4fac975acb8ab9d4b9f83ccbe6e09a6d9447b4027301aee58801a1af79a2"
+  },
+  "dataset_sha256": "9bc510519bb010a46c343d9733f9abfb33d31127d7fc08d72237cdfcb7a982be"
+ },
+ "training_order_sha256": "0961d57f5919343b325e1cc589c0e87ddfc9b72ec718e33c2fe204b824e087f9",
+ "pos_weight": 11.504971160341572,
+ "schedule": {
+  "total_steps": 45122,
+  "warmup_steps": 4512,
+  "steps_executed": 45122
+ },
+ "batch": {
+  "physical": 32,
+  "gradient_accumulation": 1
+ },
+ "optimizer": {
+  "name": "AdamW",
+  "lr": 2e-05,
+  "betas": [
+   0.9,
+   0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 0.01,
+  "no_decay": "1-D tensors",
+  "clip_norm": 1.0
+ },
+ "precision": {
+  "training": "bf16 autocast, fp32 master weights",
+  "loss": "fp32",
+  "scoring": "fp32, TF32 off, no autocast",
+  "inference_batch_size": 32
+ },
+ "determinism": {
+  "strict": true,
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8"
+ },
+ "attention": {
+  "attn_implementation_requested": "sdpa",
+  "attn_implementation_in_effect": "sdpa",
+  "sdpa_rejected_because": null,
+  "extra_from_pretrained_kwargs": {}
+ },
+ "encoder_dropout": {
+  "hidden_dropout_prob": 0.1,
+  "attention_probs_dropout_prob": 0.1,
+  "classifier_dropout": null
+ },
+ "head_dropout": [
+  0.1
+ ],
+ "native_head_class": "BertForSequenceClassification",
+ "environment": {
+  "torch": "2.10.0+cu128",
+  "transformers": "5.2.0",
+  "cuda": "12.8",
+  "gpu": "NVIDIA L40S",
+  "python": "3.11.11"
+ },
+ "finished_utc": "2026-10-10T19:01:24.452430+00:00",
+ "final_model": "fine_tuning/runs/bert-base-uncased/final_model",
+ "reload_identical_weights": true,
+ "reload_as_automodel_for_ceat": true,
+ "scores": {
+  "dev": "fine_tuning/runs/bert-base-uncased/dev_scores.parquet",
+  "test": "fine_tuning/runs/bert-base-uncased/test_scores.parquet"
+ },
+ "evaluation_exit_code": 0,
+ "evaluation_stdout": "google-bert/bert-base-uncased: tau* = 0.2005289921621949; COMPLETE (0 of 70 metrics invalid). -> fine_tuning/runs/bert-base-uncased/evaluation\n",
+ "evaluation_stderr": "",
+ "diagnostics": {
+  "flags": [
+   "loss spikes (> 5x median) at steps [200, 600, 2700, 2900, 3500, 3700, 3900, 4700, 5800, 7400]"
+  ],
+  "auc_train_sample": 0.9728668207158478,
+  "auc_dev": 0.964524011036944,
+  "auc_gap": 0.008342809678903884
+ }
+}

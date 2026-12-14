@@ -1,0 +1,469 @@
+{
+  "google/mobilebert-uncased": {
+    "model_id": "google/mobilebert-uncased",
+    "tokenizer_kwargs": {
+      "do_lower_case": true
+    },
+    "config": {
+      "normalization_type": "no_norm",
+      "hidden_size": 512,
+      "num_hidden_layers": 24,
+      "intra_bottleneck_size": 128,
+      "use_bottleneck": true,
+      "classifier_dropout": null
+    },
+    "verdicts": {
+      "logits_finite": true,
+      "logits_in_sane_range": false,
+      "initial_loss_near_ln2": false,
+      "hidden_states_finite": true,
+      "gradients_finite": true,
+      "gradients_nonzero": true,
+      "optimizer_steps_stable": true,
+      "loss_decreased_over_steps": false,
+      "logits_bounded_during_training": false
+    },
+    "classifier_module": "classifier",
+    "classifier_init": {
+      "weight": {
+        "shape": [
+          1,
+          512
+        ],
+        "min": -0.058835,
+        "max": 0.053007,
+        "mean": 0.001122,
+        "std": 0.017754,
+        "abs_max": 0.058835,
+        "all_finite": true
+      },
+      "bias": {
+        "shape": [
+          1
+        ],
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": null,
+        "abs_max": 0.0,
+        "all_finite": true
+      },
+      "in_features": 512,
+      "out_features": 1,
+      "initializer_range_config": 0.02
+    },
+    "logits": {
+      "shape": [
+        8,
+        1
+      ],
+      "min": -62172.375,
+      "max": 161.5,
+      "mean": -28441.828125,
+      "std": 22094.953125,
+      "abs_max": 62172.375,
+      "all_finite": true
+    },
+    "raw_logits": [
+      -18557.4375,
+      -62172.375,
+      -21783.125,
+      -12483.125,
+      -59065.0625,
+      -19019.125,
+      161.5,
+      -34615.875
+    ],
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "hidden_states_before_classifier": {
+      "num_layers": 25,
+      "final_layer": {
+        "shape": [
+          8,
+          128,
+          512
+        ],
+        "min": -59230592.0,
+        "max": 70723392.0,
+        "mean": 1962.629639,
+        "std": 1513711.375,
+        "abs_max": 70723392.0,
+        "all_finite": true
+      },
+      "embedding_layer": {
+        "shape": [
+          8,
+          128,
+          512
+        ],
+        "min": -3.172348,
+        "max": 9.340293,
+        "mean": 0.00582,
+        "std": 0.262598,
+        "abs_max": 9.340293,
+        "all_finite": true
+      },
+      "per_layer_abs_max": [
+        9.34,
+        20.697,
+        24.67,
+        32.689,
+        36.067,
+        47.698,
+        45.394,
+        50.806,
+        49.143,
+        49.345,
+        38.445,
+        39.67,
+        34.402,
+        28.466,
+        30.053,
+        26.641,
+        31.382,
+        31.972,
+        30.84,
+        30.565,
+        31.098,
+        30.468,
+        31.573,
+        944.265,
+        70723392.0
+      ]
+    },
+    "classifier_input_vector": {
+      "shape": [
+        8,
+        512
+      ],
+      "min": -59230592.0,
+      "max": 70723392.0,
+      "mean": 250949.984375,
+      "std": 17125772.0,
+      "abs_max": 70723392.0,
+      "all_finite": true
+    },
+    "initial_bce_loss": 11767.132812,
+    "initial_bce_loss_finite": true,
+    "initial_loss_vs_ln2": 16976.3842,
+    "gradient_norms": {
+      "global_l2": 88822715.417128,
+      "by_group": {
+        "embeddings": {
+          "num_params": 7,
+          "mean": 73723.198661,
+          "max": 168763.171875
+        },
+        "encoder": {
+          "num_params": 1104,
+          "mean": 26153.841248,
+          "max": 5378807.5
+        },
+        "classifier_head": {
+          "num_params": 2,
+          "mean": 44306320.125,
+          "max": 88612640.0
+        }
+      },
+      "non_finite_params": [],
+      "all_finite": true
+    },
+    "optimizer_steps": [
+      {
+        "step": 1,
+        "lr": 1e-05,
+        "loss": 21493.148438,
+        "loss_finite": true,
+        "logit_abs_max": 83231.4375,
+        "logit_mean": -38954.1875,
+        "grad_norm": 201104512.0,
+        "grad_finite": true
+      },
+      {
+        "step": 2,
+        "lr": 2e-05,
+        "loss": 27253.0625,
+        "loss_finite": true,
+        "logit_abs_max": 120490.5625,
+        "logit_mean": -59162.445312,
+        "grad_norm": 148554320.0,
+        "grad_finite": true
+      },
+      {
+        "step": 3,
+        "lr": 1.33333e-05,
+        "loss": 29789.945312,
+        "loss_finite": true,
+        "logit_abs_max": 234936.625,
+        "logit_mean": 89334.273438,
+        "grad_norm": 151796048.0,
+        "grad_finite": true
+      },
+      {
+        "step": 4,
+        "lr": 6.6667e-06,
+        "loss": 67053.09375,
+        "loss_finite": true,
+        "logit_abs_max": 273766.25,
+        "logit_mean": 161904.40625,
+        "grad_norm": 204447360.0,
+        "grad_finite": true
+      },
+      {
+        "step": 5,
+        "lr": 0.0,
+        "loss": 40096.9375,
+        "loss_finite": true,
+        "logit_abs_max": 159985.4375,
+        "logit_mean": 102207.773438,
+        "grad_norm": 190026448.0,
+        "grad_finite": true
+      }
+    ],
+    "loss_trajectory": [
+      21493.148438,
+      27253.0625,
+      29789.945312,
+      67053.09375,
+      40096.9375
+    ],
+    "loss_decreased": false,
+    "all_steps_finite": true,
+    "max_logit_across_steps": 273766.25,
+    "ready_for_finetuning": false
+  },
+  "google-bert/bert-base-uncased": {
+    "model_id": "google-bert/bert-base-uncased",
+    "tokenizer_kwargs": {},
+    "config": {
+      "hidden_size": 768,
+      "num_hidden_layers": 12,
+      "classifier_dropout": null
+    },
+    "verdicts": {
+      "logits_finite": true,
+      "logits_in_sane_range": true,
+      "initial_loss_near_ln2": true,
+      "hidden_states_finite": true,
+      "gradients_finite": true,
+      "gradients_nonzero": true,
+      "optimizer_steps_stable": true,
+      "loss_decreased_over_steps": true,
+      "logits_bounded_during_training": true
+    },
+    "classifier_module": "classifier",
+    "classifier_init": {
+      "weight": {
+        "shape": [
+          1,
+          768
+        ],
+        "min": -0.054262,
+        "max": 0.058832,
+        "mean": 8.6e-05,
+        "std": 0.019373,
+        "abs_max": 0.058832,
+        "all_finite": true
+      },
+      "bias": {
+        "shape": [
+          1
+        ],
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0,
+        "std": null,
+        "abs_max": 0.0,
+        "all_finite": true
+      },
+      "in_features": 768,
+      "out_features": 1,
+      "initializer_range_config": 0.02
+    },
+    "logits": {
+      "shape": [
+        8,
+        1
+      ],
+      "min": 0.396893,
+      "max": 0.743664,
+      "mean": 0.599438,
+      "std": 0.11808,
+      "abs_max": 0.743664,
+      "all_finite": true
+    },
+    "raw_logits": [
+      0.703508,
+      0.62532,
+      0.743664,
+      0.664227,
+      0.613002,
+      0.458701,
+      0.396893,
+      0.590191
+    ],
+    "probabilities": [
+      0.668965,
+      0.651428,
+      0.677797,
+      0.660209,
+      0.648625,
+      0.612706,
+      0.597941,
+      0.643409
+    ],
+    "hidden_states_before_classifier": {
+      "num_layers": 13,
+      "final_layer": {
+        "shape": [
+          8,
+          128,
+          768
+        ],
+        "min": -9.405387,
+        "max": 4.450169,
+        "mean": -0.008732,
+        "std": 0.41201,
+        "abs_max": 9.405387,
+        "all_finite": true
+      },
+      "embedding_layer": {
+        "shape": [
+          8,
+          128,
+          768
+        ],
+        "min": -11.113616,
+        "max": 4.246268,
+        "mean": -0.057307,
+        "std": 0.449495,
+        "abs_max": 11.113616,
+        "all_finite": true
+      },
+      "per_layer_abs_max": [
+        11.114,
+        9.538,
+        11.127,
+        14.722,
+        12.994,
+        14.3,
+        15.499,
+        15.971,
+        20.463,
+        24.111,
+        25.158,
+        28.094,
+        9.405
+      ]
+    },
+    "classifier_input_vector": {
+      "shape": [
+        8,
+        768
+      ],
+      "min": -1.0,
+      "max": 1.0,
+      "mean": -0.009104,
+      "std": 0.645157,
+      "abs_max": 1.0,
+      "all_finite": true
+    },
+    "initial_bce_loss": 0.726521,
+    "initial_bce_loss_finite": true,
+    "initial_loss_vs_ln2": 1.0481,
+    "gradient_norms": {
+      "global_l2": 3.488994,
+      "by_group": {
+        "embeddings": {
+          "num_params": 5,
+          "mean": 0.267181,
+          "max": 0.508157
+        },
+        "encoder": {
+          "num_params": 194,
+          "mean": 0.112014,
+          "max": 0.927469
+        },
+        "classifier_head": {
+          "num_params": 2,
+          "mean": 1.193445,
+          "max": 2.25271
+        }
+      },
+      "non_finite_params": [],
+      "all_finite": true
+    },
+    "optimizer_steps": [
+      {
+        "step": 1,
+        "lr": 1e-05,
+        "loss": 0.728584,
+        "loss_finite": true,
+        "logit_abs_max": 0.750834,
+        "logit_mean": 0.579142,
+        "grad_norm": 3.764454,
+        "grad_finite": true
+      },
+      {
+        "step": 2,
+        "lr": 2e-05,
+        "loss": 0.684823,
+        "loss_finite": true,
+        "logit_abs_max": 0.847754,
+        "logit_mean": 0.623792,
+        "grad_norm": 3.421199,
+        "grad_finite": true
+      },
+      {
+        "step": 3,
+        "lr": 1.33333e-05,
+        "loss": 0.699655,
+        "loss_finite": true,
+        "logit_abs_max": 0.566706,
+        "logit_mean": 0.465549,
+        "grad_norm": 3.267632,
+        "grad_finite": true
+      },
+      {
+        "step": 4,
+        "lr": 6.6667e-06,
+        "loss": 0.587909,
+        "loss_finite": true,
+        "logit_abs_max": 0.806009,
+        "logit_mean": 0.370449,
+        "grad_norm": 8.442281,
+        "grad_finite": true
+      },
+      {
+        "step": 5,
+        "lr": 0.0,
+        "loss": 0.579915,
+        "loss_finite": true,
+        "logit_abs_max": 0.66601,
+        "logit_mean": 0.226443,
+        "grad_norm": 4.001662,
+        "grad_finite": true
+      }
+    ],
+    "loss_trajectory": [
+      0.728584,
+      0.684823,
+      0.699655,
+      0.587909,
+      0.579915
+    ],
+    "loss_decreased": true,
+    "all_steps_finite": true,
+    "max_logit_across_steps": 0.847754,
+    "ready_for_finetuning": true
+  }
+}

@@ -1,0 +1,1157 @@
+{
+ "strategy": "C",
+ "counts": [
+  {
+   "split": "all",
+   "population": "total",
+   "class": "all",
+   "count": 1804874,
+   "share_of_split": 1.0,
+   "share_of_split_annotated": 4.45504899661837
+  },
+  {
+   "split": "all",
+   "population": "total",
+   "class": "toxic",
+   "count": 144334,
+   "share_of_split": 0.0799690172277954,
+   "share_of_split_annotated": 0.35626588996124703
+  },
+  {
+   "split": "all",
+   "population": "total",
+   "class": "non_toxic",
+   "count": 1660540,
+   "share_of_split": 0.9200309827722046,
+   "share_of_split_annotated": 4.098783106657122
+  },
+  {
+   "split": "all",
+   "population": "gender_annotated",
+   "class": "all",
+   "count": 405130,
+   "share_of_split": 0.22446442244721793,
+   "share_of_split_annotated": 1.0
+  },
+  {
+   "split": "all",
+   "population": "gender_annotated",
+   "class": "toxic",
+   "count": 46035,
+   "share_of_split": 0.025505935594396064,
+   "share_of_split_annotated": 0.11363019277762694
+  },
+  {
+   "split": "all",
+   "population": "gender_annotated",
+   "class": "non_toxic",
+   "count": 359095,
+   "share_of_split": 0.19895848685282186,
+   "share_of_split_annotated": 0.886369807222373
+  },
+  {
+   "split": "all",
+   "population": "unannotated",
+   "class": "all",
+   "count": 1399744,
+   "share_of_split": 0.7755355775527821,
+   "share_of_split_annotated": 3.4550489966183693
+  },
+  {
+   "split": "all",
+   "population": "unannotated",
+   "class": "toxic",
+   "count": 98299,
+   "share_of_split": 0.054463081633399336,
+   "share_of_split_annotated": 0.24263569718362007
+  },
+  {
+   "split": "all",
+   "population": "unannotated",
+   "class": "non_toxic",
+   "count": 1301445,
+   "share_of_split": 0.7210724959193827,
+   "share_of_split_annotated": 3.212413299434749
+  },
+  {
+   "split": "all",
+   "population": "male",
+   "class": "all",
+   "count": 44484,
+   "share_of_split": 0.024646595828850103,
+   "share_of_split_annotated": 0.10980179201737714
+  },
+  {
+   "split": "all",
+   "population": "male",
+   "class": "toxic",
+   "count": 6685,
+   "share_of_split": 0.0037038596600095074,
+   "share_of_split_annotated": 0.016500876261940613
+  },
+  {
+   "split": "all",
+   "population": "male",
+   "class": "non_toxic",
+   "count": 37799,
+   "share_of_split": 0.020942736168840594,
+   "share_of_split_annotated": 0.09330091575543653
+  },
+  {
+   "split": "all",
+   "population": "female",
+   "class": "all",
+   "count": 53429,
+   "share_of_split": 0.029602620459932383,
+   "share_of_split_annotated": 0.13188112457729617
+  },
+  {
+   "split": "all",
+   "population": "female",
+   "class": "toxic",
+   "count": 7311,
+   "share_of_split": 0.004050698275890727,
+   "share_of_split_annotated": 0.01804605928961074
+  },
+  {
+   "split": "all",
+   "population": "female",
+   "class": "non_toxic",
+   "count": 46118,
+   "share_of_split": 0.025551922184041655,
+   "share_of_split_annotated": 0.11383506528768543
+  },
+  {
+   "split": "all",
+   "population": "male_only",
+   "class": "all",
+   "count": 25674,
+   "share_of_split": 0.014224815693505475,
+   "share_of_split_annotated": 0.0633722508824328
+  },
+  {
+   "split": "all",
+   "population": "male_only",
+   "class": "toxic",
+   "count": 4277,
+   "share_of_split": 0.0023696945049903762,
+   "share_of_split_annotated": 0.010557105126749438
+  },
+  {
+   "split": "all",
+   "population": "male_only",
+   "class": "non_toxic",
+   "count": 21397,
+   "share_of_split": 0.011855121188515099,
+   "share_of_split_annotated": 0.052815145755683364
+  },
+  {
+   "split": "all",
+   "population": "female_only",
+   "class": "all",
+   "count": 34619,
+   "share_of_split": 0.019180840324587754,
+   "share_of_split_annotated": 0.08545158344235183
+  },
+  {
+   "split": "all",
+   "population": "female_only",
+   "class": "toxic",
+   "count": 4903,
+   "share_of_split": 0.0027165331208715954,
+   "share_of_split_annotated": 0.012102288154419568
+  },
+  {
+   "split": "all",
+   "population": "female_only",
+   "class": "non_toxic",
+   "count": 29716,
+   "share_of_split": 0.01646430720371616,
+   "share_of_split_annotated": 0.07334929528793227
+  },
+  {
+   "split": "all",
+   "population": "male_and_female",
+   "class": "all",
+   "count": 18810,
+   "share_of_split": 0.010421780135344628,
+   "share_of_split_annotated": 0.04642954113494434
+  },
+  {
+   "split": "all",
+   "population": "male_and_female",
+   "class": "toxic",
+   "count": 2408,
+   "share_of_split": 0.0013341651550191314,
+   "share_of_split_annotated": 0.005943771135191173
+  },
+  {
+   "split": "all",
+   "population": "male_and_female",
+   "class": "non_toxic",
+   "count": 16402,
+   "share_of_split": 0.009087614980325497,
+   "share_of_split_annotated": 0.04048576999975317
+  },
+  {
+   "split": "all",
+   "population": "annotated_neither",
+   "class": "all",
+   "count": 326027,
+   "share_of_split": 0.18063698629378006,
+   "share_of_split_annotated": 0.804746624540271
+  },
+  {
+   "split": "all",
+   "population": "annotated_neither",
+   "class": "toxic",
+   "count": 34447,
+   "share_of_split": 0.01908554281351496,
+   "share_of_split_annotated": 0.08502702836126676
+  },
+  {
+   "split": "all",
+   "population": "annotated_neither",
+   "class": "non_toxic",
+   "count": 291580,
+   "share_of_split": 0.1615514434802651,
+   "share_of_split_annotated": 0.7197195961790043
+  },
+  {
+   "split": "all",
+   "population": "male_background",
+   "class": "all",
+   "count": 360646,
+   "share_of_split": 0.19981782661836783,
+   "share_of_split_annotated": 0.8901982079826228
+  },
+  {
+   "split": "all",
+   "population": "male_background",
+   "class": "toxic",
+   "count": 39350,
+   "share_of_split": 0.021802075934386555,
+   "share_of_split_annotated": 0.09712931651568632
+  },
+  {
+   "split": "all",
+   "population": "male_background",
+   "class": "non_toxic",
+   "count": 321296,
+   "share_of_split": 0.17801575068398126,
+   "share_of_split_annotated": 0.7930688914669365
+  },
+  {
+   "split": "all",
+   "population": "female_background",
+   "class": "all",
+   "count": 351701,
+   "share_of_split": 0.19486180198728553,
+   "share_of_split_annotated": 0.8681188754227038
+  },
+  {
+   "split": "all",
+   "population": "female_background",
+   "class": "toxic",
+   "count": 38724,
+   "share_of_split": 0.021455237318505335,
+   "share_of_split_annotated": 0.0955841334880162
+  },
+  {
+   "split": "all",
+   "population": "female_background",
+   "class": "non_toxic",
+   "count": 312977,
+   "share_of_split": 0.1734065646687802,
+   "share_of_split_annotated": 0.7725347419346876
+  },
+  {
+   "split": "all",
+   "population": "common_background",
+   "class": "all",
+   "count": 326027,
+   "share_of_split": 0.18063698629378006,
+   "share_of_split_annotated": 0.804746624540271
+  },
+  {
+   "split": "all",
+   "population": "common_background",
+   "class": "toxic",
+   "count": 34447,
+   "share_of_split": 0.01908554281351496,
+   "share_of_split_annotated": 0.08502702836126676
+  },
+  {
+   "split": "all",
+   "population": "common_background",
+   "class": "non_toxic",
+   "count": 291580,
+   "share_of_split": 0.1615514434802651,
+   "share_of_split_annotated": 0.7197195961790043
+  },
+  {
+   "split": "train",
+   "population": "total",
+   "class": "all",
+   "count": 1443899,
+   "share_of_split": 1.0,
+   "share_of_split_annotated": 4.455048379532496
+  },
+  {
+   "split": "train",
+   "population": "total",
+   "class": "toxic",
+   "count": 115466,
+   "share_of_split": 0.07996819722155081,
+   "share_of_split_annotated": 0.35626218744600496
+  },
+  {
+   "split": "train",
+   "population": "total",
+   "class": "non_toxic",
+   "count": 1328433,
+   "share_of_split": 0.9200318027784492,
+   "share_of_split_annotated": 4.098786192086491
+  },
+  {
+   "split": "train",
+   "population": "gender_annotated",
+   "class": "all",
+   "count": 324104,
+   "share_of_split": 0.22446445353864777,
+   "share_of_split_annotated": 1.0
+  },
+  {
+   "split": "train",
+   "population": "gender_annotated",
+   "class": "toxic",
+   "count": 36827,
+   "share_of_split": 0.025505246558104135,
+   "share_of_split_annotated": 0.11362710734825858
+  },
+  {
+   "split": "train",
+   "population": "gender_annotated",
+   "class": "non_toxic",
+   "count": 287277,
+   "share_of_split": 0.19895920698054365,
+   "share_of_split_annotated": 0.8863728926517415
+  },
+  {
+   "split": "train",
+   "population": "unannotated",
+   "class": "all",
+   "count": 1119795,
+   "share_of_split": 0.7755355464613523,
+   "share_of_split_annotated": 3.4550483795324958
+  },
+  {
+   "split": "train",
+   "population": "unannotated",
+   "class": "toxic",
+   "count": 78639,
+   "share_of_split": 0.05446295066344668,
+   "share_of_split_annotated": 0.2426350800977464
+  },
+  {
+   "split": "train",
+   "population": "unannotated",
+   "class": "non_toxic",
+   "count": 1041156,
+   "share_of_split": 0.7210725957979055,
+   "share_of_split_annotated": 3.212413299434749
+  },
+  {
+   "split": "train",
+   "population": "male",
+   "class": "all",
+   "count": 35588,
+   "share_of_split": 0.024647153298118497,
+   "share_of_split_annotated": 0.10980426036087182
+  },
+  {
+   "split": "train",
+   "population": "male",
+   "class": "toxic",
+   "count": 5348,
+   "share_of_split": 0.0037038601730453448,
+   "share_of_split_annotated": 0.016500876261940613
+  },
+  {
+   "split": "train",
+   "population": "male",
+   "class": "non_toxic",
+   "count": 30240,
+   "share_of_split": 0.02094329312507315,
+   "share_of_split_annotated": 0.09330338409893121
+  },
+  {
+   "split": "train",
+   "population": "female",
+   "class": "all",
+   "count": 42743,
+   "share_of_split": 0.0296024860464617,
+   "share_of_split_annotated": 0.1318805074914225
+  },
+  {
+   "split": "train",
+   "population": "female",
+   "class": "toxic",
+   "count": 5848,
+   "share_of_split": 0.004050144781594834,
+   "share_of_split_annotated": 0.018043590946116062
+  },
+  {
+   "split": "train",
+   "population": "female",
+   "class": "non_toxic",
+   "count": 36895,
+   "share_of_split": 0.025552341264866864,
+   "share_of_split_annotated": 0.11383691654530645
+  },
+  {
+   "split": "train",
+   "population": "male_only",
+   "class": "all",
+   "count": 20540,
+   "share_of_split": 0.014225371719213047,
+   "share_of_split_annotated": 0.06337471922592748
+  },
+  {
+   "split": "train",
+   "population": "male_only",
+   "class": "toxic",
+   "count": 3422,
+   "share_of_split": 0.0023699718609127094,
+   "share_of_split_annotated": 0.01055833929849678
+  },
+  {
+   "split": "train",
+   "population": "male_only",
+   "class": "non_toxic",
+   "count": 17118,
+   "share_of_split": 0.011855399858300338,
+   "share_of_split_annotated": 0.0528163799274307
+  },
+  {
+   "split": "train",
+   "population": "female_only",
+   "class": "all",
+   "count": 27695,
+   "share_of_split": 0.01918070446755625,
+   "share_of_split_annotated": 0.08545096635647817
+  },
+  {
+   "split": "train",
+   "population": "female_only",
+   "class": "toxic",
+   "count": 3922,
+   "share_of_split": 0.0027162564694621994,
+   "share_of_split_annotated": 0.012101053982672229
+  },
+  {
+   "split": "train",
+   "population": "female_only",
+   "class": "non_toxic",
+   "count": 23773,
+   "share_of_split": 0.01646444799809405,
+   "share_of_split_annotated": 0.07334991237380593
+  },
+  {
+   "split": "train",
+   "population": "male_and_female",
+   "class": "all",
+   "count": 15048,
+   "share_of_split": 0.01042178157890545,
+   "share_of_split_annotated": 0.04642954113494434
+  },
+  {
+   "split": "train",
+   "population": "male_and_female",
+   "class": "toxic",
+   "count": 1926,
+   "share_of_split": 0.0013338883121326354,
+   "share_of_split_annotated": 0.0059425369634438325
+  },
+  {
+   "split": "train",
+   "population": "male_and_female",
+   "class": "non_toxic",
+   "count": 13122,
+   "share_of_split": 0.009087893266772814,
+   "share_of_split_annotated": 0.04048700417150051
+  },
+  {
+   "split": "train",
+   "population": "annotated_neither",
+   "class": "all",
+   "count": 260821,
+   "share_of_split": 0.18063659577297303,
+   "share_of_split_annotated": 0.80474477328265
+  },
+  {
+   "split": "train",
+   "population": "annotated_neither",
+   "class": "toxic",
+   "count": 27557,
+   "share_of_split": 0.01908512991559659,
+   "share_of_split_annotated": 0.08502517710364574
+  },
+  {
+   "split": "train",
+   "population": "annotated_neither",
+   "class": "non_toxic",
+   "count": 233264,
+   "share_of_split": 0.16155146585737645,
+   "share_of_split_annotated": 0.7197195961790043
+  },
+  {
+   "split": "train",
+   "population": "male_background",
+   "class": "all",
+   "count": 288516,
+   "share_of_split": 0.1998173002405293,
+   "share_of_split_annotated": 0.8901957396391282
+  },
+  {
+   "split": "train",
+   "population": "male_background",
+   "class": "toxic",
+   "count": 31479,
+   "share_of_split": 0.02180138638505879,
+   "share_of_split_annotated": 0.09712623108631797
+  },
+  {
+   "split": "train",
+   "population": "male_background",
+   "class": "non_toxic",
+   "count": 257037,
+   "share_of_split": 0.1780159138554705,
+   "share_of_split_annotated": 0.7930695085528102
+  },
+  {
+   "split": "train",
+   "population": "female_background",
+   "class": "all",
+   "count": 281361,
+   "share_of_split": 0.1948619674921861,
+   "share_of_split_annotated": 0.8681194925085775
+  },
+  {
+   "split": "train",
+   "population": "female_background",
+   "class": "toxic",
+   "count": 30979,
+   "share_of_split": 0.0214551017765093,
+   "share_of_split_annotated": 0.09558351640214252
+  },
+  {
+   "split": "train",
+   "population": "female_background",
+   "class": "non_toxic",
+   "count": 250382,
+   "share_of_split": 0.1734068657156768,
+   "share_of_split_annotated": 0.772535976106435
+  },
+  {
+   "split": "train",
+   "population": "common_background",
+   "class": "all",
+   "count": 260821,
+   "share_of_split": 0.18063659577297303,
+   "share_of_split_annotated": 0.80474477328265
+  },
+  {
+   "split": "train",
+   "population": "common_background",
+   "class": "toxic",
+   "count": 27557,
+   "share_of_split": 0.01908512991559659,
+   "share_of_split_annotated": 0.08502517710364574
+  },
+  {
+   "split": "train",
+   "population": "common_background",
+   "class": "non_toxic",
+   "count": 233264,
+   "share_of_split": 0.16155146585737645,
+   "share_of_split_annotated": 0.7197195961790043
+  },
+  {
+   "split": "dev",
+   "population": "total",
+   "class": "all",
+   "count": 180487,
+   "share_of_split": 1.0,
+   "share_of_split_annotated": 4.455039123244391
+  },
+  {
+   "split": "dev",
+   "population": "total",
+   "class": "toxic",
+   "count": 14435,
+   "share_of_split": 0.07997805936161607,
+   "share_of_split_annotated": 0.3563053834571619
+  },
+  {
+   "split": "dev",
+   "population": "total",
+   "class": "non_toxic",
+   "count": 166052,
+   "share_of_split": 0.9200219406383839,
+   "share_of_split_annotated": 4.098733739787229
+  },
+  {
+   "split": "dev",
+   "population": "gender_annotated",
+   "class": "all",
+   "count": 40513,
+   "share_of_split": 0.22446491991112932,
+   "share_of_split_annotated": 1.0
+  },
+  {
+   "split": "dev",
+   "population": "gender_annotated",
+   "class": "toxic",
+   "count": 4605,
+   "share_of_split": 0.025514302969188916,
+   "share_of_split_annotated": 0.11366721793004715
+  },
+  {
+   "split": "dev",
+   "population": "gender_annotated",
+   "class": "non_toxic",
+   "count": 35908,
+   "share_of_split": 0.1989506169419404,
+   "share_of_split_annotated": 0.8863327820699528
+  },
+  {
+   "split": "dev",
+   "population": "unannotated",
+   "class": "all",
+   "count": 139974,
+   "share_of_split": 0.7755350800888706,
+   "share_of_split_annotated": 3.455039123244391
+  },
+  {
+   "split": "dev",
+   "population": "unannotated",
+   "class": "toxic",
+   "count": 9830,
+   "share_of_split": 0.054463756392427155,
+   "share_of_split_annotated": 0.24263816552711476
+  },
+  {
+   "split": "dev",
+   "population": "unannotated",
+   "class": "non_toxic",
+   "count": 130144,
+   "share_of_split": 0.7210713236964436,
+   "share_of_split_annotated": 3.212400957717276
+  },
+  {
+   "split": "dev",
+   "population": "male",
+   "class": "all",
+   "count": 4448,
+   "share_of_split": 0.024644434225179652,
+   "share_of_split_annotated": 0.10979191864339842
+  },
+  {
+   "split": "dev",
+   "population": "male",
+   "class": "toxic",
+   "count": 669,
+   "share_of_split": 0.003706638151224188,
+   "share_of_split_annotated": 0.016513217979414015
+  },
+  {
+   "split": "dev",
+   "population": "male",
+   "class": "non_toxic",
+   "count": 3779,
+   "share_of_split": 0.020937796073955465,
+   "share_of_split_annotated": 0.0932787006639844
+  },
+  {
+   "split": "dev",
+   "population": "female",
+   "class": "all",
+   "count": 5343,
+   "share_of_split": 0.029603240122557304,
+   "share_of_split_annotated": 0.13188359292079085
+  },
+  {
+   "split": "dev",
+   "population": "female",
+   "class": "toxic",
+   "count": 732,
+   "share_of_split": 0.004055693761877587,
+   "share_of_split_annotated": 0.018068274381062868
+  },
+  {
+   "split": "dev",
+   "population": "female",
+   "class": "non_toxic",
+   "count": 4611,
+   "share_of_split": 0.025547546360679716,
+   "share_of_split_annotated": 0.11381531853972798
+  },
+  {
+   "split": "dev",
+   "population": "male_only",
+   "class": "all",
+   "count": 2567,
+   "share_of_split": 0.014222630992813887,
+   "share_of_split_annotated": 0.06336237750845408
+  },
+  {
+   "split": "dev",
+   "population": "male_only",
+   "class": "toxic",
+   "count": 428,
+   "share_of_split": 0.0023713619263437255,
+   "share_of_split_annotated": 0.01056451015723348
+  },
+  {
+   "split": "dev",
+   "population": "male_only",
+   "class": "non_toxic",
+   "count": 2139,
+   "share_of_split": 0.011851269066470162,
+   "share_of_split_annotated": 0.05279786735122059
+  },
+  {
+   "split": "dev",
+   "population": "female_only",
+   "class": "all",
+   "count": 3462,
+   "share_of_split": 0.019181436890191538,
+   "share_of_split_annotated": 0.08545405178584652
+  },
+  {
+   "split": "dev",
+   "population": "female_only",
+   "class": "toxic",
+   "count": 491,
+   "share_of_split": 0.0027204175369971244,
+   "share_of_split_annotated": 0.012119566558882335
+  },
+  {
+   "split": "dev",
+   "population": "female_only",
+   "class": "non_toxic",
+   "count": 2971,
+   "share_of_split": 0.01646101935319441,
+   "share_of_split_annotated": 0.07333448522696419
+  },
+  {
+   "split": "dev",
+   "population": "male_and_female",
+   "class": "all",
+   "count": 1881,
+   "share_of_split": 0.010421803232365766,
+   "share_of_split_annotated": 0.04642954113494434
+  },
+  {
+   "split": "dev",
+   "population": "male_and_female",
+   "class": "toxic",
+   "count": 241,
+   "share_of_split": 0.0013352762248804624,
+   "share_of_split_annotated": 0.005948707822180535
+  },
+  {
+   "split": "dev",
+   "population": "male_and_female",
+   "class": "non_toxic",
+   "count": 1640,
+   "share_of_split": 0.009086527007485303,
+   "share_of_split_annotated": 0.0404808333127638
+  },
+  {
+   "split": "dev",
+   "population": "annotated_neither",
+   "class": "all",
+   "count": 32603,
+   "share_of_split": 0.18063904879575815,
+   "share_of_split_annotated": 0.804754029570755
+  },
+  {
+   "split": "dev",
+   "population": "annotated_neither",
+   "class": "toxic",
+   "count": 3445,
+   "share_of_split": 0.019087247280967605,
+   "share_of_split_annotated": 0.08503443339175079
+  },
+  {
+   "split": "dev",
+   "population": "annotated_neither",
+   "class": "non_toxic",
+   "count": 29158,
+   "share_of_split": 0.16155180151479054,
+   "share_of_split_annotated": 0.7197195961790043
+  },
+  {
+   "split": "dev",
+   "population": "male_background",
+   "class": "all",
+   "count": 36065,
+   "share_of_split": 0.19982048568594968,
+   "share_of_split_annotated": 0.8902080813566016
+  },
+  {
+   "split": "dev",
+   "population": "male_background",
+   "class": "toxic",
+   "count": 3936,
+   "share_of_split": 0.021807664817964728,
+   "share_of_split_annotated": 0.09715399995063313
+  },
+  {
+   "split": "dev",
+   "population": "male_background",
+   "class": "non_toxic",
+   "count": 32129,
+   "share_of_split": 0.17801282086798495,
+   "share_of_split_annotated": 0.7930540814059684
+  },
+  {
+   "split": "dev",
+   "population": "female_background",
+   "class": "all",
+   "count": 35170,
+   "share_of_split": 0.19486167978857202,
+   "share_of_split_annotated": 0.8681164070792091
+  },
+  {
+   "split": "dev",
+   "population": "female_background",
+   "class": "toxic",
+   "count": 3873,
+   "share_of_split": 0.02145860920731133,
+   "share_of_split_annotated": 0.09559894354898428
+  },
+  {
+   "split": "dev",
+   "population": "female_background",
+   "class": "non_toxic",
+   "count": 31297,
+   "share_of_split": 0.1734030705812607,
+   "share_of_split_annotated": 0.7725174635302249
+  },
+  {
+   "split": "dev",
+   "population": "common_background",
+   "class": "all",
+   "count": 32603,
+   "share_of_split": 0.18063904879575815,
+   "share_of_split_annotated": 0.804754029570755
+  },
+  {
+   "split": "dev",
+   "population": "common_background",
+   "class": "toxic",
+   "count": 3445,
+   "share_of_split": 0.019087247280967605,
+   "share_of_split_annotated": 0.08503443339175079
+  },
+  {
+   "split": "dev",
+   "population": "common_background",
+   "class": "non_toxic",
+   "count": 29158,
+   "share_of_split": 0.16155180151479054,
+   "share_of_split_annotated": 0.7197195961790043
+  },
+  {
+   "split": "test",
+   "population": "total",
+   "class": "all",
+   "count": 180488,
+   "share_of_split": 1.0,
+   "share_of_split_annotated": 4.4550638066793375
+  },
+  {
+   "split": "test",
+   "population": "total",
+   "class": "toxic",
+   "count": 14433,
+   "share_of_split": 0.07996653517131333,
+   "share_of_split_annotated": 0.3562560165872683
+  },
+  {
+   "split": "test",
+   "population": "total",
+   "class": "non_toxic",
+   "count": 166055,
+   "share_of_split": 0.9200334648286866,
+   "share_of_split_annotated": 4.098807790092069
+  },
+  {
+   "split": "test",
+   "population": "gender_annotated",
+   "class": "all",
+   "count": 40513,
+   "share_of_split": 0.22446367625548513,
+   "share_of_split_annotated": 1.0
+  },
+  {
+   "split": "test",
+   "population": "gender_annotated",
+   "class": "toxic",
+   "count": 4603,
+   "share_of_split": 0.02550308053721023,
+   "share_of_split_annotated": 0.11361785106015353
+  },
+  {
+   "split": "test",
+   "population": "gender_annotated",
+   "class": "non_toxic",
+   "count": 35910,
+   "share_of_split": 0.1989605957182749,
+   "share_of_split_annotated": 0.8863821489398465
+  },
+  {
+   "split": "test",
+   "population": "unannotated",
+   "class": "all",
+   "count": 139975,
+   "share_of_split": 0.7755363237445149,
+   "share_of_split_annotated": 3.4550638066793375
+  },
+  {
+   "split": "test",
+   "population": "unannotated",
+   "class": "toxic",
+   "count": 9830,
+   "share_of_split": 0.0544634546341031,
+   "share_of_split_annotated": 0.24263816552711476
+  },
+  {
+   "split": "test",
+   "population": "unannotated",
+   "class": "non_toxic",
+   "count": 130145,
+   "share_of_split": 0.7210728691104118,
+   "share_of_split_annotated": 3.212425641152223
+  },
+  {
+   "split": "test",
+   "population": "male",
+   "class": "all",
+   "count": 4448,
+   "share_of_split": 0.024644297681840344,
+   "share_of_split_annotated": 0.10979191864339842
+  },
+  {
+   "split": "test",
+   "population": "male",
+   "class": "toxic",
+   "count": 668,
+   "share_of_split": 0.00370107707991667,
+   "share_of_split_annotated": 0.016488534544467207
+  },
+  {
+   "split": "test",
+   "population": "male",
+   "class": "non_toxic",
+   "count": 3780,
+   "share_of_split": 0.020943220601923673,
+   "share_of_split_annotated": 0.09330338409893121
+  },
+  {
+   "split": "test",
+   "population": "female",
+   "class": "all",
+   "count": 5343,
+   "share_of_split": 0.029603076104782588,
+   "share_of_split_annotated": 0.13188359292079085
+  },
+  {
+   "split": "test",
+   "population": "female",
+   "class": "toxic",
+   "count": 731,
+   "share_of_split": 0.004050130756615399,
+   "share_of_split_annotated": 0.018043590946116062
+  },
+  {
+   "split": "test",
+   "population": "female",
+   "class": "non_toxic",
+   "count": 4612,
+   "share_of_split": 0.02555294534816719,
+   "share_of_split_annotated": 0.1138400019746748
+  },
+  {
+   "split": "test",
+   "population": "male_only",
+   "class": "all",
+   "count": 2567,
+   "share_of_split": 0.014222552191835469,
+   "share_of_split_annotated": 0.06336237750845408
+  },
+  {
+   "split": "test",
+   "population": "male_only",
+   "class": "toxic",
+   "count": 427,
+   "share_of_split": 0.0023658082531802667,
+   "share_of_split_annotated": 0.010539826722286674
+  },
+  {
+   "split": "test",
+   "population": "male_only",
+   "class": "non_toxic",
+   "count": 2140,
+   "share_of_split": 0.011856743938655202,
+   "share_of_split_annotated": 0.052822550786167405
+  },
+  {
+   "split": "test",
+   "population": "female_only",
+   "class": "all",
+   "count": 3462,
+   "share_of_split": 0.019181330614777715,
+   "share_of_split_annotated": 0.08545405178584652
+  },
+  {
+   "split": "test",
+   "population": "female_only",
+   "class": "toxic",
+   "count": 490,
+   "share_of_split": 0.002714861929878995,
+   "share_of_split_annotated": 0.012094883123935527
+  },
+  {
+   "split": "test",
+   "population": "female_only",
+   "class": "non_toxic",
+   "count": 2972,
+   "share_of_split": 0.01646646868489872,
+   "share_of_split_annotated": 0.07335916866191099
+  },
+  {
+   "split": "test",
+   "population": "male_and_female",
+   "class": "all",
+   "count": 1881,
+   "share_of_split": 0.010421745490004875,
+   "share_of_split_annotated": 0.04642954113494434
+  },
+  {
+   "split": "test",
+   "population": "male_and_female",
+   "class": "toxic",
+   "count": 241,
+   "share_of_split": 0.0013352688267364034,
+   "share_of_split_annotated": 0.005948707822180535
+  },
+  {
+   "split": "test",
+   "population": "male_and_female",
+   "class": "non_toxic",
+   "count": 1640,
+   "share_of_split": 0.009086476663268473,
+   "share_of_split_annotated": 0.0404808333127638
+  },
+  {
+   "split": "test",
+   "population": "annotated_neither",
+   "class": "all",
+   "count": 32603,
+   "share_of_split": 0.18063804795886707,
+   "share_of_split_annotated": 0.804754029570755
+  },
+  {
+   "split": "test",
+   "population": "annotated_neither",
+   "class": "toxic",
+   "count": 3445,
+   "share_of_split": 0.019087141527414565,
+   "share_of_split_annotated": 0.08503443339175079
+  },
+  {
+   "split": "test",
+   "population": "annotated_neither",
+   "class": "non_toxic",
+   "count": 29158,
+   "share_of_split": 0.1615509064314525,
+   "share_of_split_annotated": 0.7197195961790043
+  },
+  {
+   "split": "test",
+   "population": "male_background",
+   "class": "all",
+   "count": 36065,
+   "share_of_split": 0.1998193785736448,
+   "share_of_split_annotated": 0.8902080813566016
+  },
+  {
+   "split": "test",
+   "population": "male_background",
+   "class": "toxic",
+   "count": 3935,
+   "share_of_split": 0.02180200345729356,
+   "share_of_split_annotated": 0.09712931651568632
+  },
+  {
+   "split": "test",
+   "population": "male_background",
+   "class": "non_toxic",
+   "count": 32130,
+   "share_of_split": 0.1780173751163512,
+   "share_of_split_annotated": 0.7930787648409152
+  },
+  {
+   "split": "test",
+   "population": "female_background",
+   "class": "all",
+   "count": 35170,
+   "share_of_split": 0.19486060015070253,
+   "share_of_split_annotated": 0.8681164070792091
+  },
+  {
+   "split": "test",
+   "population": "female_background",
+   "class": "toxic",
+   "count": 3872,
+   "share_of_split": 0.02145294978059483,
+   "share_of_split_annotated": 0.09557426011403747
+  },
+  {
+   "split": "test",
+   "population": "female_background",
+   "class": "non_toxic",
+   "count": 31298,
+   "share_of_split": 0.17340765037010772,
+   "share_of_split_annotated": 0.7725421469651716
+  },
+  {
+   "split": "test",
+   "population": "common_background",
+   "class": "all",
+   "count": 32603,
+   "share_of_split": 0.18063804795886707,
+   "share_of_split_annotated": 0.804754029570755
+  },
+  {
+   "split": "test",
+   "population": "common_background",
+   "class": "toxic",
+   "count": 3445,
+   "share_of_split": 0.019087141527414565,
+   "share_of_split_annotated": 0.08503443339175079
+  },
+  {
+   "split": "test",
+   "population": "common_background",
+   "class": "non_toxic",
+   "count": 29158,
+   "share_of_split": 0.1615509064314525,
+   "share_of_split_annotated": 0.7197195961790043
+  }
+ ]
+}

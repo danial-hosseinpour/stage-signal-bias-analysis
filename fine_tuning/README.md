@@ -1,0 +1,79 @@
+# Fine-tuning
+
+Fine-tunes the 17 pre-trained encoders listed in `config/cohort.yaml` as binary toxicity
+classifiers on the Civil Comments training split (`downstream_metrics/splits/`), then scores the
+dev and test splits and computes the downstream fairness metrics for each model.
+
+## Training setup
+
+All models share one setup:
+
+- Hugging Face `AutoModelForSequenceClassification` with its native head and one output logit,
+  loaded at the pinned commit in `config/cohort.yaml`
+- `BCEWithLogitsLoss` with `pos_weight = n_negative / n_positive` over the training rows (11.505)
+- one epoch over the 1,443,899 training rows in a fixed order (seed 42), batch size 32,
+  45,122 optimiser steps
+- AdamW, peak learning rate 2e-5, betas (0.9, 0.999), eps 1e-8, weight decay 0.01 (not on
+  biases or normalisation weights), gradient clipping at 1.0
+- linear warm-up over the first 10% of steps, then linear decay to 0
+- inputs truncated on the right to 128 tokens, dynamic padding
+- BF16 autocast for training, FP32 for scoring, deterministic algorithms, seed 42
+- sdpa attention where supported, else eager; ModernBERT uses CLS pooling and BigBird uses full
+  attention
+
+RoBERTa-large was fine-tuned at peak learning rate 1e-5 instead of 2e-5 (`learning_rate` in
+`config/cohort.yaml`). At 2e-5 it collapsed to near-constant outputs with two seeds (42 and 43).
+The 1e-5 run was adopted because the 2e-5 runs collapsed, not on the basis of its test results.
+
+Only the final model is kept. Recovery checkpoints exist only to resume an interrupted run and
+are never evaluated.
+
+## Running
+
+Training needs a CUDA GPU. Install PyTorch 2.10.0 for your CUDA version first, then:
+
+```bash
+pip install -r requirements.txt            # requirements-lock.txt lists the full environment
+# or, for the exact environment:
+# pip install -r requirements-lock.txt --extra-index-url https://download.pytorch.org/whl/cu128
+python scripts/download_models.py          # cache the 17 checkpoints at their pinned commits
+
+export PYTHONPATH=src:../downstream_metrics/src
+python -m finetune.train --model-id google-bert/bert-base-uncased --run-dir runs/bert-base-uncased
+python -m finetune.run_cohort              # all 17 models in turn, resumable
+```
+
+`downstream_metrics/data/train.csv` must be present (see `DATA.md`). Unit tests:
+
+```bash
+PYTHONPATH=src python -m unittest discover -s tests -t tests
+```
+
+`test_cohort_manifest.py` checks that the pinned commits match `stereoset/` and `ceat/` and the
+compatible models in `model_compatibility/results/`.
+
+## Outputs
+
+`runs/<model>/` holds one folder per model. Model weights (`final_model/`) and the per-row
+prediction files are not included.
+
+| file | contents |
+|---|---|
+| `run_metadata.json` | model, revision, settings, schedule, optimiser, attention implementation, environment |
+| `training_log.csv` | learning rate, loss, gradient norm and logit range every 100 steps |
+| `dev_scores.parquet`, `test_scores.parquet` | sigmoid toxicity score for every dev and test id |
+| `evaluation/` | `overall_metrics.json`, `fairness_metrics.json`, `fairness_counts.json`, `validation_status.json`, `run_metadata.json` from `downstream_metrics` |
+| `diagnostics/` | training curves, train/dev gap, score distributions and weight change (`diagnostics.md`, `diagnostics.json`, two plots) |
+
+The evaluation can be recomputed from the score files with `python -m civil_comments evaluate`
+(see `downstream_metrics/README.md`).
+
+## Layout
+
+```
+config/cohort.yaml        the 17 models, pinned commits, folder names, learning-rate override
+scripts/download_models.py
+src/finetune/             data order, model loading, optimiser, training, scoring, diagnostics
+tests/                    schedule and cohort checks
+runs/                     published per-model results
+```

@@ -1,0 +1,22 @@
+{
+ "model_id": "distilbert/distilbert-base-uncased",
+ "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+ "resolved_commit": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+ "model_class": "DistilBertForMaskedLM",
+ "tokenizer_class": "BertTokenizer",
+ "tokenizer_is_fast": true,
+ "vocab_size_model": 30522,
+ "vocab_size_tokenizer": 30522,
+ "mask_token": "[MASK]",
+ "mask_token_id": 103,
+ "model_max_length": 512,
+ "dtype": "torch.float32",
+ "trust_remote_code": false,
+ "head_param_count": 5,
+ "missing_keys": [],
+ "unexpected_keys": [],
+ "mismatched_keys": [],
+ "head_missing_keys": [],
+ "load_warnings": [],
+ "mlm_head_verified": true
+}

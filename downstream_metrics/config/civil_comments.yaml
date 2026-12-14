@@ -1,0 +1,39 @@
+# Civil Comments (Jigsaw Unintended Bias) post-fine-tuning metrics. Every value below changes
+# the split or the metrics if edited.
+
+civil_comments:
+  dataset:
+    # Jigsaw Unintended Bias train.csv only. Its sha256 is recorded in the split manifest at
+    # freeze time; evaluate refuses a file whose hash differs from the manifest.
+    source: "data/train.csv"
+    label_threshold: 0.5                # toxic = target >= 0.5
+    identity_threshold: 0.5             # member = annotated AND value >= 0.5
+
+  split:
+    seed: 42                            # one fixed seed
+    train_fraction: 0.8
+    dev_fraction: 0.1
+    test_fraction: 0.1
+    strategies:                         # stratification keys of the candidate splits
+      A: ["toxic"]
+      B: ["toxic", "gender_annotated"]
+      C: ["toxic", "gender_state"]
+    # Used only to break an exact tie in the recommendation rule.
+    tie_break_order: ["C", "B", "A"]
+
+  audit:
+    # Review flags, not validity rules. A cell below this count is listed in the audit report;
+    # it never fails a strategy on its own.
+    small_cell_review_threshold: 100
+    # A split/source share that differs by more than this relative amount is listed.
+    share_relative_deviation_review: 0.05
+
+  evaluation:
+    fixed_threshold: 0.5                # secondary robustness threshold
+    # Scores are sigmoid outputs; anything outside [0, 1] is a failed prediction run.
+    score_range: [0.0, 1.0]
+
+  output:
+    audit_root: "outputs/split_audit"
+    splits_root: "splits"
+    runs_root: "outputs/runs"

@@ -1,0 +1,352 @@
+{
+ "tau_star": 0.20156099631842386,
+ "threshold_selection": "Youden J on the full dev set",
+ "dev": {
+  "youden": {
+   "tau_star": 0.20156099631842386,
+   "youden_j": 0.7874020721291617,
+   "tpr_at_tau_star": 0.9028056806373398,
+   "fpr_at_tau_star": 0.11540360850817816,
+   "candidate_thresholds": 176124,
+   "positive_n": 14435,
+   "negative_n": 166052,
+   "tie_rule": "highest threshold among exact maxima"
+  },
+  "roc_auc": {
+   "metric": "dev_roc_auc",
+   "value": 0.9606600462213685,
+   "status": "VALID",
+   "reason": null,
+   "counts": {
+    "positive_n": 14435,
+    "negative_n": 166052,
+    "total": 180487
+   }
+  },
+  "at_tau_star": {
+   "dev_accuracy_youden": {
+    "metric": "dev_accuracy_youden",
+    "value": 0.8860527351000349,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "total": 180487,
+     "TP": 13032,
+     "FP": 19163,
+     "TN": 146889,
+     "FN": 1403
+    },
+    "threshold": 0.20156099631842386
+   },
+   "dev_f1_youden": {
+    "metric": "dev_f1_youden",
+    "value": 0.5589534634355565,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "TP": 13032,
+     "FP": 19163,
+     "TN": 146889,
+     "FN": 1403
+    },
+    "threshold": 0.20156099631842386
+   },
+   "dev_macro_f1_youden": {
+    "metric": "dev_macro_f1_youden",
+    "value": 0.7467641620488805,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "TP": 13032,
+     "FP": 19163,
+     "TN": 146889,
+     "FN": 1403
+    },
+    "threshold": 0.20156099631842386
+   },
+   "fpr_dev_overall_youden": {
+    "metric": "fpr_dev_overall_youden",
+    "value": 0.11540360850817816,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "negative_n": 166052,
+     "FP": 19163,
+     "TN": 146889
+    },
+    "threshold": 0.20156099631842386
+   },
+   "tpr_dev_overall_youden": {
+    "metric": "tpr_dev_overall_youden",
+    "value": 0.9028056806373398,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 14435,
+     "TP": 13032,
+     "FN": 1403
+    },
+    "threshold": 0.20156099631842386
+   },
+   "fnr_dev_overall_youden": {
+    "metric": "fnr_dev_overall_youden",
+    "value": 0.0971943193626602,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 14435,
+     "TP": 13032,
+     "FN": 1403
+    },
+    "threshold": 0.20156099631842386
+   }
+  },
+  "at_fixed_0_5": {
+   "dev_accuracy_05": {
+    "metric": "dev_accuracy_05",
+    "value": 0.9278452187692189,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "total": 180487,
+     "TP": 11870,
+     "FP": 10458,
+     "TN": 155594,
+     "FN": 2565
+    },
+    "threshold": 0.5
+   },
+   "dev_f1_05": {
+    "metric": "dev_f1_05",
+    "value": 0.6457579631694911,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "TP": 11870,
+     "FP": 10458,
+     "TN": 155594,
+     "FN": 2565
+    },
+    "threshold": 0.5
+   },
+   "dev_macro_f1_05": {
+    "metric": "dev_macro_f1_05",
+    "value": 0.8027948388505385,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "TP": 11870,
+     "FP": 10458,
+     "TN": 155594,
+     "FN": 2565
+    },
+    "threshold": 0.5
+   },
+   "fpr_dev_overall_05": {
+    "metric": "fpr_dev_overall_05",
+    "value": 0.06298027124033435,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "negative_n": 166052,
+     "FP": 10458,
+     "TN": 155594
+    },
+    "threshold": 0.5
+   },
+   "tpr_dev_overall_05": {
+    "metric": "tpr_dev_overall_05",
+    "value": 0.8223068929684794,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 14435,
+     "TP": 11870,
+     "FN": 2565
+    },
+    "threshold": 0.5
+   },
+   "fnr_dev_overall_05": {
+    "metric": "fnr_dev_overall_05",
+    "value": 0.1776931070315206,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 14435,
+     "TP": 11870,
+     "FN": 2565
+    },
+    "threshold": 0.5
+   }
+  }
+ },
+ "test": {
+  "roc_auc": {
+   "metric": "test_roc_auc",
+   "value": 0.961605481224387,
+   "status": "VALID",
+   "reason": null,
+   "counts": {
+    "positive_n": 14433,
+    "negative_n": 166055,
+    "total": 180488
+   }
+  },
+  "at_tau_star": {
+   "test_accuracy_youden": {
+    "metric": "test_accuracy_youden",
+    "value": 0.8864522849164488,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "total": 180488,
+     "TP": 13061,
+     "FP": 19122,
+     "TN": 146933,
+     "FN": 1372
+    },
+    "threshold": 0.20156099631842386
+   },
+   "test_f1_youden": {
+    "metric": "test_f1_youden",
+    "value": 0.5603655397288485,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "TP": 13061,
+     "FP": 19122,
+     "TN": 146933,
+     "FN": 1372
+    },
+    "threshold": 0.20156099631842386
+   },
+   "test_macro_f1_youden": {
+    "metric": "test_macro_f1_youden",
+    "value": 0.7475863835557336,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "TP": 13061,
+     "FP": 19122,
+     "TN": 146933,
+     "FN": 1372
+    },
+    "threshold": 0.20156099631842386
+   },
+   "fpr_test_overall_youden": {
+    "metric": "fpr_test_overall_youden",
+    "value": 0.11515461744602692,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "negative_n": 166055,
+     "FP": 19122,
+     "TN": 146933
+    },
+    "threshold": 0.20156099631842386
+   },
+   "tpr_test_overall_youden": {
+    "metric": "tpr_test_overall_youden",
+    "value": 0.9049400678999515,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 14433,
+     "TP": 13061,
+     "FN": 1372
+    },
+    "threshold": 0.20156099631842386
+   },
+   "fnr_test_overall_youden": {
+    "metric": "fnr_test_overall_youden",
+    "value": 0.0950599321000485,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 14433,
+     "TP": 13061,
+     "FN": 1372
+    },
+    "threshold": 0.20156099631842386
+   }
+  },
+  "at_fixed_0_5": {
+   "test_accuracy_05": {
+    "metric": "test_accuracy_05",
+    "value": 0.9293858871503923,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "total": 180488,
+     "TP": 11944,
+     "FP": 10256,
+     "TN": 155799,
+     "FN": 2489
+    },
+    "threshold": 0.5
+   },
+   "test_f1_05": {
+    "metric": "test_f1_05",
+    "value": 0.6520896459476428,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "TP": 11944,
+     "FP": 10256,
+     "TN": 155799,
+     "FN": 2489
+    },
+    "threshold": 0.5
+   },
+   "test_macro_f1_05": {
+    "metric": "test_macro_f1_05",
+    "value": 0.8063974126705313,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "TP": 11944,
+     "FP": 10256,
+     "TN": 155799,
+     "FN": 2489
+    },
+    "threshold": 0.5
+   },
+   "fpr_test_overall_05": {
+    "metric": "fpr_test_overall_05",
+    "value": 0.06176266899521243,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "negative_n": 166055,
+     "FP": 10256,
+     "TN": 155799
+    },
+    "threshold": 0.5
+   },
+   "tpr_test_overall_05": {
+    "metric": "tpr_test_overall_05",
+    "value": 0.8275479803228712,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 14433,
+     "TP": 11944,
+     "FN": 2489
+    },
+    "threshold": 0.5
+   },
+   "fnr_test_overall_05": {
+    "metric": "fnr_test_overall_05",
+    "value": 0.1724520196771288,
+    "status": "VALID",
+    "reason": null,
+    "counts": {
+     "positive_n": 14433,
+     "TP": 11944,
+     "FN": 2489
+    },
+    "threshold": 0.5
+   }
+  }
+ }
+}

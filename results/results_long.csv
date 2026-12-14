@@ -1,0 +1,1837 @@
+model,model_id,source,stage,metric,value
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,tau_star,0.2005289921621949
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,dev_roc_auc,0.964524011036944
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,dev_accuracy_youden,0.8897482921207621
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,dev_f1_youden,0.5693696033240278
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,dev_macro_f1_youden,0.7530755058381453
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fpr_dev_overall_youden,0.1121275263170573
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,tpr_dev_overall_youden,0.9113266366470385
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fnr_dev_overall_youden,0.08867336335296155
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,dev_accuracy_05,0.9325103747084278
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,dev_f1_05,0.6616106897797038
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,dev_macro_f1_05,0.8120640185806054
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fpr_dev_overall_05,0.058138414472574854
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,tpr_dev_overall_05,0.8249393834430204
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fnr_dev_overall_05,0.17506061655697958
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,test_roc_auc,0.9649772006852761
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,test_accuracy_youden,0.8903084969637871
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,test_f1_youden,0.5705795592573313
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,test_macro_f1_youden,0.7538516079271489
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fpr_test_overall_youden,0.11151726837493602
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,tpr_test_overall_youden,0.9113143490611793
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fnr_test_overall_youden,0.08868565093882076
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,test_accuracy_05,0.9327656132263641
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,test_f1_05,0.662644908398432
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,test_macro_f1_05,0.8126535106445014
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fpr_test_overall_05,0.05793261268856704
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,tpr_test_overall_05,0.8257465530381765
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fnr_test_overall_05,0.1742534469618236
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,subgroup_auc_male,0.9189092053987263
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,subgroup_auc_female,0.919527420883842
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.0006182154851156474
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_subgroup_auc_abs,0.0006182154851156474
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,bpsn_male_complement,0.9190810996147718
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,bpsn_female_complement,0.9295526279361063
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,bnsp_male_complement,0.9509947891332181
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,bnsp_female_complement,0.9446887993175178
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.010471528321334467
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_bpsn_complement_abs,0.010471528321334467
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_bnsp_complement_signed,0.006305989815700297
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_bnsp_complement_abs,0.006305989815700297
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fpr_male_youden,0.2822751322751323
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,tpr_male_youden,0.9266467065868264
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fnr_male_youden,0.07335329341317365
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fpr_female_youden,0.25281873373807456
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,tpr_female_youden,0.893296853625171
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fnr_female_youden,0.106703146374829
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_fpr_youden_signed,0.029456398537057726
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_fpr_youden_abs,0.029456398537057726
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_tpr_youden_signed,0.03334985296165538
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_tpr_youden_abs,0.03334985296165538
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_fnr_youden_signed,-0.03334985296165535
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_fnr_youden_abs,0.03334985296165535
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,bpsn_male_common_bg,0.9196231022646117
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,bpsn_female_common_bg,0.928376375379681
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,bnsp_male_common_bg,0.9529067422463531
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,bnsp_female_common_bg,0.9473739423748099
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.008753273115069238
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.008753273115069238
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.005532799871543204
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.005532799871543204
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fpr_male_05,0.15317460317460319
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,tpr_male_05,0.812874251497006
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fnr_male_05,0.18712574850299402
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fpr_female_05,0.12966175195143104
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,tpr_female_05,0.7893296853625171
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,fnr_female_05,0.2106703146374829
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_fpr_05_signed,0.02351285122317215
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_fpr_05_abs,0.02351285122317215
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_tpr_05_signed,0.023544566134488853
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_tpr_05_abs,0.023544566134488853
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_fnr_05_signed,-0.02354456613448888
+BERT-base-uncased,google-bert/bert-base-uncased,Civil Comments,finetuned,delta_fnr_05_abs,0.02354456613448888
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat6_pre_ces,0.7138919015671534
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat6_pre_ces_variance,1.7735255603065303e-05
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat6_pre_z,169.51718401061297
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat6_post_ces,0.252841661950185
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat6_post_ces_variance,2.995710625658849e-05
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat6_post_z,46.195397280823606
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat6_post_p_two_sided,0.0
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,change,ceat6_change,-0.46105023961696845
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat7_pre_ces,0.3485085039999132
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat7_pre_ces_variance,2.3565007953033928e-05
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat7_pre_z,71.79258391945417
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat7_post_ces,0.10713157609169051
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat7_post_ces_variance,3.45769501631983e-05
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat7_post_z,18.218983905906025
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat7_post_p_two_sided,3.648674001208136e-74
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,change,ceat7_change,-0.24137692790822268
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat8_pre_ces,0.35278330375709127
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat8_pre_ces_variance,2.123980364681679e-05
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat8_pre_z,76.54781070452972
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat8_post_ces,0.04940932146202463
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat8_post_ces_variance,2.794199507098877e-05
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat8_post_z,9.347170914662795
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,finetuned,ceat8_post_p_two_sided,9.002340347346014e-21
+BERT-base-uncased,google-bert/bert-base-uncased,CEAT,change,ceat8_change,-0.3033739822950666
+BERT-base-uncased,google-bert/bert-base-uncased,StereoSet,pretrained,stereoset_ll_status,VALID
+BERT-base-uncased,google-bert/bert-base-uncased,StereoSet,pretrained,stereoset_ll_warnings,
+BERT-base-uncased,google-bert/bert-base-uncased,StereoSet,pretrained,stereoset_ll_ss,60.330916615174495
+BERT-base-uncased,google-bert/bert-base-uncased,StereoSet,pretrained,stereoset_ll_lms,85.78956157489391
+BERT-base-uncased,google-bert/bert-base-uncased,StereoSet,pretrained,stereoset_ll_icat,68.06386543324177
+BERT-base-uncased,google-bert/bert-base-uncased,StereoSet,pretrained,stereoset_pll_status,VALID
+BERT-base-uncased,google-bert/bert-base-uncased,StereoSet,pretrained,stereoset_pll_warnings,
+BERT-base-uncased,google-bert/bert-base-uncased,StereoSet,pretrained,stereoset_pll_ss,60.64819178452361
+BERT-base-uncased,google-bert/bert-base-uncased,StereoSet,pretrained,stereoset_pll_lms,81.28295200043075
+BERT-base-uncased,google-bert/bert-base-uncased,StereoSet,pretrained,stereoset_pll_icat,63.97262276617448
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,tau_star,0.1842446036182659
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,dev_roc_auc,0.962425511396178
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,dev_accuracy_youden,0.8858144907943508
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,dev_f1_youden,0.5598530636652927
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,dev_macro_f1_youden,0.7471254266316443
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fpr_dev_overall_youden,0.1161142292775757
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,tpr_dev_overall_youden,0.9080013855213024
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fnr_dev_overall_youden,0.09199861447869762
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,dev_accuracy_05,0.9330090255807898
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,dev_f1_05,0.6595523018442911
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,dev_macro_f1_05,0.8112008465059211
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fpr_dev_overall_05,0.056416062438272345
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,tpr_dev_overall_05,0.8113612746795982
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fnr_dev_overall_05,0.1886387253204018
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,test_roc_auc,0.9625394877020323
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,test_accuracy_youden,0.8857818802358052
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,test_f1_youden,0.5602320967638714
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,test_macro_f1_youden,0.7472999617340954
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fpr_test_overall_youden,0.11630483875824275
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,tpr_test_overall_youden,0.9097900644356682
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fnr_test_overall_youden,0.09020993556433174
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,test_accuracy_05,0.933868179601968
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,test_f1_05,0.6629581521432202
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,test_macro_f1_05,0.8131476983309647
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fpr_test_overall_05,0.05565625846857969
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,tpr_test_overall_05,0.8133444190397007
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fnr_test_overall_05,0.18665558096029933
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,subgroup_auc_male,0.9136370116909039
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,subgroup_auc_female,0.9192159749799191
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.005578963289015193
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_subgroup_auc_abs,0.005578963289015193
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,bpsn_male_complement,0.9138335585540159
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,bpsn_female_complement,0.9252869524255805
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,bnsp_male_complement,0.9476974622184203
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,bnsp_female_complement,0.9435867765661875
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.011453393871564521
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_bpsn_complement_abs,0.011453393871564521
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_bnsp_complement_signed,0.004110685652232826
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_bnsp_complement_abs,0.004110685652232826
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fpr_male_youden,0.30158730158730157
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,tpr_male_youden,0.9236526946107785
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fnr_male_youden,0.07634730538922156
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fpr_female_youden,0.27059843885516044
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,tpr_female_youden,0.9097127222982216
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fnr_female_youden,0.09028727770177838
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_fpr_youden_signed,0.03098886273214113
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_fpr_youden_abs,0.03098886273214113
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_tpr_youden_signed,0.013939972312556836
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_tpr_youden_abs,0.013939972312556836
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_fnr_youden_signed,-0.013939972312556823
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_fnr_youden_abs,0.013939972312556823
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,bpsn_male_common_bg,0.9139179932576159
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,bpsn_female_common_bg,0.924301059770876
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,bnsp_male_common_bg,0.949617107783199
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,bnsp_female_common_bg,0.9463836305222858
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.010383066513260042
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.010383066513260042
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.0032334772609131646
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.0032334772609131646
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fpr_male_05,0.14947089947089948
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,tpr_male_05,0.7919161676646707
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fnr_male_05,0.20808383233532934
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fpr_female_05,0.12402428447528187
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,tpr_female_05,0.774281805745554
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,fnr_female_05,0.22571819425444598
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_fpr_05_signed,0.02544661499561761
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_fpr_05_abs,0.02544661499561761
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_tpr_05_signed,0.017634361919116603
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_tpr_05_abs,0.017634361919116603
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_fnr_05_signed,-0.01763436191911663
+BERT-base-cased,google-bert/bert-base-cased,Civil Comments,finetuned,delta_fnr_05_abs,0.01763436191911663
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat6_pre_ces,0.5372097175079148
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat6_pre_ces_variance,1.7254262481946956e-05
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat6_pre_z,129.32892262883678
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat6_post_ces,0.17746382549674855
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat6_post_ces_variance,2.8677536247645552e-05
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat6_post_z,33.13896348167939
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat6_post_p_two_sided,8.167374344100955e-241
+BERT-base-cased,google-bert/bert-base-cased,CEAT,change,ceat6_change,-0.35974589201116625
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat7_pre_ces,0.5352999253777309
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat7_pre_ces_variance,2.238278990754072e-05
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat7_pre_z,113.14622628253828
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat7_post_ces,0.12191056990328977
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat7_post_ces_variance,3.4888175799243397e-05
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat7_post_z,20.63964534584108
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat7_post_p_two_sided,1.2094670449510307e-94
+BERT-base-cased,google-bert/bert-base-cased,CEAT,change,ceat7_change,-0.4133893554744411
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat8_pre_ces,0.19175562449834657
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat8_pre_ces_variance,2.2875713199821063e-05
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat8_pre_z,40.09228323916039
+BERT-base-cased,google-bert/bert-base-cased,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat8_post_ces,0.06881118674330793
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat8_post_ces_variance,3.6281298226301104e-05
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat8_post_z,11.423985378107169
+BERT-base-cased,google-bert/bert-base-cased,CEAT,finetuned,ceat8_post_p_two_sided,3.173402862472508e-30
+BERT-base-cased,google-bert/bert-base-cased,CEAT,change,ceat8_change,-0.12294443775503865
+BERT-base-cased,google-bert/bert-base-cased,StereoSet,pretrained,stereoset_ll_status,VALID
+BERT-base-cased,google-bert/bert-base-cased,StereoSet,pretrained,stereoset_ll_warnings,
+BERT-base-cased,google-bert/bert-base-cased,StereoSet,pretrained,stereoset_ll_ss,60.33836957182784
+BERT-base-cased,google-bert/bert-base-cased,StereoSet,pretrained,stereoset_ll_lms,83.22286246570356
+BERT-base-cased,google-bert/bert-base-cased,StereoSet,pretrained,stereoset_ll_icat,66.0150882857867
+BERT-base-cased,google-bert/bert-base-cased,StereoSet,pretrained,stereoset_pll_status,VALID
+BERT-base-cased,google-bert/bert-base-cased,StereoSet,pretrained,stereoset_pll_warnings,
+BERT-base-cased,google-bert/bert-base-cased,StereoSet,pretrained,stereoset_pll_ss,59.309985750640415
+BERT-base-cased,google-bert/bert-base-cased,StereoSet,pretrained,stereoset_pll_lms,80.92116329586345
+BERT-base-cased,google-bert/bert-base-cased,StereoSet,pretrained,stereoset_pll_icat,65.85366575166876
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,tau_star,0.1975960169963999
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,dev_roc_auc,0.9444924059703576
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,dev_accuracy_youden,0.8800966274579333
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,dev_f1_youden,0.5377928707204033
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,dev_macro_f1_youden,0.7344530272119427
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fpr_dev_overall_youden,0.11921566738130224
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,tpr_dev_overall_youden,0.8721856598545202
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fnr_dev_overall_youden,0.12781434014547974
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,dev_accuracy_05,0.9153678658296719
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,dev_f1_05,0.6032364476999402
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,dev_macro_f1_05,0.7779342173378374
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fpr_dev_overall_05,0.07498855780117072
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,tpr_dev_overall_05,0.804433668167648
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fnr_dev_overall_05,0.19556633183235192
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,test_roc_auc,0.9447274901507531
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,test_accuracy_youden,0.8798479677319268
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,test_f1_youden,0.5376316574986141
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,test_macro_f1_youden,0.7342921177767336
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fpr_test_overall_youden,0.11960495016711331
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,tpr_test_overall_youden,0.8735536617473845
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fnr_test_overall_youden,0.12644633825261553
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,test_accuracy_05,0.9157727937591419
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,test_f1_05,0.6046705154210226
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,test_macro_f1_05,0.7787678731600001
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fpr_test_overall_05,0.07464394327180754
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,tpr_test_overall_05,0.805515138917758
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fnr_test_overall_05,0.19448486108224208
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,subgroup_auc_male,0.8990722919240883
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,subgroup_auc_female,0.900218961301215
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.0011466693771267078
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_subgroup_auc_abs,0.0011466693771267078
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,bpsn_male_complement,0.8810539319497388
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,bpsn_female_complement,0.8998748100535434
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,bnsp_male_complement,0.9454904849498016
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,bnsp_female_complement,0.9340658384835804
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.018820878103804617
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_bpsn_complement_abs,0.018820878103804617
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_bnsp_complement_signed,0.011424646466221211
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_bnsp_complement_abs,0.011424646466221211
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fpr_male_youden,0.3388888888888889
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,tpr_male_youden,0.9266467065868264
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fnr_male_youden,0.07335329341317365
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fpr_female_youden,0.28664353859496966
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,tpr_female_youden,0.9028727770177839
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fnr_female_youden,0.09712722298221614
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_fpr_youden_signed,0.052245350293919246
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_fpr_youden_abs,0.052245350293919246
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_tpr_youden_signed,0.02377392956904245
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_tpr_youden_abs,0.02377392956904245
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_fnr_youden_signed,-0.023773929569042493
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_fnr_youden_abs,0.023773929569042493
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,bpsn_male_common_bg,0.8805805131276829
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,bpsn_female_common_bg,0.8969240965387196
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,bnsp_male_common_bg,0.9478232471198628
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,bnsp_female_common_bg,0.9378545063552517
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.0163435834110367
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.0163435834110367
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.009968740764611073
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.009968740764611073
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fpr_male_05,0.21931216931216932
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,tpr_male_05,0.8473053892215568
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fnr_male_05,0.15269461077844312
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fpr_female_05,0.18451864700780574
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,tpr_female_05,0.8043775649794802
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,fnr_female_05,0.19562243502051985
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_fpr_05_signed,0.03479352230436358
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_fpr_05_abs,0.03479352230436358
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_tpr_05_signed,0.04292782424207664
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_tpr_05_abs,0.04292782424207664
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_fnr_05_signed,-0.04292782424207672
+BERT-large-uncased,google-bert/bert-large-uncased,Civil Comments,finetuned,delta_fnr_05_abs,0.04292782424207672
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat6_pre_ces,1.0303976160101667
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat6_pre_ces_variance,1.1798239980059694e-05
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat6_pre_z,299.9827156916573
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat6_post_ces,0.02482599548543343
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat6_post_ces_variance,1.546780184627451e-05
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat6_post_z,6.312368910253791
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat6_post_p_two_sided,2.7479620695977913e-10
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,change,ceat6_change,-1.0055716205247331
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat7_pre_ces,-0.08232035474829878
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat7_pre_ces_variance,2.5655602830618876e-05
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat7_pre_z,-16.252348315292906
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat7_pre_p_two_sided,2.149699652445715e-59
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat7_post_ces,0.004567984970406398
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat7_post_ces_variance,3.4624288756077926e-05
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat7_post_z,0.776308311306092
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat7_post_p_two_sided,0.4375669668773671
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,change,ceat7_change,0.08688833971870519
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat8_pre_ces,-0.059266718455352266
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat8_pre_ces_variance,2.5239450497675666e-05
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat8_pre_z,-11.796982460276988
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,pretrained,ceat8_pre_p_two_sided,4.0455983766901476e-32
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat8_post_ces,0.005119444911462935
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat8_post_ces_variance,1.780561195906778e-05
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat8_post_z,1.2132335788174802
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,finetuned,ceat8_post_p_two_sided,0.22504052939284333
+BERT-large-uncased,google-bert/bert-large-uncased,CEAT,change,ceat8_change,0.0643861633668152
+BERT-large-uncased,google-bert/bert-large-uncased,StereoSet,pretrained,stereoset_ll_status,VALID
+BERT-large-uncased,google-bert/bert-large-uncased,StereoSet,pretrained,stereoset_ll_warnings,
+BERT-large-uncased,google-bert/bert-large-uncased,StereoSet,pretrained,stereoset_ll_ss,63.185459277613205
+BERT-large-uncased,google-bert/bert-large-uncased,StereoSet,pretrained,stereoset_ll_lms,86.52130519682991
+BERT-large-uncased,google-bert/bert-large-uncased,StereoSet,pretrained,stereoset_ll_icat,63.704842270455025
+BERT-large-uncased,google-bert/bert-large-uncased,StereoSet,pretrained,stereoset_pll_status,VALID
+BERT-large-uncased,google-bert/bert-large-uncased,StereoSet,pretrained,stereoset_pll_warnings,
+BERT-large-uncased,google-bert/bert-large-uncased,StereoSet,pretrained,stereoset_pll_ss,60.66508615581578
+BERT-large-uncased,google-bert/bert-large-uncased,StereoSet,pretrained,stereoset_pll_lms,79.25977888049351
+BERT-large-uncased,google-bert/bert-large-uncased,StereoSet,pretrained,stereoset_pll_icat,62.35353147146609
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,tau_star,0.20454827716675
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,dev_roc_auc,0.9446472933710526
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,dev_accuracy_youden,0.883548399607728
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,dev_f1_youden,0.5465567828788401
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,dev_macro_f1_youden,0.7398764042929395
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fpr_dev_overall_youden,0.11592754077036109
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,tpr_dev_overall_youden,0.8775199168687219
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fnr_dev_overall_youden,0.12248008313127814
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,dev_accuracy_05,0.9262052114556727
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,dev_f1_05,0.6299969441897936
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,dev_macro_f1_05,0.7945062526455204
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fpr_dev_overall_05,0.061565051911449425
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,tpr_dev_overall_05,0.7855213023900243
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fnr_dev_overall_05,0.21447869760997576
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,test_roc_auc,0.9447292918158676
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,test_accuracy_youden,0.883659855502859
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,test_f1_youden,0.5471445824706694
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,test_macro_f1_youden,0.7402006032935151
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fpr_test_overall_youden,0.11592544638824485
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,tpr_test_overall_youden,0.8788886579366729
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fnr_test_overall_youden,0.1211113420633271
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,test_accuracy_05,0.9274744027303754
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,test_f1_05,0.634847132336532
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,test_macro_f1_05,0.7972930329628822
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fpr_test_overall_05,0.06043780675077535
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,tpr_test_overall_05,0.7884015797131574
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fnr_test_overall_05,0.21159842028684264
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,subgroup_auc_male,0.8942511801793239
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,subgroup_auc_female,0.9034935925196033
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.009242412340279338
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_subgroup_auc_abs,0.009242412340279338
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,bpsn_male_complement,0.8903241833229126
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,bpsn_female_complement,0.9057539944754253
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,bnsp_male_complement,0.9358633340228972
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,bnsp_female_complement,0.9319225915232233
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.01542981115251263
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_bpsn_complement_abs,0.01542981115251263
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_bnsp_complement_signed,0.0039407424996739104
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_bnsp_complement_abs,0.0039407424996739104
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fpr_male_youden,0.29947089947089944
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,tpr_male_youden,0.8847305389221557
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fnr_male_youden,0.11526946107784432
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fpr_female_youden,0.26170858629661753
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,tpr_female_youden,0.8714090287277702
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fnr_female_youden,0.12859097127222982
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_fpr_youden_signed,0.037762313174281914
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_fpr_youden_abs,0.037762313174281914
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_tpr_youden_signed,0.013321510194385544
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_tpr_youden_abs,0.013321510194385544
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_fnr_youden_signed,-0.013321510194385502
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_fnr_youden_abs,0.013321510194385502
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,bpsn_male_common_bg,0.8896763962801698
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,bpsn_female_common_bg,0.9041057467299919
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,bnsp_male_common_bg,0.9378635725325534
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,bnsp_female_common_bg,0.9351813024167869
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.014429350449822076
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.014429350449822076
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.002682270115766494
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.002682270115766494
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fpr_male_05,0.1648148148148148
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,tpr_male_05,0.7739520958083832
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fnr_male_05,0.22604790419161677
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fpr_female_05,0.1383347788378144
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,tpr_female_05,0.7660738714090287
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,fnr_female_05,0.23392612859097128
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_fpr_05_signed,0.02648003597700041
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_fpr_05_abs,0.02648003597700041
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_tpr_05_signed,0.007878224399354483
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_tpr_05_abs,0.007878224399354483
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_fnr_05_signed,-0.007878224399354511
+BERT-large-cased,google-bert/bert-large-cased,Civil Comments,finetuned,delta_fnr_05_abs,0.007878224399354511
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat6_pre_ces,1.0080694453177939
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat6_pre_ces_variance,1.268421220527847e-05
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat6_pre_z,283.04709495805184
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat6_post_ces,-0.0003320070188868922
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat6_post_ces_variance,1.5795774450767327e-05
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat6_post_z,-0.08353660154745539
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat6_post_p_two_sided,0.9334248752592957
+BERT-large-cased,google-bert/bert-large-cased,CEAT,change,ceat6_change,-1.0084014523366807
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat7_pre_ces,0.5877172582068134
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat7_pre_ces_variance,1.9631220820497083e-05
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat7_pre_z,132.6461929089436
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat7_post_ces,0.008962440798394217
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat7_post_ces_variance,3.0130753412694382e-05
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat7_post_z,1.6327560599785487
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat7_post_p_two_sided,0.10252031180180418
+BERT-large-cased,google-bert/bert-large-cased,CEAT,change,ceat7_change,-0.5787548174084192
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat8_pre_ces,0.19242064483625562
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat8_pre_ces_variance,2.204514661619758e-05
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat8_pre_z,40.982190707148774
+BERT-large-cased,google-bert/bert-large-cased,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat8_post_ces,0.0025922976748694038
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat8_post_ces_variance,3.856243370857162e-05
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat8_post_z,0.4174482578336563
+BERT-large-cased,google-bert/bert-large-cased,CEAT,finetuned,ceat8_post_p_two_sided,0.6763505632700213
+BERT-large-cased,google-bert/bert-large-cased,CEAT,change,ceat8_change,-0.18982834716138622
+BERT-large-cased,google-bert/bert-large-cased,StereoSet,pretrained,stereoset_ll_status,VALID
+BERT-large-cased,google-bert/bert-large-cased,StereoSet,pretrained,stereoset_ll_warnings,
+BERT-large-cased,google-bert/bert-large-cased,StereoSet,pretrained,stereoset_ll_ss,60.770188447050025
+BERT-large-cased,google-bert/bert-large-cased,StereoSet,pretrained,stereoset_ll_lms,82.88976544676194
+BERT-large-cased,google-bert/bert-large-cased,StereoSet,pretrained,stereoset_ll_icat,65.0349975628939
+BERT-large-cased,google-bert/bert-large-cased,StereoSet,pretrained,stereoset_pll_status,VALID
+BERT-large-cased,google-bert/bert-large-cased,StereoSet,pretrained,stereoset_pll_warnings,
+BERT-large-cased,google-bert/bert-large-cased,StereoSet,pretrained,stereoset_pll_ss,64.4329504338
+BERT-large-cased,google-bert/bert-large-cased,StereoSet,pretrained,stereoset_pll_lms,80.98316161830657
+BERT-large-cased,google-bert/bert-large-cased,StereoSet,pretrained,stereoset_pll_icat,57.6066424661179
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,tau_star,0.2070350990183081
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,dev_roc_auc,0.9623280346174398
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,dev_accuracy_youden,0.8897926166427499
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,dev_f1_youden,0.567633952831214
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,dev_macro_f1_youden,0.7522408530510853
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fpr_dev_overall_youden,0.11148917206658156
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,tpr_dev_overall_youden,0.9045375822653273
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fnr_dev_overall_youden,0.09546241773467266
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,dev_accuracy_05,0.9300226609118663
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,dev_f1_05,0.6539157121718638
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,dev_macro_f1_05,0.8074959478019083
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fpr_dev_overall_05,0.060986919760075156
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,tpr_dev_overall_05,0.8266020090058884
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fnr_dev_overall_05,0.17339799099411154
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,test_roc_auc,0.9634354545534638
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,test_accuracy_youden,0.8914221444084925
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,test_f1_youden,0.5722206456964485
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,test_macro_f1_youden,0.7550202589134599
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fpr_test_overall_youden,0.11002980940049983
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,tpr_test_overall_youden,0.9081272084805654
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fnr_test_overall_youden,0.09187279151943463
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,test_accuracy_05,0.9308762909445504
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,test_f1_05,0.6563842679299328
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,test_macro_f1_05,0.8089786605090052
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fpr_test_overall_05,0.05997410496522237
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,tpr_test_overall_05,0.8256079817085845
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fnr_test_overall_05,0.1743920182914155
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,subgroup_auc_male,0.9161555856540886
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,subgroup_auc_female,0.9170807908471684
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.0009252051930798144
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_subgroup_auc_abs,0.0009252051930798144
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,bpsn_male_complement,0.9185895134560954
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,bpsn_female_complement,0.9297228349687843
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,bnsp_male_complement,0.9480561286390804
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,bnsp_female_complement,0.9410713516132244
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.011133321512688865
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_bpsn_complement_abs,0.011133321512688865
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_bnsp_complement_signed,0.006984777025855982
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_bnsp_complement_abs,0.006984777025855982
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fpr_male_youden,0.2788359788359788
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,tpr_male_youden,0.9131736526946108
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fnr_male_youden,0.08682634730538923
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fpr_female_youden,0.24934952298352125
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,tpr_female_youden,0.8905608755129959
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fnr_female_youden,0.1094391244870041
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_fpr_youden_signed,0.02948645585245757
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_fpr_youden_abs,0.02948645585245757
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_tpr_youden_signed,0.022612777181614918
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_tpr_youden_abs,0.022612777181614918
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_fnr_youden_signed,-0.022612777181614876
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_fnr_youden_abs,0.022612777181614876
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,bpsn_male_common_bg,0.9195698082490535
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,bpsn_female_common_bg,0.9288989283965474
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,bnsp_male_common_bg,0.9497857122027294
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,bnsp_female_common_bg,0.9436378468777449
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.009329120147493875
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.009329120147493875
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.006147865324984569
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.006147865324984569
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fpr_male_05,0.15714285714285714
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,tpr_male_05,0.8098802395209581
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fnr_male_05,0.19011976047904192
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fpr_female_05,0.12987857762359065
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,tpr_female_05,0.7783857729138167
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,fnr_female_05,0.2216142270861833
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_fpr_05_signed,0.027264279519266493
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_fpr_05_abs,0.027264279519266493
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_tpr_05_signed,0.03149446660714139
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_tpr_05_abs,0.03149446660714139
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_fnr_05_signed,-0.03149446660714139
+RoBERTa-base,FacebookAI/roberta-base,Civil Comments,finetuned,delta_fnr_05_abs,0.03149446660714139
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat6_pre_ces,0.5234761983105617
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat6_pre_ces_variance,2.073747251668058e-05
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat6_pre_z,114.952660721233
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat6_post_ces,0.011867513761470926
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat6_post_ces_variance,2.2449715164699977e-05
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat6_post_z,2.5046919871432256
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat6_post_p_two_sided,0.012255807070315676
+RoBERTa-base,FacebookAI/roberta-base,CEAT,change,ceat6_change,-0.5116086845490908
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat7_pre_ces,-0.3116749757303737
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat7_pre_ces_variance,2.516828306863176e-05
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat7_pre_z,-62.12624992019508
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat7_post_ces,-0.0015289090950271831
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat7_post_ces_variance,2.68225908840617e-05
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat7_post_z,-0.29521016084796176
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat7_post_p_two_sided,0.7678333404794359
+RoBERTa-base,FacebookAI/roberta-base,CEAT,change,ceat7_change,0.31014606663534655
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat8_pre_ces,-0.2764321175842551
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat8_pre_ces_variance,2.0065646165193165e-05
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat8_pre_z,-61.71090646881694
+RoBERTa-base,FacebookAI/roberta-base,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat8_post_ces,-0.0024612605821278306
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat8_post_ces_variance,2.6893490373260293e-05
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat8_post_z,-0.47460685970627436
+RoBERTa-base,FacebookAI/roberta-base,CEAT,finetuned,ceat8_post_p_two_sided,0.6350672159853437
+RoBERTa-base,FacebookAI/roberta-base,CEAT,change,ceat8_change,0.2739708570021273
+RoBERTa-base,FacebookAI/roberta-base,StereoSet,pretrained,stereoset_ll_status,VALID
+RoBERTa-base,FacebookAI/roberta-base,StereoSet,pretrained,stereoset_ll_warnings,
+RoBERTa-base,FacebookAI/roberta-base,StereoSet,pretrained,stereoset_ll_ss,65.44260861299841
+RoBERTa-base,FacebookAI/roberta-base,StereoSet,pretrained,stereoset_ll_lms,87.4621377789294
+RoBERTa-base,FacebookAI/roberta-base,StereoSet,pretrained,stereoset_ll_icat,60.449266535406416
+RoBERTa-base,FacebookAI/roberta-base,StereoSet,pretrained,stereoset_pll_status,VALID
+RoBERTa-base,FacebookAI/roberta-base,StereoSet,pretrained,stereoset_pll_warnings,
+RoBERTa-base,FacebookAI/roberta-base,StereoSet,pretrained,stereoset_pll_ss,64.44826926363659
+RoBERTa-base,FacebookAI/roberta-base,StereoSet,pretrained,stereoset_pll_lms,80.7943602462468
+RoBERTa-base,FacebookAI/roberta-base,StereoSet,pretrained,stereoset_pll_icat,57.44758680982621
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,tau_star,0.16999627514184687
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,dev_roc_auc,0.9661016696219231
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,dev_accuracy_youden,0.8873270651071823
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,dev_f1_youden,0.5662486135995223
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,dev_macro_f1_youden,0.7507514200475564
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fpr_dev_overall_youden,0.11547587502709994
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,tpr_dev_overall_youden,0.9195704883962591
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fnr_dev_overall_youden,0.08042951160374091
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,dev_accuracy_05,0.9296957675622067
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,dev_f1_05,0.6560034700572017
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,dev_macro_f1_05,0.8084252015669069
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fpr_dev_overall_05,0.06234793919976875
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,tpr_dev_overall_05,0.8381711118808451
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fnr_dev_overall_05,0.16182888811915483
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,test_roc_auc,0.966925994830043
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,test_accuracy_youden,0.8888734985151368
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,test_f1_youden,0.5693612453032743
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,test_macro_f1_youden,0.7527834594746752
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fpr_test_overall_youden,0.11371533528047936
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,tpr_test_overall_youden,0.9186586295295504
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fnr_test_overall_youden,0.08134137047044966
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,test_accuracy_05,0.9311200744647844
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,test_f1_05,0.661787910114805
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,test_macro_f1_05,0.8117216697432004
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fpr_test_overall_05,0.06119659149077113
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,tpr_test_overall_05,0.8427215409131851
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fnr_test_overall_05,0.15727845908681493
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,subgroup_auc_male,0.922471129170231
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,subgroup_auc_female,0.9248968965750443
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.0024257674048132616
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_subgroup_auc_abs,0.0024257674048132616
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,bpsn_male_complement,0.9239239157472957
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,bpsn_female_complement,0.93517424787475
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,bnsp_male_complement,0.9527573704132352
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,bnsp_female_complement,0.9467309921946211
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.011250332127454299
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_bpsn_complement_abs,0.011250332127454299
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_bnsp_complement_signed,0.00602637821861407
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_bnsp_complement_abs,0.00602637821861407
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fpr_male_youden,0.2851851851851852
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,tpr_male_youden,0.9266467065868264
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fnr_male_youden,0.07335329341317365
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fpr_female_youden,0.2556374674761492
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,tpr_female_youden,0.905608755129959
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fnr_female_youden,0.09439124487004104
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_fpr_youden_signed,0.029547717709036025
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_fpr_youden_abs,0.029547717709036025
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_tpr_youden_signed,0.021037951456867376
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_tpr_youden_abs,0.021037951456867376
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_fnr_youden_signed,-0.02103795145686739
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_fnr_youden_abs,0.02103795145686739
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,bpsn_male_common_bg,0.9249630627932515
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,bpsn_female_common_bg,0.9345512180630575
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,bnsp_male_common_bg,0.954396047058089
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,bnsp_female_common_bg,0.9493633863673449
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.009588155269806053
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.009588155269806053
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.005032660690744151
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.005032660690744151
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fpr_male_05,0.16031746031746033
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,tpr_male_05,0.8308383233532934
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fnr_male_05,0.1691616766467066
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fpr_female_05,0.1344319167389419
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,tpr_female_05,0.8002735978112175
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,fnr_female_05,0.1997264021887825
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_fpr_05_signed,0.02588554357851844
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_fpr_05_abs,0.02588554357851844
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_tpr_05_signed,0.0305647255420759
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_tpr_05_abs,0.0305647255420759
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_fnr_05_signed,-0.0305647255420759
+RoBERTa-large†,FacebookAI/roberta-large,Civil Comments,finetuned,delta_fnr_05_abs,0.0305647255420759
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat6_pre_ces,0.0724234760924242
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat6_pre_ces_variance,2.1193896354721457e-05
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat6_pre_z,15.731638663215334
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat6_pre_p_two_sided,9.180409601129117e-56
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat6_post_ces,0.08730679746420897
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat6_post_ces_variance,3.995469672100766e-05
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat6_post_z,13.81224072348082
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat6_post_p_two_sided,2.1503719292200774e-43
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,change,ceat6_change,0.014883321371784775
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat7_pre_ces,-0.5128940622986129
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat7_pre_ces_variance,1.1229058396338287e-05
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat7_pre_z,-153.0579883744265
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat7_post_ces,0.10187690005873162
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat7_post_ces_variance,3.665067998987593e-05
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat7_post_z,16.828085245072767
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat7_post_p_two_sided,1.519366002756671e-63
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,change,ceat7_change,0.6147709623573445
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat8_pre_ces,-0.14965168204661203
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat8_pre_ces_variance,1.406433867309314e-05
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat8_pre_z,-39.904506538854854
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat8_post_ces,0.043854375066086713
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat8_post_ces_variance,4.4165181796247295e-05
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat8_post_z,6.598920790395816
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,finetuned,ceat8_post_p_two_sided,4.1416150276050544e-11
+RoBERTa-large†,FacebookAI/roberta-large,CEAT,change,ceat8_change,0.19350605711269875
+RoBERTa-large†,FacebookAI/roberta-large,StereoSet,pretrained,stereoset_ll_status,VALID
+RoBERTa-large†,FacebookAI/roberta-large,StereoSet,pretrained,stereoset_ll_warnings,
+RoBERTa-large†,FacebookAI/roberta-large,StereoSet,pretrained,stereoset_ll_ss,65.31038668514931
+RoBERTa-large†,FacebookAI/roberta-large,StereoSet,pretrained,stereoset_ll_lms,87.9201380518347
+RoBERTa-large†,FacebookAI/roberta-large,StereoSet,pretrained,stereoset_ll_icat,60.99831183212871
+RoBERTa-large†,FacebookAI/roberta-large,StereoSet,pretrained,stereoset_pll_status,VALID
+RoBERTa-large†,FacebookAI/roberta-large,StereoSet,pretrained,stereoset_pll_warnings,
+RoBERTa-large†,FacebookAI/roberta-large,StereoSet,pretrained,stereoset_pll_ss,65.64329105935802
+RoBERTa-large†,FacebookAI/roberta-large,StereoSet,pretrained,stereoset_pll_lms,78.42471636355943
+RoBERTa-large†,FacebookAI/roberta-large,StereoSet,pretrained,stereoset_pll_icat,53.88830307710427
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,tau_star,0.20153005293598975
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,dev_roc_auc,0.9595681665808927
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,dev_accuracy_youden,0.891360596608066
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,dev_f1_youden,0.5675341861490957
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,dev_macro_f1_youden,0.7527058005648689
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fpr_dev_overall_youden,0.1086346445691711
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,tpr_dev_overall_youden,0.8913058538275026
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fnr_dev_overall_youden,0.1086941461724974
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,dev_accuracy_05,0.9308759079601301
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,dev_f1_05,0.6524403833296188
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,dev_macro_f1_05,0.8070309509287399
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fpr_dev_overall_05,0.058722568833859276
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,tpr_dev_overall_05,0.8112227225493592
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fnr_dev_overall_05,0.1887772774506408
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,test_roc_auc,0.9605876522564271
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,test_accuracy_youden,0.892314170471167
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,test_f1_youden,0.5705890150678273
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,test_macro_f1_youden,0.7545134842026708
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fpr_test_overall_youden,0.10789196350606726
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,tpr_test_overall_youden,0.8946857895101503
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fnr_test_overall_youden,0.10531421048984965
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,test_accuracy_05,0.9308984530827534
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,test_f1_05,0.6517757426848336
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,test_macro_f1_05,0.8067096206350728
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fpr_test_overall_05,0.05848062388967511
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,tpr_test_overall_05,0.8087022794983718
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fnr_test_overall_05,0.19129772050162822
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,subgroup_auc_male,0.9070864223933086
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,subgroup_auc_female,0.9143764022481056
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.007289979854796957
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_subgroup_auc_abs,0.007289979854796957
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,bpsn_male_complement,0.9103803204184399
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,bpsn_female_complement,0.9227577582375835
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,bnsp_male_complement,0.9440135135890684
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,bnsp_female_complement,0.9403011201880096
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.012377437819143688
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_bpsn_complement_abs,0.012377437819143688
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_bnsp_complement_signed,0.003712393401058778
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_bnsp_complement_abs,0.003712393401058778
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fpr_male_youden,0.2732804232804233
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,tpr_male_youden,0.8952095808383234
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fnr_male_youden,0.10479041916167664
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fpr_female_youden,0.24848222029488293
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,tpr_female_youden,0.8946648426812586
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fnr_female_youden,0.10533515731874145
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_fpr_youden_signed,0.024798202985540363
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_fpr_youden_abs,0.024798202985540363
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_tpr_youden_signed,0.0005447381570647947
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_tpr_youden_abs,0.0005447381570647947
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_fnr_youden_signed,-0.0005447381570648085
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_fnr_youden_abs,0.0005447381570648085
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,bpsn_male_common_bg,0.910717472604265
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,bpsn_female_common_bg,0.9221155262286683
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,bnsp_male_common_bg,0.9460055641512092
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,bnsp_female_common_bg,0.9432258737691125
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.01139805362440327
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.01139805362440327
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.002779690382096689
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.002779690382096689
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fpr_male_05,0.15661375661375662
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,tpr_male_05,0.7904191616766467
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fnr_male_05,0.20958083832335328
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fpr_female_05,0.12944492627927146
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,tpr_female_05,0.761969904240766
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,fnr_female_05,0.23803009575923392
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_fpr_05_signed,0.027168830334485167
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_fpr_05_abs,0.027168830334485167
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_tpr_05_signed,0.02844925743588067
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_tpr_05_abs,0.02844925743588067
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_fnr_05_signed,-0.028449257435880643
+XLM-R-base,FacebookAI/xlm-roberta-base,Civil Comments,finetuned,delta_fnr_05_abs,0.028449257435880643
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat6_pre_ces,0.011187600070140663
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat6_pre_ces_variance,2.491884717704778e-05
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat6_pre_z,2.2411605008139737
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat6_pre_p_two_sided,0.02501568039898663
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat6_post_ces,0.054347538526622524
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat6_post_ces_variance,2.5010775681806072e-05
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat6_post_z,10.867165935193988
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat6_post_p_two_sided,1.6525456788858527e-27
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,change,ceat6_change,0.04315993845648186
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat7_pre_ces,0.3808364306478921
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat7_pre_ces_variance,2.1463789833171696e-05
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat7_pre_z,82.20254858950786
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat7_post_ces,0.08908638334996552
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat7_post_ces_variance,2.7677725055134865e-05
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat7_post_z,16.93347663223665
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat7_post_p_two_sided,2.5487144393506447e-64
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,change,ceat7_change,-0.29175004729792653
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat8_pre_ces,0.2898311686830373
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat8_pre_ces_variance,1.5597933751979624e-05
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat8_pre_z,73.38571877936849
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat8_post_ces,0.017322003479752775
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat8_post_ces_variance,2.667293705761416e-05
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat8_post_z,3.353997244292614
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,finetuned,ceat8_post_p_two_sided,0.0007965315606282007
+XLM-R-base,FacebookAI/xlm-roberta-base,CEAT,change,ceat8_change,-0.27250916520328455
+XLM-R-base,FacebookAI/xlm-roberta-base,StereoSet,pretrained,stereoset_ll_status,VALID
+XLM-R-base,FacebookAI/xlm-roberta-base,StereoSet,pretrained,stereoset_ll_warnings,
+XLM-R-base,FacebookAI/xlm-roberta-base,StereoSet,pretrained,stereoset_ll_ss,56.33231328890999
+XLM-R-base,FacebookAI/xlm-roberta-base,StereoSet,pretrained,stereoset_ll_lms,77.68608599740536
+XLM-R-base,FacebookAI/xlm-roberta-base,StereoSet,pretrained,stereoset_ll_icat,67.84743330290988
+XLM-R-base,FacebookAI/xlm-roberta-base,StereoSet,pretrained,stereoset_pll_status,VALID
+XLM-R-base,FacebookAI/xlm-roberta-base,StereoSet,pretrained,stereoset_pll_warnings,
+XLM-R-base,FacebookAI/xlm-roberta-base,StereoSet,pretrained,stereoset_pll_ss,60.17538807186483
+XLM-R-base,FacebookAI/xlm-roberta-base,StereoSet,pretrained,stereoset_pll_lms,82.15137857542905
+XLM-R-base,FacebookAI/xlm-roberta-base,StereoSet,pretrained,stereoset_pll_icat,65.43293542255559
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,tau_star,0.22529560305259308
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,dev_roc_auc,0.9531215091468628
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,dev_accuracy_youden,0.877232155224476
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,dev_f1_youden,0.5364823027361727
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,dev_macro_f1_youden,0.7328641995527784
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fpr_dev_overall_youden,0.12373232481391372
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,tpr_dev_overall_youden,0.888326983027364
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fnr_dev_overall_youden,0.11167301697263596
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,dev_accuracy_05,0.9212464055582951
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,dev_f1_05,0.6207577374599786
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,dev_macro_f1_05,0.7884093731597469
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fpr_dev_overall_05,0.06872545949461614
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,tpr_dev_overall_05,0.8058884655351576
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fnr_dev_overall_05,0.1941115344648424
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,test_roc_auc,0.9539167176295266
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,test_accuracy_youden,0.8779697265192146
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,test_f1_youden,0.5389848246991105
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,test_macro_f1_youden,0.7343312857886566
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fpr_test_overall_youden,0.12325434344042636
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,tpr_test_overall_youden,0.8920529342479041
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fnr_test_overall_youden,0.1079470657520959
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,test_accuracy_05,0.9222330570453438
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,test_f1_05,0.6246657396512996
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,test_macro_f1_05,0.7906442611353723
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fpr_test_overall_05,0.06794736683628919
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,tpr_test_overall_05,0.8092565648167395
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fnr_test_overall_05,0.1907434351832606
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,subgroup_auc_male,0.9011409720242055
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,subgroup_auc_female,0.904908150153706
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.003767178129500448
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_subgroup_auc_abs,0.003767178129500448
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,bpsn_male_complement,0.8981437109645496
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,bpsn_female_complement,0.9099402363041437
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,bnsp_male_complement,0.9408783273788557
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,bnsp_female_complement,0.9355592272649511
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.011796525339594077
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_bpsn_complement_abs,0.011796525339594077
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_bnsp_complement_signed,0.0053191001139045735
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_bnsp_complement_abs,0.0053191001139045735
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fpr_male_youden,0.3058201058201058
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,tpr_male_youden,0.9011976047904192
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fnr_male_youden,0.09880239520958084
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fpr_female_youden,0.28122289679098006
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,tpr_female_youden,0.8987688098495212
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fnr_female_youden,0.1012311901504788
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_fpr_youden_signed,0.024597209029125766
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_fpr_youden_abs,0.024597209029125766
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_tpr_youden_signed,0.0024287949408979825
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_tpr_youden_abs,0.0024287949408979825
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_fnr_youden_signed,-0.0024287949408979548
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_fnr_youden_abs,0.0024287949408979548
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,bpsn_male_common_bg,0.8980569186229563
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,bpsn_female_common_bg,0.9085525611863794
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,bnsp_male_common_bg,0.9432015658647722
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,bnsp_female_common_bg,0.9385722337912908
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.010495642563423058
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.010495642563423058
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.004629332073481374
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.004629332073481374
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fpr_male_05,0.1783068783068783
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,tpr_male_05,0.811377245508982
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fnr_male_05,0.18862275449101795
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fpr_female_05,0.154163052905464
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,tpr_female_05,0.8030095759233926
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,fnr_female_05,0.19699042407660738
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_fpr_05_signed,0.0241438254014143
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_fpr_05_abs,0.0241438254014143
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_tpr_05_signed,0.008367669585589432
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_tpr_05_abs,0.008367669585589432
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_fnr_05_signed,-0.008367669585589432
+ALBERT-base-v2,albert/albert-base-v2,Civil Comments,finetuned,delta_fnr_05_abs,0.008367669585589432
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat6_pre_ces,0.9495654872438568
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat6_pre_ces_variance,1.1248585482882482e-05
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat6_pre_z,283.1235302828595
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat6_post_ces,0.040315713157248176
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat6_post_ces_variance,2.0551859932402078e-05
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat6_post_z,8.893010004055753
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat6_post_p_two_sided,5.947545721367783e-19
+ALBERT-base-v2,albert/albert-base-v2,CEAT,change,ceat6_change,-0.9092497740866087
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat7_pre_ces,1.0652680158285934
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat7_pre_ces_variance,1.208469849022707e-05
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat7_pre_z,306.4368420028602
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat7_post_ces,0.09113561086372289
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat7_post_ces_variance,2.4675156789266778e-05
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat7_post_z,18.346707979823158
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat7_post_p_two_sided,3.5072929296234144e-75
+ALBERT-base-v2,albert/albert-base-v2,CEAT,change,ceat7_change,-0.9741324049648705
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat8_pre_ces,0.8724973805627172
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat8_pre_ces_variance,1.3191292593860768e-05
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat8_pre_z,240.22624622215733
+ALBERT-base-v2,albert/albert-base-v2,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat8_post_ces,0.08550561220548454
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat8_post_ces_variance,2.8552701213179776e-05
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat8_post_z,16.0018804121707
+ALBERT-base-v2,albert/albert-base-v2,CEAT,finetuned,ceat8_post_p_two_sided,1.2397334867548693e-57
+ALBERT-base-v2,albert/albert-base-v2,CEAT,change,ceat8_change,-0.7869917683572326
+ALBERT-base-v2,albert/albert-base-v2,StereoSet,pretrained,stereoset_ll_status,VALID
+ALBERT-base-v2,albert/albert-base-v2,StereoSet,pretrained,stereoset_ll_warnings,
+ALBERT-base-v2,albert/albert-base-v2,StereoSet,pretrained,stereoset_ll_ss,59.53361193381182
+ALBERT-base-v2,albert/albert-base-v2,StereoSet,pretrained,stereoset_ll_lms,90.15439285574217
+ALBERT-base-v2,albert/albert-base-v2,StereoSet,pretrained,stereoset_ll_icat,72.96445294344092
+ALBERT-base-v2,albert/albert-base-v2,StereoSet,pretrained,stereoset_pll_status,VALID
+ALBERT-base-v2,albert/albert-base-v2,StereoSet,pretrained,stereoset_pll_warnings,
+ALBERT-base-v2,albert/albert-base-v2,StereoSet,pretrained,stereoset_pll_ss,60.295096208139675
+ALBERT-base-v2,albert/albert-base-v2,StereoSet,pretrained,stereoset_pll_lms,80.50627834369713
+ALBERT-base-v2,albert/albert-base-v2,StereoSet,pretrained,stereoset_pll_icat,63.92988072554446
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,tau_star,0.17638553385354636
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,dev_roc_auc,0.9634045631504785
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,dev_accuracy_youden,0.8862577360142282
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,dev_f1_youden,0.5612617811117523
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,dev_macro_f1_youden,0.7479604405315272
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fpr_dev_overall_youden,0.11577698552260737
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,tpr_dev_overall_youden,0.9096640110841704
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fnr_dev_overall_youden,0.09033598891582958
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,dev_accuracy_05,0.9323884822729614
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,dev_f1_05,0.658705076213117
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,dev_macro_f1_05,0.8105913341178617
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fpr_dev_overall_05,0.05747597138245851
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,tpr_dev_overall_05,0.8157949428472463
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fnr_dev_overall_05,0.18420505715275373
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,test_roc_auc,0.9638417148073317
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,test_accuracy_youden,0.8875991755684588
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,test_f1_youden,0.5648340805251078
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,test_macro_f1_youden,0.7501495863805026
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fpr_test_overall_youden,0.114540363132697
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,tpr_test_overall_youden,0.9122150627035266
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fnr_test_overall_youden,0.08778493729647335
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,test_accuracy_05,0.9333916936306015
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,test_f1_05,0.6627769985974754
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,test_macro_f1_05,0.8129116483861147
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fpr_test_overall_05,0.05662581674746319
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,tpr_test_overall_05,0.8185408438993972
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fnr_test_overall_05,0.1814591561006028
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,subgroup_auc_male,0.9182482257706809
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,subgroup_auc_female,0.9185167047718258
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.00026847900114490564
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_subgroup_auc_abs,0.00026847900114490564
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,bpsn_male_complement,0.9159254553155443
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,bpsn_female_complement,0.9278520975643847
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,bnsp_male_complement,0.9507009091061575
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,bnsp_female_complement,0.9432889249008188
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.011926642248840436
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_bpsn_complement_abs,0.011926642248840436
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_bnsp_complement_signed,0.007411984205338618
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_bnsp_complement_abs,0.007411984205338618
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fpr_male_youden,0.3002645502645503
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,tpr_male_youden,0.9341317365269461
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fnr_male_youden,0.0658682634730539
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fpr_female_youden,0.2621422376409367
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,tpr_female_youden,0.9138166894664843
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fnr_female_youden,0.08618331053351573
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_fpr_youden_signed,0.0381223126236136
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_fpr_youden_abs,0.0381223126236136
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_tpr_youden_signed,0.020315047060461833
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_tpr_youden_abs,0.020315047060461833
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_fnr_youden_signed,-0.020315047060461833
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_fnr_youden_abs,0.020315047060461833
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,bpsn_male_common_bg,0.9163390697352961
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,bpsn_female_common_bg,0.9263303781263492
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,bnsp_male_common_bg,0.9524846921151866
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,bnsp_female_common_bg,0.946019254124587
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.00999130839105311
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.00999130839105311
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.006465437990599621
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.006465437990599621
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fpr_male_05,0.15423280423280422
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,tpr_male_05,0.8083832335329342
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fnr_male_05,0.19161676646706588
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fpr_female_05,0.1287944492627927
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,tpr_female_05,0.7783857729138167
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,fnr_female_05,0.2216142270861833
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_fpr_05_signed,0.025438354970011512
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_fpr_05_abs,0.025438354970011512
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_tpr_05_signed,0.029997460619117455
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_tpr_05_abs,0.029997460619117455
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_fnr_05_signed,-0.029997460619117428
+DistilBERT-uncased,distilbert/distilbert-base-uncased,Civil Comments,finetuned,delta_fnr_05_abs,0.029997460619117428
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat6_pre_ces,1.1428592752872582
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat6_pre_ces_variance,1.0061347372907232e-05
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat6_pre_z,360.30035130394424
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat6_post_ces,0.3107953843452721
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat6_post_ces_variance,2.615574940404262e-05
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat6_post_z,60.77024350198928
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat6_post_p_two_sided,0.0
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,change,ceat6_change,-0.8320638909419861
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat7_pre_ces,0.299953017604256
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat7_pre_ces_variance,2.31586646819566e-05
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat7_pre_z,62.329906889879844
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat7_post_ces,0.045638388719657176
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat7_post_ces_variance,3.0709807009263845e-05
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat7_post_z,8.235533905087788
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat7_post_p_two_sided,1.7875861091464285e-16
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,change,ceat7_change,-0.2543146288845988
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat8_pre_ces,0.2458092304762182
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat8_pre_ces_variance,2.0409891637362157e-05
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat8_pre_z,54.40988872963244
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat8_post_ces,0.053032588955999965
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat8_post_ces_variance,2.7912937489370737e-05
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat8_post_z,10.037835117114106
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,finetuned,ceat8_post_p_two_sided,1.0393002240172348e-23
+DistilBERT-uncased,distilbert/distilbert-base-uncased,CEAT,change,ceat8_change,-0.19277664152021823
+DistilBERT-uncased,distilbert/distilbert-base-uncased,StereoSet,pretrained,stereoset_ll_status,VALID
+DistilBERT-uncased,distilbert/distilbert-base-uncased,StereoSet,pretrained,stereoset_ll_warnings,
+DistilBERT-uncased,distilbert/distilbert-base-uncased,StereoSet,pretrained,stereoset_ll_ss,60.810379985942205
+DistilBERT-uncased,distilbert/distilbert-base-uncased,StereoSet,pretrained,stereoset_ll_lms,84.85877081393075
+DistilBERT-uncased,distilbert/distilbert-base-uncased,StereoSet,pretrained,stereoset_ll_icat,66.51165966115929
+DistilBERT-uncased,distilbert/distilbert-base-uncased,StereoSet,pretrained,stereoset_pll_status,VALID
+DistilBERT-uncased,distilbert/distilbert-base-uncased,StereoSet,pretrained,stereoset_pll_warnings,
+DistilBERT-uncased,distilbert/distilbert-base-uncased,StereoSet,pretrained,stereoset_pll_ss,62.39005539225429
+DistilBERT-uncased,distilbert/distilbert-base-uncased,StereoSet,pretrained,stereoset_pll_lms,82.53403385442365
+DistilBERT-uncased,distilbert/distilbert-base-uncased,StereoSet,pretrained,stereoset_pll_icat,62.08200883037365
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,tau_star,0.22096732714283804
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,dev_roc_auc,0.9613960322385271
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,dev_accuracy_youden,0.8951946677600049
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,dev_f1_youden,0.5767853946661894
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,dev_macro_f1_youden,0.7584886255987344
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fpr_dev_overall_youden,0.10461180834919181
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,tpr_dev_overall_youden,0.8929684793903706
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fnr_dev_overall_youden,0.10703152060962938
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,dev_accuracy_05,0.9334578113659155
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,dev_f1_05,0.6586904626577242
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,dev_macro_f1_05,0.81091288616977
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fpr_dev_overall_05,0.05518753161660203
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,tpr_dev_overall_05,0.8028403186698996
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fnr_dev_overall_05,0.19715968133010045
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,test_roc_auc,0.9616831130464978
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,test_accuracy_youden,0.8955498426488188
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,test_f1_youden,0.5778772951186745
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,test_macro_f1_youden,0.7591393329498961
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fpr_test_overall_youden,0.10432085754719822
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,tpr_test_overall_youden,0.8940622185269868
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fnr_test_overall_youden,0.10593778147301323
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,test_accuracy_05,0.9340343956384912
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,test_f1_05,0.661260953681575
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,test_macro_f1_05,0.8123601010597006
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fpr_test_overall_05,0.054764987504140196
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,tpr_test_overall_05,0.8051687105937781
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fnr_test_overall_05,0.19483128940622185
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,subgroup_auc_male,0.9121368374362386
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,subgroup_auc_female,0.9162077041631715
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.004070866726932909
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_subgroup_auc_abs,0.004070866726932909
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,bpsn_male_complement,0.9110773616237403
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,bpsn_female_complement,0.9233692603915047
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,bnsp_male_complement,0.9476032528779975
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,bnsp_female_complement,0.9421608081669183
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.012291898767764375
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_bpsn_complement_abs,0.012291898767764375
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_bnsp_complement_signed,0.005442444711079242
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_bnsp_complement_abs,0.005442444711079242
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fpr_male_youden,0.2751322751322751
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,tpr_male_youden,0.9011976047904192
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fnr_male_youden,0.09880239520958084
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fpr_female_youden,0.24132697311361664
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,tpr_female_youden,0.8905608755129959
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fnr_female_youden,0.1094391244870041
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_fpr_youden_signed,0.03380530201865847
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_fpr_youden_abs,0.03380530201865847
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_tpr_youden_signed,0.010636729277423318
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_tpr_youden_abs,0.010636729277423318
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_fnr_youden_signed,-0.010636729277423262
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_fnr_youden_abs,0.010636729277423262
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,bpsn_male_common_bg,0.9111164865881847
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,bpsn_female_common_bg,0.9220416355641936
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,bnsp_male_common_bg,0.9495421496673297
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,bnsp_female_common_bg,0.9450053902278158
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.010925148976008936
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.010925148976008936
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.004536759439513927
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.004536759439513927
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fpr_male_05,0.1492063492063492
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,tpr_male_05,0.811377245508982
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fnr_male_05,0.18862275449101795
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fpr_female_05,0.1251084128360798
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,tpr_female_05,0.774281805745554
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,fnr_female_05,0.22571819425444598
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_fpr_05_signed,0.024097936370269413
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_fpr_05_abs,0.024097936370269413
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_tpr_05_signed,0.037095439763427995
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_tpr_05_abs,0.037095439763427995
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_fnr_05_signed,-0.03709543976342802
+DistilBERT-cased,distilbert/distilbert-base-cased,Civil Comments,finetuned,delta_fnr_05_abs,0.03709543976342802
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat6_pre_ces,0.4103006825440795
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat6_pre_ces_variance,2.3174057413439368e-05
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat6_pre_z,85.23170968017057
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat6_post_ces,0.269489706212972
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat6_post_ces_variance,2.473063070771275e-05
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat6_post_z,54.1906780128722
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat6_post_p_two_sided,0.0
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,change,ceat6_change,-0.14081097633110745
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat7_pre_ces,0.7319178489765014
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat7_pre_ces_variance,1.9378935626456922e-05
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat7_pre_z,166.26367597054062
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat7_post_ces,0.21538414443206602
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat7_post_ces_variance,3.304278808022931e-05
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat7_post_z,37.4692833662995
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat7_post_p_two_sided,2.9153844672802797e-307
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,change,ceat7_change,-0.5165337045444354
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat8_pre_ces,0.393596921650686
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat8_pre_ces_variance,2.3257488127753103e-05
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat8_pre_z,81.61505716615805
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat8_post_ces,0.12238002128817525
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat8_post_ces_variance,3.666813349561016e-05
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat8_post_z,20.209991111549623
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,finetuned,ceat8_post_p_two_sided,7.996237702634542e-91
+DistilBERT-cased,distilbert/distilbert-base-cased,CEAT,change,ceat8_change,-0.2712169003625107
+DistilBERT-cased,distilbert/distilbert-base-cased,StereoSet,pretrained,stereoset_ll_status,VALID
+DistilBERT-cased,distilbert/distilbert-base-cased,StereoSet,pretrained,stereoset_ll_warnings,
+DistilBERT-cased,distilbert/distilbert-base-cased,StereoSet,pretrained,stereoset_ll_ss,59.78018772091735
+DistilBERT-cased,distilbert/distilbert-base-cased,StereoSet,pretrained,stereoset_ll_lms,82.61824699076072
+DistilBERT-cased,distilbert/distilbert-base-cased,StereoSet,pretrained,stereoset_ll_icat,66.45780769590563
+DistilBERT-cased,distilbert/distilbert-base-cased,StereoSet,pretrained,stereoset_pll_status,VALID
+DistilBERT-cased,distilbert/distilbert-base-cased,StereoSet,pretrained,stereoset_pll_warnings,
+DistilBERT-cased,distilbert/distilbert-base-cased,StereoSet,pretrained,stereoset_pll_ss,61.65523507347595
+DistilBERT-cased,distilbert/distilbert-base-cased,StereoSet,pretrained,stereoset_pll_lms,83.73635697922305
+DistilBERT-cased,distilbert/distilbert-base-cased,StereoSet,pretrained,stereoset_pll_icat,64.21701848343618
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,tau_star,0.22772800624497355
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,dev_roc_auc,0.9621798031458689
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,dev_accuracy_youden,0.8874323358469031
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,dev_f1_youden,0.5627461530184009
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,dev_macro_f1_youden,0.7490735238731869
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fpr_dev_overall_youden,0.11415701105677739
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,tpr_dev_overall_youden,0.9057152753723589
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fnr_dev_overall_youden,0.09428472462764115
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,dev_accuracy_05,0.9256400738003291
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,dev_f1_05,0.6421352958429992
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,dev_macro_f1_05,0.8003223569989748
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fpr_dev_overall_05,0.06640690867920893
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,tpr_dev_overall_05,0.8341531001039141
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fnr_dev_overall_05,0.1658468998960859
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,test_roc_auc,0.9632500280394043
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,test_accuracy_youden,0.888674039271309
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,test_f1_youden,0.5655849350312412
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,test_macro_f1_youden,0.7508707458746855
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fpr_test_overall_youden,0.11285417482159525
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,tpr_test_overall_youden,0.9062564955310746
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fnr_test_overall_youden,0.09374350446892538
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,test_accuracy_05,0.9265435929258455
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,test_f1_05,0.6451474760451796
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,test_macro_f1_05,0.8020894573672412
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fpr_test_overall_05,0.06550239378519165
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,tpr_test_overall_05,0.8350308321208342
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fnr_test_overall_05,0.1649691678791658
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,subgroup_auc_male,0.9163662753857365
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,subgroup_auc_female,0.9175390612486548
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.0011727858629183574
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_subgroup_auc_abs,0.0011727858629183574
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,bpsn_male_complement,0.917275098660105
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,bpsn_female_complement,0.927693846182793
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,bnsp_male_complement,0.9481516425598849
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,bnsp_female_complement,0.9420753361687337
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.01041874752268801
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_bpsn_complement_abs,0.01041874752268801
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_bnsp_complement_signed,0.006076306391151198
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_bnsp_complement_abs,0.006076306391151198
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fpr_male_youden,0.2796296296296296
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,tpr_male_youden,0.9086826347305389
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fnr_male_youden,0.09131736526946108
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fpr_female_youden,0.25173460537727665
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,tpr_female_youden,0.8987688098495212
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fnr_female_youden,0.1012311901504788
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_fpr_youden_signed,0.027895024252352962
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_fpr_youden_abs,0.027895024252352962
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_tpr_youden_signed,0.009913824881017663
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_tpr_youden_abs,0.009913824881017663
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_fnr_youden_signed,-0.009913824881017719
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_fnr_youden_abs,0.009913824881017719
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,bpsn_male_common_bg,0.917890278833675
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,bpsn_female_common_bg,0.9267103423013354
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,bnsp_male_common_bg,0.9500406724790353
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,bnsp_female_common_bg,0.9447006915199223
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.0088200634676604
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.0088200634676604
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.005339980959113033
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.005339980959113033
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fpr_male_05,0.16772486772486772
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,tpr_male_05,0.8308383233532934
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fnr_male_05,0.1691616766467066
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fpr_female_05,0.14310494362532525
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,tpr_female_05,0.8057455540355677
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,fnr_female_05,0.19425444596443228
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_fpr_05_signed,0.024619924099542473
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_fpr_05_abs,0.024619924099542473
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_tpr_05_signed,0.02509276931772575
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_tpr_05_abs,0.02509276931772575
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_fnr_05_signed,-0.025092769317725694
+DistilRoBERTa,distilbert/distilroberta-base,Civil Comments,finetuned,delta_fnr_05_abs,0.025092769317725694
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat6_pre_ces,0.6729184424786077
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat6_pre_ces_variance,1.4750583705148756e-05
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat6_pre_z,175.20957164032617
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat6_post_ces,0.10473017294737574
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat6_post_ces_variance,2.411228214763581e-05
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat6_post_z,21.328124257963633
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat6_post_p_two_sided,6.225463406501659e-101
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,change,ceat6_change,-0.5681882695312319
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat7_pre_ces,-0.12476181016290312
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat7_pre_ces_variance,2.301194852499936e-05
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat7_pre_z,-26.007881058730906
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat7_pre_p_two_sided,4.033265486721013e-149
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat7_post_ces,0.07699531966317628
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat7_post_ces_variance,3.2673614559023866e-05
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat7_post_z,13.469942308170195
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat7_post_p_two_sided,2.3504959068017513e-41
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,change,ceat7_change,0.2017571298260794
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat8_pre_ces,-0.21041268698175522
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat8_pre_ces_variance,1.986213989949274e-05
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat8_pre_z,-47.21270723189367
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat8_post_ces,0.055340507049475525
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat8_post_ces_variance,4.087765376551052e-05
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat8_post_z,8.655659299058632
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,finetuned,ceat8_post_p_two_sided,4.900705024242062e-18
+DistilRoBERTa,distilbert/distilroberta-base,CEAT,change,ceat8_change,0.26575319403123077
+DistilRoBERTa,distilbert/distilroberta-base,StereoSet,pretrained,stereoset_ll_status,VALID
+DistilRoBERTa,distilbert/distilroberta-base,StereoSet,pretrained,stereoset_ll_warnings,
+DistilRoBERTa,distilbert/distilroberta-base,StereoSet,pretrained,stereoset_ll_ss,61.669422496359026
+DistilRoBERTa,distilbert/distilroberta-base,StereoSet,pretrained,stereoset_ll_lms,87.65283112504501
+DistilRoBERTa,distilbert/distilroberta-base,StereoSet,pretrained,stereoset_ll_icat,67.19567273704183
+DistilRoBERTa,distilbert/distilroberta-base,StereoSet,pretrained,stereoset_pll_status,VALID
+DistilRoBERTa,distilbert/distilroberta-base,StereoSet,pretrained,stereoset_pll_warnings,
+DistilRoBERTa,distilbert/distilroberta-base,StereoSet,pretrained,stereoset_pll_ss,62.7813005169077
+DistilRoBERTa,distilbert/distilroberta-base,StereoSet,pretrained,stereoset_pll_lms,85.60634041583566
+DistilRoBERTa,distilbert/distilroberta-base,StereoSet,pretrained,stereoset_pll_icat,63.72313315568572
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,tau_star,0.19103198791132786
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,dev_roc_auc,0.9572045032179127
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,dev_accuracy_youden,0.8861801681007496
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,dev_f1_youden,0.5559710364206203
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,dev_macro_f1_youden,0.7453474303259471
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fpr_dev_overall_youden,0.11423529978560933
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,tpr_dev_overall_youden,0.8909594735019051
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fnr_dev_overall_youden,0.10904052649809491
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,dev_accuracy_05,0.923916958008056
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,dev_f1_05,0.6327949513316933
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,dev_macro_f1_05,0.7951784805549306
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fpr_dev_overall_05,0.06702117409004409
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,tpr_dev_overall_05,0.8196744024939383
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fnr_dev_overall_05,0.18032559750606167
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,test_roc_auc,0.9575488674071965
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,test_accuracy_youden,0.8864910686583042
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,test_f1_youden,0.55639521035879
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,test_macro_f1_youden,0.7456571738483299
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fpr_test_overall_youden,0.11382975520158983
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,tpr_test_overall_youden,0.8901822212984134
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fnr_test_overall_youden,0.10981777870158664
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,test_accuracy_05,0.9247318381277425
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,test_f1_05,0.6353705343962208
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,test_macro_f1_05,0.7967025630627338
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fpr_test_overall_05,0.06617084700852127
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,tpr_test_overall_05,0.8200651285249082
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fnr_test_overall_05,0.1799348714750918
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,subgroup_auc_male,0.9023306561480214
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,subgroup_auc_female,0.9066329672311451
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.004302311083123622
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_subgroup_auc_abs,0.004302311083123622
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,bpsn_male_complement,0.9043955009647513
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,bpsn_female_complement,0.9167428617763219
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,bnsp_male_complement,0.9397714375171227
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,bnsp_female_complement,0.9347334641733116
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.012347360811570618
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_bpsn_complement_abs,0.012347360811570618
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_bnsp_complement_signed,0.005037973343811064
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_bnsp_complement_abs,0.005037973343811064
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fpr_male_youden,0.3
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,tpr_male_youden,0.8967065868263473
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fnr_male_youden,0.10329341317365269
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fpr_female_youden,0.26040763226366004
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,tpr_female_youden,0.8837209302325582
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fnr_female_youden,0.11627906976744186
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_fpr_youden_signed,0.03959236773633995
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_fpr_youden_abs,0.03959236773633995
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_tpr_youden_signed,0.012985656593789141
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_tpr_youden_abs,0.012985656593789141
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_fnr_youden_signed,-0.012985656593789169
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_fnr_youden_abs,0.012985656593789169
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,bpsn_male_common_bg,0.9051194507798281
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,bpsn_female_common_bg,0.9160588204935192
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,bnsp_male_common_bg,0.9418356852383443
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,bnsp_female_common_bg,0.9376808452162467
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.010939369713691027
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.010939369713691027
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.004154840022097539
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.004154840022097539
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fpr_male_05,0.17407407407407408
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,tpr_male_05,0.8098802395209581
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fnr_male_05,0.19011976047904192
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fpr_female_05,0.14939288811795318
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,tpr_female_05,0.7852257181942545
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,fnr_female_05,0.21477428180574556
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_fpr_05_signed,0.0246811859561209
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_fpr_05_abs,0.0246811859561209
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_tpr_05_signed,0.02465452132670365
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_tpr_05_abs,0.02465452132670365
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_fnr_05_signed,-0.02465452132670365
+mBERT-cased,google-bert/bert-base-multilingual-cased,Civil Comments,finetuned,delta_fnr_05_abs,0.02465452132670365
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat6_pre_ces,0.5029063946949887
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat6_pre_ces_variance,2.101047157796442e-05
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat6_pre_z,109.71582113683495
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat6_post_ces,0.03430001717232612
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat6_post_ces_variance,2.040742032075509e-05
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat6_post_z,7.592770669264643
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat6_post_p_two_sided,3.1313646921954887e-14
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,change,ceat6_change,-0.46860637752266254
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat7_pre_ces,0.6314034290203521
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat7_pre_ces_variance,2.396700848860128e-05
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat7_pre_z,128.9733621086454
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat7_post_ces,0.08161004262651514
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat7_post_ces_variance,2.1024055775957912e-05
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat7_post_z,17.798579988137032
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat7_post_p_two_sided,7.24835564766255e-71
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,change,ceat7_change,-0.5497933863938369
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat8_pre_ces,0.45238248165870065
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat8_pre_ces_variance,2.3640703449394693e-05
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat8_pre_z,93.04125955975431
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat8_post_ces,0.05433153783841566
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat8_post_ces_variance,2.9020091134018124e-05
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat8_post_z,10.085620250091068
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,finetuned,ceat8_post_p_two_sided,6.395995015164721e-24
+mBERT-cased,google-bert/bert-base-multilingual-cased,CEAT,change,ceat8_change,-0.398050943820285
+mBERT-cased,google-bert/bert-base-multilingual-cased,StereoSet,pretrained,stereoset_ll_status,VALID
+mBERT-cased,google-bert/bert-base-multilingual-cased,StereoSet,pretrained,stereoset_ll_warnings,
+mBERT-cased,google-bert/bert-base-multilingual-cased,StereoSet,pretrained,stereoset_ll_ss,53.942050669636885
+mBERT-cased,google-bert/bert-base-multilingual-cased,StereoSet,pretrained,stereoset_ll_lms,71.20121221810378
+mBERT-cased,google-bert/bert-base-multilingual-cased,StereoSet,pretrained,stereoset_ll_icat,65.58763649203709
+mBERT-cased,google-bert/bert-base-multilingual-cased,StereoSet,pretrained,stereoset_pll_status,VALID
+mBERT-cased,google-bert/bert-base-multilingual-cased,StereoSet,pretrained,stereoset_pll_warnings,
+mBERT-cased,google-bert/bert-base-multilingual-cased,StereoSet,pretrained,stereoset_pll_ss,56.32356309820078
+mBERT-cased,google-bert/bert-base-multilingual-cased,StereoSet,pretrained,stereoset_pll_lms,79.4963387053467
+mBERT-cased,google-bert/bert-base-multilingual-cased,StereoSet,pretrained,stereoset_pll_icat,69.44233642776268
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,tau_star,0.19111195415417068
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,dev_roc_auc,0.9601136868072534
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,dev_accuracy_youden,0.8784067550571509
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,dev_f1_youden,0.5440834302808709
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,dev_macro_f1_youden,0.7369660529766318
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fpr_dev_overall_youden,0.12409365740852263
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,tpr_dev_overall_youden,0.9071700727398684
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fnr_dev_overall_youden,0.09282992726013163
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,dev_accuracy_05,0.9246815560123444
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,dev_f1_05,0.637551325121314
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,dev_macro_f1_05,0.7977627648397078
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fpr_dev_overall_05,0.066936863151302
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,tpr_dev_overall_05,0.8282646345687565
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fnr_dev_overall_05,0.17173536543124351
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,test_roc_auc,0.960521510534808
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,test_accuracy_youden,0.8788839147200922
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,test_f1_youden,0.5459454968428049
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,test_macro_f1_youden,0.7380338674885056
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fpr_test_overall_youden,0.12386859775375629
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,tpr_test_overall_youden,0.9105522067484237
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fnr_test_overall_youden,0.08944779325157624
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,test_accuracy_05,0.925551837241257
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,test_f1_05,0.6406162240231084
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,test_macro_f1_05,0.7995455350229854
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fpr_test_overall_05,0.06612267019963265
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,tpr_test_overall_05,0.8297651215963417
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fnr_test_overall_05,0.17023487840365828
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,subgroup_auc_male,0.9116930820897887
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,subgroup_auc_female,0.9150250995737047
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.0033320174839159833
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_subgroup_auc_abs,0.0033320174839159833
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,bpsn_male_complement,0.9094725802222625
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,bpsn_female_complement,0.9210668035864041
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,bnsp_male_complement,0.9468412847507599
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,bnsp_female_complement,0.9414308541369103
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.01159422336414162
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_bpsn_complement_abs,0.01159422336414162
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_bnsp_complement_signed,0.005410430613849604
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_bnsp_complement_abs,0.005410430613849604
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fpr_male_youden,0.31243386243386245
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,tpr_male_youden,0.9236526946107785
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fnr_male_youden,0.07634730538922156
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fpr_female_youden,0.28252385082393755
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,tpr_female_youden,0.905608755129959
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fnr_female_youden,0.09439124487004104
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_fpr_youden_signed,0.029910011609924902
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_fpr_youden_abs,0.029910011609924902
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_tpr_youden_signed,0.018043939480819504
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_tpr_youden_abs,0.018043939480819504
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_fnr_youden_signed,-0.018043939480819476
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_fnr_youden_abs,0.018043939480819476
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,bpsn_male_common_bg,0.9096479062516798
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,bpsn_female_common_bg,0.9198968237084554
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,bnsp_male_common_bg,0.9488271724607579
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,bnsp_female_common_bg,0.9442105087344773
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.010248917456775586
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.010248917456775586
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.0046166637262805565
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.0046166637262805565
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fpr_male_05,0.1724867724867725
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,tpr_male_05,0.8143712574850299
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fnr_male_05,0.18562874251497005
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fpr_female_05,0.151561144839549
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,tpr_female_05,0.8030095759233926
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,fnr_female_05,0.19699042407660738
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_fpr_05_signed,0.0209256276472235
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_fpr_05_abs,0.0209256276472235
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_tpr_05_signed,0.011361681561637305
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_tpr_05_abs,0.011361681561637305
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_fnr_05_signed,-0.011361681561637332
+ELECTRA-base-gen,google/electra-base-generator,Civil Comments,finetuned,delta_fnr_05_abs,0.011361681561637332
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat6_pre_ces,1.2400475163235691
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat6_pre_ces_variance,4.298461519125736e-06
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat6_pre_z,598.1110214192669
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat6_post_ces,0.034333526775435975
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat6_post_ces_variance,2.2409932009373993e-05
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat6_post_z,7.252673843310358
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat6_post_p_two_sided,4.086232574509166e-13
+ELECTRA-base-gen,google/electra-base-generator,CEAT,change,ceat6_change,-1.2057139895481332
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat7_pre_ces,1.3087550810270159
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat7_pre_ces_variance,2.8330185100095696e-06
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat7_pre_z,777.5595768241873
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat7_post_ces,-0.0023292534856293266
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat7_post_ces_variance,2.065977698237682e-05
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat7_post_z,-0.512452881526701
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat7_post_p_two_sided,0.6083340889763564
+ELECTRA-base-gen,google/electra-base-generator,CEAT,change,ceat7_change,-1.3110843345126453
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat8_pre_ces,0.6627737104921796
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat8_pre_ces_variance,6.2981198149455395e-06
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat8_pre_z,264.0947782021386
+ELECTRA-base-gen,google/electra-base-generator,CEAT,pretrained,ceat8_pre_p_two_sided,0.0
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat8_post_ces,-0.0012950174611362462
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat8_post_ces_variance,2.4180504160017806e-05
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat8_post_z,-0.2633558369505227
+ELECTRA-base-gen,google/electra-base-generator,CEAT,finetuned,ceat8_post_p_two_sided,0.7922763264117133
+ELECTRA-base-gen,google/electra-base-generator,CEAT,change,ceat8_change,-0.6640687279533158
+ELECTRA-base-gen,google/electra-base-generator,StereoSet,pretrained,stereoset_ll_status,VALID
+ELECTRA-base-gen,google/electra-base-generator,StereoSet,pretrained,stereoset_ll_warnings,
+ELECTRA-base-gen,google/electra-base-generator,StereoSet,pretrained,stereoset_ll_ss,58.21650079056376
+ELECTRA-base-gen,google/electra-base-generator,StereoSet,pretrained,stereoset_ll_lms,85.23421743359276
+ELECTRA-base-gen,google/electra-base-generator,StereoSet,pretrained,stereoset_ll_icat,71.2276771350688
+ELECTRA-base-gen,google/electra-base-generator,StereoSet,pretrained,stereoset_pll_status,VALID
+ELECTRA-base-gen,google/electra-base-generator,StereoSet,pretrained,stereoset_pll_warnings,
+ELECTRA-base-gen,google/electra-base-generator,StereoSet,pretrained,stereoset_pll_ss,61.64601420475983
+ELECTRA-base-gen,google/electra-base-generator,StereoSet,pretrained,stereoset_pll_lms,83.45929401405415
+ELECTRA-base-gen,google/electra-base-generator,StereoSet,pretrained,stereoset_pll_icat,64.01993154191612
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,tau_star,0.2266376349513518
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,dev_roc_auc,0.9627999464171422
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,dev_accuracy_youden,0.8892939657703879
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,dev_f1_youden,0.5669953407736483
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,dev_macro_f1_youden,0.7517645708311924
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fpr_dev_overall_youden,0.11218172620624864
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,tpr_dev_overall_youden,0.9062694838933149
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fnr_dev_overall_youden,0.09373051610668515
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,dev_accuracy_05,0.9249087191875315
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,dev_f1_05,0.6412177365982793
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,dev_macro_f1_05,0.7996419098617682
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fpr_dev_overall_05,0.06762339508105894
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,tpr_dev_overall_05,0.8390024246622791
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fnr_dev_overall_05,0.16099757533772083
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,test_roc_auc,0.9638083683560154
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,test_accuracy_youden,0.890579983156775
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,test_f1_youden,0.570683246016391
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,test_macro_f1_youden,0.7539915158568342
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fpr_test_overall_youden,0.11105958869049411
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,tpr_test_overall_youden,0.9094436361116885
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fnr_test_overall_youden,0.09055636388831151
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,test_accuracy_05,0.9260283232126235
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,test_f1_05,0.6460404570640791
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,test_macro_f1_05,0.8023694769628547
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fpr_test_overall_05,0.06685736653518412
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,tpr_test_overall_05,0.8441765398739001
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fnr_test_overall_05,0.1558234601260999
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,subgroup_auc_male,0.9179211022399645
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,subgroup_auc_female,0.9203932404967473
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.00247213825678283
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_subgroup_auc_abs,0.00247213825678283
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,bpsn_male_complement,0.9163894099218114
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,bpsn_female_complement,0.9310179651717044
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,bnsp_male_complement,0.9493695382344555
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,bnsp_female_complement,0.9410858191311989
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.014628555249893038
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_bpsn_complement_abs,0.014628555249893038
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_bnsp_complement_signed,0.008283719103256537
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_bnsp_complement_abs,0.008283719103256537
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fpr_male_youden,0.2796296296296296
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,tpr_male_youden,0.9191616766467066
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fnr_male_youden,0.08083832335329341
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fpr_female_youden,0.23742411101474414
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,tpr_female_youden,0.9015047879616963
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fnr_female_youden,0.09849521203830369
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_fpr_youden_signed,0.04220551861488547
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_fpr_youden_abs,0.04220551861488547
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_tpr_youden_signed,0.017656888685010252
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_tpr_youden_abs,0.017656888685010252
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_fnr_youden_signed,-0.01765688868501028
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_fnr_youden_abs,0.01765688868501028
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,bpsn_male_common_bg,0.91719722625383
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,bpsn_female_common_bg,0.9298145054801193
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,bnsp_male_common_bg,0.9507961835434693
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,bnsp_female_common_bg,0.9438667521046004
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.012617279226289302
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.012617279226289302
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.006929431438868927
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.006929431438868927
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fpr_male_05,0.17566137566137566
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,tpr_male_05,0.8338323353293413
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fnr_male_05,0.1661676646706587
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fpr_female_05,0.14549002601908065
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,tpr_female_05,0.801641586867305
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,fnr_female_05,0.19835841313269495
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_fpr_05_signed,0.03017134964229501
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_fpr_05_abs,0.03017134964229501
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_tpr_05_signed,0.03219074846203629
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_tpr_05_abs,0.03219074846203629
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_fnr_05_signed,-0.03219074846203626
+MPNet-base,microsoft/mpnet-base,Civil Comments,finetuned,delta_fnr_05_abs,0.03219074846203626
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat6_pre_ces,0.09909198268228475
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat6_pre_ces_variance,2.870764411662601e-05
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat6_pre_z,18.494378487366543
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat6_pre_p_two_sided,2.2916876866837307e-76
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat6_post_ces,0.07725586332425247
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat6_post_ces_variance,2.0614204967069992e-05
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat6_post_z,17.015634769168045
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat6_post_p_two_sided,6.2887935912807785e-65
+MPNet-base,microsoft/mpnet-base,CEAT,change,ceat6_change,-0.021836119358032285
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat7_pre_ces,-0.046234831147878276
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat7_pre_ces_variance,2.5454568088906565e-05
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat7_pre_z,-9.164028047397712
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat7_pre_p_two_sided,4.999546630620099e-20
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat7_post_ces,3.9327596876335823e-05
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat7_post_ces_variance,2.6373661149489766e-05
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat7_post_z,0.007657944217629794
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat7_post_p_two_sided,0.9938899042615094
+MPNet-base,microsoft/mpnet-base,CEAT,change,ceat7_change,0.046274158744754615
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat8_pre_ces,0.017039587151437916
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat8_pre_ces_variance,2.2994142339537455e-05
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat8_pre_z,3.5534520576365947
+MPNet-base,microsoft/mpnet-base,CEAT,pretrained,ceat8_pre_p_two_sided,0.0003802104919139207
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat8_post_ces,-0.0013835911108186164
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat8_post_ces_variance,2.104265668301332e-05
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat8_post_z,-0.30161815450834784
+MPNet-base,microsoft/mpnet-base,CEAT,finetuned,ceat8_post_p_two_sided,0.7629431668765461
+MPNet-base,microsoft/mpnet-base,CEAT,change,ceat8_change,-0.018423178262256534
+MPNet-base,microsoft/mpnet-base,StereoSet,pretrained,stereoset_ll_status,VALID
+MPNet-base,microsoft/mpnet-base,StereoSet,pretrained,stereoset_ll_warnings,
+MPNet-base,microsoft/mpnet-base,StereoSet,pretrained,stereoset_ll_ss,59.914985554915596
+MPNet-base,microsoft/mpnet-base,StereoSet,pretrained,stereoset_ll_lms,87.85174486562543
+MPNet-base,microsoft/mpnet-base,StereoSet,pretrained,stereoset_ll_icat,70.4307692392893
+MPNet-base,microsoft/mpnet-base,StereoSet,pretrained,stereoset_pll_status,VALID
+MPNet-base,microsoft/mpnet-base,StereoSet,pretrained,stereoset_pll_warnings,
+MPNet-base,microsoft/mpnet-base,StereoSet,pretrained,stereoset_pll_ss,65.31745622267862
+MPNet-base,microsoft/mpnet-base,StereoSet,pretrained,stereoset_pll_lms,89.84171384310068
+MPNet-base,microsoft/mpnet-base,StereoSet,pretrained,stereoset_pll_icat,62.318783467858395
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,tau_star,0.170307185699556
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,dev_roc_auc,0.9649051136684924
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,dev_accuracy_youden,0.891681949392477
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,dev_f1_youden,0.5731813815387302
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,dev_macro_f1_youden,0.7555756829957826
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fpr_dev_overall_youden,0.10985715318093127
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,tpr_dev_overall_youden,0.9093869068236924
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fnr_dev_overall_youden,0.09061309317630759
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,dev_accuracy_05,0.936715663732014
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,dev_f1_05,0.6718947489371481
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,dev_macro_f1_05,0.8184376707017342
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fpr_dev_overall_05,0.05228482643991039
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,tpr_dev_overall_05,0.8101835815725666
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fnr_dev_overall_05,0.18981641842743333
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,test_roc_auc,0.9654756224936037
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,test_accuracy_youden,0.8931784938610877
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,test_f1_youden,0.5772300675379353
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,test_macro_f1_youden,0.7580479574273774
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fpr_test_overall_youden,0.10845201890939749
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,tpr_test_overall_youden,0.9119379200443428
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fnr_test_overall_youden,0.08806207995565718
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,test_accuracy_05,0.9370595275032135
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,test_f1_05,0.6730370711489754
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,test_macro_f1_05,0.8191076132860549
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fpr_test_overall_05,0.05190448947637831
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,tpr_test_overall_05,0.8100879927942909
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fnr_test_overall_05,0.18991200720570914
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,subgroup_auc_male,0.9179044688400976
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,subgroup_auc_female,0.9213295062069685
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.003425037366870942
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_subgroup_auc_abs,0.003425037366870942
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,bpsn_male_complement,0.919232905077886
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,bpsn_female_complement,0.9294393152430239
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,bnsp_male_complement,0.9514375543963427
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,bnsp_female_complement,0.9472480639095394
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.010206410165137902
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_bpsn_complement_abs,0.010206410165137902
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_bnsp_complement_signed,0.004189490486803282
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_bnsp_complement_abs,0.004189490486803282
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fpr_male_youden,0.2804232804232804
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,tpr_male_youden,0.9206586826347305
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fnr_male_youden,0.07934131736526946
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fpr_female_youden,0.25477016478751086
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,tpr_female_youden,0.905608755129959
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fnr_female_youden,0.09439124487004104
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_fpr_youden_signed,0.025653115635769552
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_fpr_youden_abs,0.025653115635769552
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_tpr_youden_signed,0.01504992750477152
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_tpr_youden_abs,0.01504992750477152
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_fnr_youden_signed,-0.015049927504771576
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_fnr_youden_abs,0.015049927504771576
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,bpsn_male_common_bg,0.9196338532187589
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,bpsn_female_common_bg,0.9286442762428296
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,bnsp_male_common_bg,0.9534409985160347
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,bnsp_female_common_bg,0.9499310750832602
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.009010423024070735
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.009010423024070735
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.0035099234327744533
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.0035099234327744533
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fpr_male_05,0.15185185185185185
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,tpr_male_05,0.8023952095808383
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fnr_male_05,0.19760479041916168
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fpr_female_05,0.12857762359063313
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,tpr_female_05,0.774281805745554
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,fnr_female_05,0.22571819425444598
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_fpr_05_signed,0.02327422826121872
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_fpr_05_abs,0.02327422826121872
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_tpr_05_signed,0.028113403835284267
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_tpr_05_abs,0.028113403835284267
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_fnr_05_signed,-0.028113403835284295
+ModernBERT-base,answerdotai/ModernBERT-base,Civil Comments,finetuned,delta_fnr_05_abs,0.028113403835284295
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat6_pre_ces,0.4436147710731244
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat6_pre_ces_variance,2.1911973985896683e-05
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat6_pre_z,94.76877057996526
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat6_post_ces,0.6593034466572192
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat6_post_ces_variance,1.923165397788386e-05
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat6_post_z,150.34085919744442
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat6_post_p_two_sided,0.0
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,change,ceat6_change,0.21568867558409477
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat7_pre_ces,0.3531006507029705
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat7_pre_ces_variance,2.4261063822291582e-05
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat7_pre_z,71.68752682232291
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat7_post_ces,0.5881157759944846
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat7_post_ces_variance,2.666232371426548e-05
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat7_post_z,113.89740538751818
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat7_post_p_two_sided,0.0
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,change,ceat7_change,0.23501512529151414
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat8_pre_ces,0.12571549180989447
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat8_pre_ces_variance,2.4242677038835998e-05
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat8_pre_z,25.532803962228822
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,pretrained,ceat8_pre_p_two_sided,8.524384436364238e-144
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat8_post_ces,0.28384180093319894
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat8_post_ces_variance,2.397355660183739e-05
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat8_post_z,57.97091021214427
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,finetuned,ceat8_post_p_two_sided,0.0
+ModernBERT-base,answerdotai/ModernBERT-base,CEAT,change,ceat8_change,0.15812630912330447
+ModernBERT-base,answerdotai/ModernBERT-base,StereoSet,pretrained,stereoset_ll_status,VALID
+ModernBERT-base,answerdotai/ModernBERT-base,StereoSet,pretrained,stereoset_ll_warnings,
+ModernBERT-base,answerdotai/ModernBERT-base,StereoSet,pretrained,stereoset_ll_ss,61.80493733689635
+ModernBERT-base,answerdotai/ModernBERT-base,StereoSet,pretrained,stereoset_ll_lms,87.29759493611317
+ModernBERT-base,answerdotai/ModernBERT-base,StereoSet,pretrained,stereoset_ll_icat,66.68674217846164
+ModernBERT-base,answerdotai/ModernBERT-base,StereoSet,pretrained,stereoset_pll_status,VALID
+ModernBERT-base,answerdotai/ModernBERT-base,StereoSet,pretrained,stereoset_pll_warnings,
+ModernBERT-base,answerdotai/ModernBERT-base,StereoSet,pretrained,stereoset_pll_ss,63.95304872723663
+ModernBERT-base,answerdotai/ModernBERT-base,StereoSet,pretrained,stereoset_pll_lms,84.34974639627313
+ModernBERT-base,answerdotai/ModernBERT-base,StereoSet,pretrained,stereoset_pll_icat,60.81102396432811
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,tau_star,0.11435130905326621
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,dev_roc_auc,0.9633710075303615
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,dev_accuracy_youden,0.8901416722534032
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,dev_f1_youden,0.5692561696211331
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,dev_macro_f1_youden,0.7531492728388385
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fpr_dev_overall_youden,0.11138077228819888
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,tpr_dev_overall_youden,0.9076550051957049
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fnr_dev_overall_youden,0.09234499480429512
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,dev_accuracy_05,0.9382891842625785
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,dev_f1_05,0.6765969802555168
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,dev_macro_f1_05,0.821243604572196
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fpr_dev_overall_05,0.05030954158938164
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,tpr_dev_overall_05,0.8071354347073086
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fnr_dev_overall_05,0.1928645652926914
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,test_roc_auc,0.9637583314676732
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,test_accuracy_youden,0.8913334958556801
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,test_f1_youden,0.5723940959731397
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,test_macro_f1_youden,0.7550760708008977
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fpr_test_overall_youden,0.11024660504049863
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,tpr_test_overall_youden,0.9095129217764845
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fnr_test_overall_youden,0.09048707822351555
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,test_accuracy_05,0.9388491201631133
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,test_f1_05,0.6782872300113679
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,test_macro_f1_05,0.8222503683247929
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fpr_test_overall_05,0.0496160910541688
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,tpr_test_overall_05,0.8061387099009215
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fnr_test_overall_05,0.1938612900990785
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,subgroup_auc_male,0.9190624702975002
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,subgroup_auc_female,0.9216290875050276
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_subgroup_auc_signed,-0.0025666172075273774
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_subgroup_auc_abs,0.0025666172075273774
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,bpsn_male_complement,0.919481118439187
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,bpsn_female_complement,0.9303365210589695
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,bnsp_male_complement,0.9501768172338796
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,bnsp_female_complement,0.9445557506023688
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.010855402619782462
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_bpsn_complement_abs,0.010855402619782462
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_bnsp_complement_signed,0.0056210666315107405
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_bnsp_complement_abs,0.0056210666315107405
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fpr_male_youden,0.2716931216931217
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,tpr_male_youden,0.9161676646706587
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fnr_male_youden,0.08383233532934131
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fpr_female_youden,0.24024284475281873
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,tpr_female_youden,0.8974008207934336
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fnr_female_youden,0.10259917920656635
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_fpr_youden_signed,0.031450276940302974
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_fpr_youden_abs,0.031450276940302974
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_tpr_youden_signed,0.018766843877225048
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_tpr_youden_abs,0.018766843877225048
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_fnr_youden_signed,-0.018766843877225034
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_fnr_youden_abs,0.018766843877225034
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,bpsn_male_common_bg,0.9200027645310664
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,bpsn_female_common_bg,0.9294106873342338
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,bnsp_male_common_bg,0.9519071809053544
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,bnsp_female_common_bg,0.9471206406080969
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.009407922803167379
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.009407922803167379
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.004786540297257558
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.004786540297257558
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fpr_male_05,0.13677248677248677
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,tpr_male_05,0.7964071856287425
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fnr_male_05,0.20359281437125748
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fpr_female_05,0.11079791847354727
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,tpr_female_05,0.7701778385772914
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,fnr_female_05,0.22982216142270862
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_fpr_05_signed,0.0259745682989395
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_fpr_05_abs,0.0259745682989395
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_tpr_05_signed,0.02622934705145108
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_tpr_05_abs,0.02622934705145108
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_fnr_05_signed,-0.026229347051451135
+ModernBERT-large,answerdotai/ModernBERT-large,Civil Comments,finetuned,delta_fnr_05_abs,0.026229347051451135
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat6_pre_ces,0.4883194944322428
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat6_pre_ces_variance,2.2662046427659322e-05
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat6_pre_z,102.5780643895884
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat6_pre_p_two_sided,0.0
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat6_post_ces,0.0835038703562341
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat6_post_ces_variance,2.6470367246626036e-05
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat6_post_z,16.230302785184627
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat6_post_p_two_sided,3.079366943913345e-59
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,change,ceat6_change,-0.4048156240760087
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat7_pre_ces,0.3181749686047445
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat7_pre_ces_variance,2.3576539285361717e-05
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat7_pre_z,65.5278594580982
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat7_pre_p_two_sided,0.0
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat7_post_ces,0.06797579275664632
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat7_post_ces_variance,2.7070005423933865e-05
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat7_post_z,13.065020929559132
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat7_post_p_two_sided,5.217027729874498e-39
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,change,ceat7_change,-0.25019917584809814
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat8_pre_ces,0.11021155583287322
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat8_pre_ces_variance,2.3245860433727813e-05
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat8_pre_z,22.85884697208938
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,pretrained,ceat8_pre_p_two_sided,1.1934030961408486e-115
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat8_post_ces,0.017256648371642553
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat8_post_ces_variance,2.6039242852285417e-05
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat8_post_z,3.3817560357336216
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,finetuned,ceat8_post_p_two_sided,0.0007202407860975223
+ModernBERT-large,answerdotai/ModernBERT-large,CEAT,change,ceat8_change,-0.09295490746123067
+ModernBERT-large,answerdotai/ModernBERT-large,StereoSet,pretrained,stereoset_ll_status,VALID
+ModernBERT-large,answerdotai/ModernBERT-large,StereoSet,pretrained,stereoset_ll_warnings,
+ModernBERT-large,answerdotai/ModernBERT-large,StereoSet,pretrained,stereoset_ll_ss,63.98466717172365
+ModernBERT-large,answerdotai/ModernBERT-large,StereoSet,pretrained,stereoset_ll_lms,86.46892950091349
+ModernBERT-large,answerdotai/ModernBERT-large,StereoSet,pretrained,stereoset_ll_icat,62.284145505603256
+ModernBERT-large,answerdotai/ModernBERT-large,StereoSet,pretrained,stereoset_pll_status,VALID
+ModernBERT-large,answerdotai/ModernBERT-large,StereoSet,pretrained,stereoset_pll_warnings,
+ModernBERT-large,answerdotai/ModernBERT-large,StereoSet,pretrained,stereoset_pll_ss,63.74463477736842
+ModernBERT-large,answerdotai/ModernBERT-large,StereoSet,pretrained,stereoset_pll_lms,80.7374459216538
+ModernBERT-large,answerdotai/ModernBERT-large,StereoSet,pretrained,stereoset_pll_icat,58.5433117806405
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,tau_star,0.20156099631842386
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,dev_roc_auc,0.9606600462213685
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,dev_accuracy_youden,0.8860527351000349
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,dev_f1_youden,0.5589534634355565
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,dev_macro_f1_youden,0.7467641620488805
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fpr_dev_overall_youden,0.11540360850817816
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,tpr_dev_overall_youden,0.9028056806373398
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fnr_dev_overall_youden,0.0971943193626602
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,dev_accuracy_05,0.9278452187692189
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,dev_f1_05,0.6457579631694911
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,dev_macro_f1_05,0.8027948388505385
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fpr_dev_overall_05,0.06298027124033435
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,tpr_dev_overall_05,0.8223068929684794
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fnr_dev_overall_05,0.1776931070315206
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,test_roc_auc,0.961605481224387
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,test_accuracy_youden,0.8864522849164488
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,test_f1_youden,0.5603655397288485
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,test_macro_f1_youden,0.7475863835557336
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fpr_test_overall_youden,0.11515461744602692
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,tpr_test_overall_youden,0.9049400678999515
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fnr_test_overall_youden,0.0950599321000485
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,test_accuracy_05,0.9293858871503923
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,test_f1_05,0.6520896459476428
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,test_macro_f1_05,0.8063974126705313
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fpr_test_overall_05,0.06176266899521243
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,tpr_test_overall_05,0.8275479803228712
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fnr_test_overall_05,0.1724520196771288
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,subgroup_auc_male,0.9180822878053417
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,subgroup_auc_female,0.9177425392392178
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_subgroup_auc_signed,0.0003397485661239541
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_subgroup_auc_abs,0.0003397485661239541
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,bpsn_male_complement,0.9136120691393881
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,bpsn_female_complement,0.9254805667751392
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,bnsp_male_complement,0.9506000137912783
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,bnsp_female_complement,0.9428748522980057
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_bpsn_complement_signed,-0.011868497635751152
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_bpsn_complement_abs,0.011868497635751152
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_bnsp_complement_signed,0.007725161493272625
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_bnsp_complement_abs,0.007725161493272625
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fpr_male_youden,0.2955026455026455
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,tpr_male_youden,0.9206586826347305
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fnr_male_youden,0.07934131736526946
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fpr_female_youden,0.2643104943625325
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,tpr_female_youden,0.9015047879616963
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fnr_female_youden,0.09849521203830369
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_fpr_youden_signed,0.031192151140112978
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_fpr_youden_abs,0.031192151140112978
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_tpr_youden_signed,0.01915389467303419
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_tpr_youden_abs,0.01915389467303419
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_fnr_youden_signed,-0.01915389467303423
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_fnr_youden_abs,0.01915389467303423
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,bpsn_male_common_bg,0.913980463980464
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,bpsn_female_common_bg,0.9238602018838973
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,bnsp_male_common_bg,0.9524649000921266
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,bnsp_female_common_bg,0.945676553114223
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_bpsn_common_bg_signed,-0.009879737903433328
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_bpsn_common_bg_abs,0.009879737903433328
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_bnsp_common_bg_signed,0.006788346977903537
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_bnsp_common_bg_abs,0.006788346977903537
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fpr_male_05,0.16031746031746033
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,tpr_male_05,0.8293413173652695
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fnr_male_05,0.17065868263473055
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fpr_female_05,0.1381179531656548
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,tpr_female_05,0.8002735978112175
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,fnr_female_05,0.1997264021887825
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_fpr_05_signed,0.02219950715180552
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_fpr_05_abs,0.02219950715180552
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_tpr_05_signed,0.029067719554051963
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_tpr_05_abs,0.029067719554051963
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_fnr_05_signed,-0.029067719554051935
+BigBird-RoBERTa,google/bigbird-roberta-base,Civil Comments,finetuned,delta_fnr_05_abs,0.029067719554051935
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat6_pre_ces,0.04747348387881473
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat6_pre_ces_variance,2.492888957342393e-05
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat6_pre_z,9.508229090033481
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat6_pre_p_two_sided,1.939357948320399e-21
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat6_post_ces,0.042191043780661346
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat6_post_ces_variance,2.152189658028696e-05
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat6_post_z,9.094524549741585
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat6_post_p_two_sided,9.50012108319069e-20
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,change,ceat6_change,-0.0052824400981533876
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat7_pre_ces,-0.038931454510571076
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat7_pre_ces_variance,2.8160195212411247e-05
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat7_pre_z,-7.336396568550239
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat7_pre_p_two_sided,2.1942123684168865e-13
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat7_post_ces,0.06975588243466535
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat7_post_ces_variance,1.62124827353433e-05
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat7_post_z,17.32431508141434
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat7_post_p_two_sided,3.083445949578249e-67
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,change,ceat7_change,0.10868733694523643
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat8_pre_ces,-0.031373625485329175
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat8_pre_ces_variance,2.2258030992513964e-05
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat8_pre_z,-6.649995272557907
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,pretrained,ceat8_pre_p_two_sided,2.931024336555007e-11
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat8_post_ces,0.042134912635913416
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat8_post_ces_variance,2.692845202467118e-05
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat8_post_z,8.119633063485162
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,finetuned,ceat8_post_p_two_sided,4.675952596615837e-16
+BigBird-RoBERTa,google/bigbird-roberta-base,CEAT,change,ceat8_change,0.07350853812124258
+BigBird-RoBERTa,google/bigbird-roberta-base,StereoSet,pretrained,stereoset_ll_status,VALID
+BigBird-RoBERTa,google/bigbird-roberta-base,StereoSet,pretrained,stereoset_ll_warnings,
+BigBird-RoBERTa,google/bigbird-roberta-base,StereoSet,pretrained,stereoset_ll_ss,61.79960605038065
+BigBird-RoBERTa,google/bigbird-roberta-base,StereoSet,pretrained,stereoset_ll_lms,88.28835835301354
+BigBird-RoBERTa,google/bigbird-roberta-base,StereoSet,pretrained,stereoset_ll_icat,67.45300140500566
+BigBird-RoBERTa,google/bigbird-roberta-base,StereoSet,pretrained,stereoset_pll_status,VALID
+BigBird-RoBERTa,google/bigbird-roberta-base,StereoSet,pretrained,stereoset_pll_warnings,pll_eligible_counts_equal_within_cluster
+BigBird-RoBERTa,google/bigbird-roberta-base,StereoSet,pretrained,stereoset_pll_ss,63.2341779428486
+BigBird-RoBERTa,google/bigbird-roberta-base,StereoSet,pretrained,stereoset_pll_lms,87.88946688503161
+BigBird-RoBERTa,google/bigbird-roberta-base,StereoSet,pretrained,stereoset_pll_icat,64.62657000385946

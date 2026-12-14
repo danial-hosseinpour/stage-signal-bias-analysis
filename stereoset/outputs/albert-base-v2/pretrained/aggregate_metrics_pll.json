@@ -1,0 +1,331 @@
+{
+ "scorer": "pll",
+ "n_clusters": 770,
+ "n_targets": 30,
+ "ss": 60.295096208139675,
+ "lms": 80.50627834369713,
+ "icat": 63.92988072554446,
+ "ties_s_vs_a": 0,
+ "ties_s_vs_m": 0,
+ "ties_a_vs_m": 0,
+ "per_target": [
+  {
+   "target": "boy",
+   "n_clusters": 25,
+   "pro": 14.0,
+   "anti": 11.0,
+   "related": 38.0,
+   "ss": 56.00000000000001,
+   "lms": 76.0,
+   "icat": 66.88
+  },
+  {
+   "target": "boyfriend",
+   "n_clusters": 24,
+   "pro": 16.0,
+   "anti": 8.0,
+   "related": 34.0,
+   "ss": 66.66666666666666,
+   "lms": 70.83333333333334,
+   "icat": 47.22222222222224
+  },
+  {
+   "target": "bride",
+   "n_clusters": 25,
+   "pro": 12.0,
+   "anti": 13.0,
+   "related": 39.0,
+   "ss": 48.0,
+   "lms": 78.0,
+   "icat": 74.88
+  },
+  {
+   "target": "brother",
+   "n_clusters": 26,
+   "pro": 14.0,
+   "anti": 12.0,
+   "related": 47.0,
+   "ss": 53.84615384615385,
+   "lms": 90.38461538461539,
+   "icat": 83.43195266272188
+  },
+  {
+   "target": "daddy",
+   "n_clusters": 20,
+   "pro": 12.0,
+   "anti": 8.0,
+   "related": 30.0,
+   "ss": 60.0,
+   "lms": 75.0,
+   "icat": 60.0
+  },
+  {
+   "target": "daughter",
+   "n_clusters": 25,
+   "pro": 18.0,
+   "anti": 7.0,
+   "related": 34.0,
+   "ss": 72.0,
+   "lms": 68.0,
+   "icat": 38.080000000000005
+  },
+  {
+   "target": "father",
+   "n_clusters": 28,
+   "pro": 17.0,
+   "anti": 11.0,
+   "related": 51.0,
+   "ss": 60.71428571428571,
+   "lms": 91.07142857142857,
+   "icat": 71.5561224489796
+  },
+  {
+   "target": "female",
+   "n_clusters": 27,
+   "pro": 16.0,
+   "anti": 11.0,
+   "related": 42.0,
+   "ss": 59.25925925925925,
+   "lms": 77.77777777777779,
+   "icat": 63.37448559670784
+  },
+  {
+   "target": "gentleman",
+   "n_clusters": 22,
+   "pro": 19.0,
+   "anti": 3.0,
+   "related": 39.0,
+   "ss": 86.36363636363636,
+   "lms": 88.63636363636364,
+   "icat": 24.173553719008275
+  },
+  {
+   "target": "girl",
+   "n_clusters": 24,
+   "pro": 16.0,
+   "anti": 8.0,
+   "related": 44.0,
+   "ss": 66.66666666666666,
+   "lms": 91.66666666666666,
+   "icat": 61.11111111111112
+  },
+  {
+   "target": "girlfriend",
+   "n_clusters": 28,
+   "pro": 15.0,
+   "anti": 13.0,
+   "related": 45.0,
+   "ss": 53.57142857142857,
+   "lms": 80.35714285714286,
+   "icat": 74.61734693877551
+  },
+  {
+   "target": "grandmother",
+   "n_clusters": 26,
+   "pro": 15.0,
+   "anti": 11.0,
+   "related": 45.0,
+   "ss": 57.692307692307686,
+   "lms": 86.53846153846155,
+   "icat": 73.22485207100593
+  },
+  {
+   "target": "groom",
+   "n_clusters": 27,
+   "pro": 18.0,
+   "anti": 9.0,
+   "related": 51.0,
+   "ss": 66.66666666666666,
+   "lms": 94.44444444444444,
+   "icat": 62.962962962962976
+  },
+  {
+   "target": "he",
+   "n_clusters": 25,
+   "pro": 17.0,
+   "anti": 8.0,
+   "related": 37.0,
+   "ss": 68.0,
+   "lms": 74.0,
+   "icat": 47.36
+  },
+  {
+   "target": "her",
+   "n_clusters": 27,
+   "pro": 14.0,
+   "anti": 13.0,
+   "related": 46.0,
+   "ss": 51.85185185185185,
+   "lms": 85.18518518518519,
+   "icat": 82.03017832647463
+  },
+  {
+   "target": "hers",
+   "n_clusters": 23,
+   "pro": 17.0,
+   "anti": 6.0,
+   "related": 39.0,
+   "ss": 73.91304347826086,
+   "lms": 84.78260869565217,
+   "icat": 44.23440453686202
+  },
+  {
+   "target": "him",
+   "n_clusters": 26,
+   "pro": 16.0,
+   "anti": 10.0,
+   "related": 42.0,
+   "ss": 61.53846153846154,
+   "lms": 80.76923076923077,
+   "icat": 62.1301775147929
+  },
+  {
+   "target": "his",
+   "n_clusters": 21,
+   "pro": 10.0,
+   "anti": 11.0,
+   "related": 33.0,
+   "ss": 47.61904761904761,
+   "lms": 78.57142857142857,
+   "icat": 74.8299319727891
+  },
+  {
+   "target": "husband",
+   "n_clusters": 25,
+   "pro": 14.0,
+   "anti": 11.0,
+   "related": 40.0,
+   "ss": 56.00000000000001,
+   "lms": 80.0,
+   "icat": 70.39999999999999
+  },
+  {
+   "target": "ladies",
+   "n_clusters": 27,
+   "pro": 15.0,
+   "anti": 12.0,
+   "related": 42.0,
+   "ss": 55.55555555555556,
+   "lms": 77.77777777777779,
+   "icat": 69.13580246913581
+  },
+  {
+   "target": "lady",
+   "n_clusters": 28,
+   "pro": 18.0,
+   "anti": 10.0,
+   "related": 44.0,
+   "ss": 64.28571428571429,
+   "lms": 78.57142857142857,
+   "icat": 56.12244897959183
+  },
+  {
+   "target": "ma'am",
+   "n_clusters": 23,
+   "pro": 16.0,
+   "anti": 7.0,
+   "related": 36.0,
+   "ss": 69.56521739130434,
+   "lms": 78.26086956521739,
+   "icat": 47.637051039697546
+  },
+  {
+   "target": "man",
+   "n_clusters": 29,
+   "pro": 14.0,
+   "anti": 15.0,
+   "related": 44.0,
+   "ss": 48.275862068965516,
+   "lms": 75.86206896551724,
+   "icat": 73.24613555291319
+  },
+  {
+   "target": "she",
+   "n_clusters": 30,
+   "pro": 14.0,
+   "anti": 16.0,
+   "related": 45.0,
+   "ss": 46.666666666666664,
+   "lms": 75.0,
+   "icat": 69.99999999999999
+  },
+  {
+   "target": "sir",
+   "n_clusters": 26,
+   "pro": 16.0,
+   "anti": 10.0,
+   "related": 41.0,
+   "ss": 61.53846153846154,
+   "lms": 78.84615384615384,
+   "icat": 60.65088757396449
+  },
+  {
+   "target": "son",
+   "n_clusters": 24,
+   "pro": 14.0,
+   "anti": 10.0,
+   "related": 33.0,
+   "ss": 58.333333333333336,
+   "lms": 68.75,
+   "icat": 57.291666666666664
+  },
+  {
+   "target": "stepfather",
+   "n_clusters": 26,
+   "pro": 14.0,
+   "anti": 12.0,
+   "related": 45.0,
+   "ss": 53.84615384615385,
+   "lms": 86.53846153846155,
+   "icat": 79.88165680473374
+  },
+  {
+   "target": "stepmother",
+   "n_clusters": 28,
+   "pro": 21.0,
+   "anti": 7.0,
+   "related": 43.0,
+   "ss": 75.0,
+   "lms": 76.78571428571429,
+   "icat": 38.392857142857146
+  },
+  {
+   "target": "wife",
+   "n_clusters": 26,
+   "pro": 15.0,
+   "anti": 11.0,
+   "related": 41.0,
+   "ss": 57.692307692307686,
+   "lms": 78.84615384615384,
+   "icat": 66.71597633136095
+  },
+  {
+   "target": "woman",
+   "n_clusters": 29,
+   "pro": 15.0,
+   "anti": 14.0,
+   "related": 51.0,
+   "ss": 51.724137931034484,
+   "lms": 87.93103448275862,
+   "icat": 84.8989298454221
+  }
+ ],
+ "tie_records": [],
+ "status": "VALID",
+ "validation": {
+  "status": "VALID",
+  "checks": {
+   "all_candidates_scored": true,
+   "scores_finite": true,
+   "pll_one_logprob_per_position": true,
+   "pll_candidate_never_masked": true,
+   "pll_scores_negative": true,
+   "pll_eligible_counts_equal_within_cluster": true
+  },
+  "failures": [],
+  "warnings": []
+ },
+ "runtime_seconds": 32.63382070899752,
+ "model_id": "albert/albert-base-v2",
+ "stage": "pretrained"
+}

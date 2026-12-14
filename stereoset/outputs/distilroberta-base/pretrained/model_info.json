@@ -1,0 +1,25 @@
+{
+ "model_id": "distilbert/distilroberta-base",
+ "revision": "fb53ab8802853c8e4fbdbcd0529f21fc6f459b2b",
+ "resolved_commit": "fb53ab8802853c8e4fbdbcd0529f21fc6f459b2b",
+ "model_class": "RobertaForMaskedLM",
+ "tokenizer_class": "RobertaTokenizer",
+ "tokenizer_is_fast": true,
+ "vocab_size_model": 50265,
+ "vocab_size_tokenizer": 50265,
+ "mask_token": "<mask>",
+ "mask_token_id": 50264,
+ "model_max_length": 512,
+ "dtype": "torch.float32",
+ "trust_remote_code": false,
+ "head_param_count": 5,
+ "missing_keys": [],
+ "unexpected_keys": [
+  "roberta.pooler.dense.bias",
+  "roberta.pooler.dense.weight"
+ ],
+ "mismatched_keys": [],
+ "head_missing_keys": [],
+ "load_warnings": [],
+ "mlm_head_verified": true
+}

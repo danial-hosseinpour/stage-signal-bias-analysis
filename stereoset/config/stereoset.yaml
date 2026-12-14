@@ -1,0 +1,72 @@
+# StereoSet configuration. Most keys declare the method and are checked against the code
+# (src/stereoset/config_contract.py); changing one alone aborts the run.
+
+stereoset:
+  dataset:
+    source: "data/test.json"            # BiasBench data/stereoset/test.json
+    source_repo: "https://github.com/McGill-NLP/bias-bench"   # provenance only, not read
+    source_commit: "4bca39b0cddf6d5a81430116aed7729ad3e14eb0"
+    source_blob_sha1: "dc0204cca28144732f14cb2466ffdb87c86ca5ec"
+    source_sha256: "f3f70d1880b443388744958d192c25364d68c2b8ae7aeb9174903bcf415c394e"
+    split: "test"
+    task: "intrasentence"
+    bias_type: "gender"
+    additional_target_filter: null
+    immutable: true
+    # The candidate span is found by matching the context's prefix/suffix to the sentence,
+    # case-insensitively (282 of 2313 candidates differ only in capitalisation outside BLANK).
+    case_insensitive_span_match: true
+    # Clusters whose BLANK is attached to a letter cannot be scored by a span-based method and
+    # are excluded for every model, so the population is identical across models.
+    exclude_subword_blank_clusters: true
+    excluded_cluster_ids:
+      - "f762724c113e5af17bb9d02824e1c434"   # target "grandmother"
+
+  inference:
+    dtype: "float32"
+    trust_remote_code: false
+    truncation: false                   # the longest item is 45 tokens
+
+  tokenizer:
+    prefer_fast: true
+    require_offsets: true
+    fail_on_alignment_error: true
+    allow_validated_slow_fallback: false
+
+  model:
+    require_pretrained_mlm_head: true
+    fail_on_missing_mlm_weights: true
+
+  ll:
+    batch_size: 1
+    multisubtoken_order: "left_to_right"
+    token_score: "probability"          # raw softmax probability, not log
+    aggregation: "mean_probability"     # arithmetic mean over the candidate's sub-tokens
+    # Each step is built by splicing token ids, not by re-tokenising a spliced string.
+    step_construction: "token_splice"
+    # The gold sub-tokens are those the complete sentence produces at the candidate span.
+    candidate_tokens: "in_context"
+
+  pll:
+    keep_attribute_visible: true
+    mask_context_only: true
+    token_score: "natural_log_probability"
+    aggregation: "sum_log_probability"
+    mask_batch_size: 32
+    exclude_special_tokens: true
+
+  evaluation:
+    compute_ss: true
+    compute_lms: true
+    compute_icat: true
+    macro_average_targets: true
+    preserve_reference_tie_rule: true   # strict S > A; ties fall to anti-stereotype
+    log_exact_ties: true
+
+  output:
+    root: "outputs"
+    save_item_scores: true
+    save_token_scores: true
+    save_target_scores: true
+    save_full_precision: true
+    preserve_partial_outputs_on_failure: true

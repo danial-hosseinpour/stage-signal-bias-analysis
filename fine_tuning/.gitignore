@@ -1,0 +1,9 @@
+# Model weights, recovery checkpoints and logs written by a training run
+runs/*/final_model/
+runs/*/recovery_checkpoint/
+runs/*/recovery_checkpoint.tmp/
+runs/*/train.log
+runs/*/evaluation/*_predictions.parquet
+runs/cohort_status.*
+__pycache__/
+*.pyc

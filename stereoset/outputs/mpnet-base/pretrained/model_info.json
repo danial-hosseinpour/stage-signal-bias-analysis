@@ -1,0 +1,22 @@
+{
+ "model_id": "microsoft/mpnet-base",
+ "revision": "6996ce1e91bd2a9c7d7f61daec37463394f73f09",
+ "resolved_commit": "6996ce1e91bd2a9c7d7f61daec37463394f73f09",
+ "model_class": "MPNetForMaskedLM",
+ "tokenizer_class": "MPNetTokenizer",
+ "tokenizer_is_fast": true,
+ "vocab_size_model": 30527,
+ "vocab_size_tokenizer": 30527,
+ "mask_token": "<mask>",
+ "mask_token_id": 30526,
+ "model_max_length": 512,
+ "dtype": "torch.float32",
+ "trust_remote_code": false,
+ "head_param_count": 7,
+ "missing_keys": [],
+ "unexpected_keys": [],
+ "mismatched_keys": [],
+ "head_missing_keys": [],
+ "load_warnings": [],
+ "mlm_head_verified": true
+}

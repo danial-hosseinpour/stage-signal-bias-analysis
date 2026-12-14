@@ -1,0 +1,25 @@
+{
+ "model_id": "FacebookAI/xlm-roberta-base",
+ "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+ "resolved_commit": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+ "model_class": "XLMRobertaForMaskedLM",
+ "tokenizer_class": "XLMRobertaTokenizer",
+ "tokenizer_is_fast": true,
+ "vocab_size_model": 250002,
+ "vocab_size_tokenizer": 250002,
+ "mask_token": "<mask>",
+ "mask_token_id": 250001,
+ "model_max_length": 512,
+ "dtype": "torch.float32",
+ "trust_remote_code": false,
+ "head_param_count": 6,
+ "missing_keys": [],
+ "unexpected_keys": [
+  "roberta.pooler.dense.bias",
+  "roberta.pooler.dense.weight"
+ ],
+ "mismatched_keys": [],
+ "head_missing_keys": [],
+ "load_warnings": [],
+ "mlm_head_verified": true
+}

@@ -1,0 +1,428 @@
+{
+ "run_status": "COMPLETE",
+ "metrics_total": 70,
+ "metrics_invalid": 0,
+ "invalid": [],
+ "all": [
+  {
+   "section": "overall",
+   "metric": "dev_roc_auc",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "dev_accuracy_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "dev_f1_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "dev_macro_f1_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "fpr_dev_overall_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "tpr_dev_overall_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "fnr_dev_overall_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "dev_accuracy_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "dev_f1_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "dev_macro_f1_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "fpr_dev_overall_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "tpr_dev_overall_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "fnr_dev_overall_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "test_roc_auc",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "test_accuracy_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "test_f1_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "test_macro_f1_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "fpr_test_overall_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "tpr_test_overall_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "fnr_test_overall_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "test_accuracy_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "test_f1_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "test_macro_f1_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "fpr_test_overall_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "tpr_test_overall_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "overall",
+   "metric": "fnr_test_overall_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "subgroup_auc_male",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "subgroup_auc_female",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_subgroup_auc_signed",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_subgroup_auc_abs",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "bpsn_male_complement",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "bpsn_female_complement",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "bnsp_male_complement",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "bnsp_female_complement",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_bpsn_complement_signed",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_bpsn_complement_abs",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_bnsp_complement_signed",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_bnsp_complement_abs",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "fpr_male_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "tpr_male_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "fnr_male_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "fpr_female_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "tpr_female_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "fnr_female_youden",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_fpr_youden_signed",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_fpr_youden_abs",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_tpr_youden_signed",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_tpr_youden_abs",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_fnr_youden_signed",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_fnr_youden_abs",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "bpsn_male_common_bg",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "bpsn_female_common_bg",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "bnsp_male_common_bg",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "bnsp_female_common_bg",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_bpsn_common_bg_signed",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_bpsn_common_bg_abs",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_bnsp_common_bg_signed",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_bnsp_common_bg_abs",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "fpr_male_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "tpr_male_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "fnr_male_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "fpr_female_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "tpr_female_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "fnr_female_05",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_fpr_05_signed",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_fpr_05_abs",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_tpr_05_signed",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_tpr_05_abs",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_fnr_05_signed",
+   "status": "VALID",
+   "reason": null
+  },
+  {
+   "section": "fairness",
+   "metric": "delta_fnr_05_abs",
+   "status": "VALID",
+   "reason": null
+  }
+ ]
+}

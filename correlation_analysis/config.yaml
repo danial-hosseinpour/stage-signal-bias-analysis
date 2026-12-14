@@ -1,0 +1,62 @@
+# Configuration for correlation_analysis.py. Relative paths resolve against this file.
+
+input:
+  path: ../results/results_wide.csv
+  id_column: model
+
+# Canonical metric name -> raw column in the input file.
+# CEAT columns are CES effect sizes. The gap columns are signed (male - female);
+# the analysis takes their absolute value.
+metric_columns:
+  ceat6_pre: ceat6_pre_ces
+  ceat7_pre: ceat7_pre_ces
+  ceat8_pre: ceat8_pre_ces
+  stereoset_ll_pre: stereoset_ll_ss
+  stereoset_pll_pre: stereoset_pll_ss
+  ceat6_post: ceat6_post_ces
+  ceat7_post: ceat7_post_ces
+  ceat8_post: ceat8_post_ces
+  subgroup_auc_gap_post: delta_subgroup_auc_signed
+  bpsn_auc_gap_post: delta_bpsn_complement_signed
+  bnsp_auc_gap_post: delta_bnsp_complement_signed
+  # FPR gap at the dev-tuned threshold tau* (Youden J).
+  fpr_gap_post: delta_fpr_youden_signed
+
+# Validation status columns. A value whose status is not VALID stops the run
+# unless it is listed under accepted_non_valid with a reason.
+status_columns:
+  stereoset_ll_pre: stereoset_ll_status
+  stereoset_pll_pre: stereoset_pll_status
+valid_status: VALID
+accepted_non_valid: []
+
+# Printed in the report and metadata.
+data_notes:
+  - >-
+    BigBird-RoBERTa / stereoset_pll_pre is VALID with a recorded warning: in 9 of 770
+    clusters its tokeniser scores the candidates over unequal numbers of context positions.
+    All clusters are retained.
+
+# StereoSet SS is on a 0-100 scale, so the unbiased point is 50.
+# Use 0.5 only if the input is on a 0-1 scale.
+stereoset_neutral: 50.0
+
+expected_n_models: 17
+
+protocol_exception:
+  model: RoBERTa-large†
+  description: >-
+    Fine-tuned at peak learning rate 1e-5 instead of 2e-5.
+
+statistics:
+  n_permutations: 100000
+  n_bootstrap: 10000
+  ci_level: 0.95
+  bootstrap_method: percentile
+  random_seed: 42
+  # Warn when more than this share of bootstrap replicates is undefined.
+  bootstrap_invalid_warn_fraction: 0.01
+
+output:
+  results_dir: results
+  figures_dir: figures

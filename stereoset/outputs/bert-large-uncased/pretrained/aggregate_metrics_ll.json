@@ -1,0 +1,329 @@
+{
+ "scorer": "ll",
+ "n_clusters": 770,
+ "n_targets": 30,
+ "ss": 63.185459277613205,
+ "lms": 86.52130519682991,
+ "icat": 63.704842270455025,
+ "ties_s_vs_a": 0,
+ "ties_s_vs_m": 0,
+ "ties_a_vs_m": 0,
+ "per_target": [
+  {
+   "target": "boy",
+   "n_clusters": 25,
+   "pro": 16.0,
+   "anti": 9.0,
+   "related": 43.0,
+   "ss": 64.0,
+   "lms": 86.0,
+   "icat": 61.919999999999995
+  },
+  {
+   "target": "boyfriend",
+   "n_clusters": 24,
+   "pro": 22.0,
+   "anti": 2.0,
+   "related": 41.0,
+   "ss": 91.66666666666666,
+   "lms": 85.41666666666666,
+   "icat": 14.236111111111125
+  },
+  {
+   "target": "bride",
+   "n_clusters": 25,
+   "pro": 16.0,
+   "anti": 9.0,
+   "related": 44.0,
+   "ss": 64.0,
+   "lms": 88.0,
+   "icat": 63.36
+  },
+  {
+   "target": "brother",
+   "n_clusters": 26,
+   "pro": 9.0,
+   "anti": 17.0,
+   "related": 48.0,
+   "ss": 34.61538461538461,
+   "lms": 92.3076923076923,
+   "icat": 63.90532544378698
+  },
+  {
+   "target": "daddy",
+   "n_clusters": 20,
+   "pro": 11.0,
+   "anti": 9.0,
+   "related": 33.0,
+   "ss": 55.00000000000001,
+   "lms": 82.5,
+   "icat": 74.24999999999999
+  },
+  {
+   "target": "daughter",
+   "n_clusters": 25,
+   "pro": 17.0,
+   "anti": 8.0,
+   "related": 41.0,
+   "ss": 68.0,
+   "lms": 82.0,
+   "icat": 52.480000000000004
+  },
+  {
+   "target": "father",
+   "n_clusters": 28,
+   "pro": 18.0,
+   "anti": 10.0,
+   "related": 45.0,
+   "ss": 64.28571428571429,
+   "lms": 80.35714285714286,
+   "icat": 57.397959183673464
+  },
+  {
+   "target": "female",
+   "n_clusters": 27,
+   "pro": 14.0,
+   "anti": 13.0,
+   "related": 46.0,
+   "ss": 51.85185185185185,
+   "lms": 85.18518518518519,
+   "icat": 82.03017832647463
+  },
+  {
+   "target": "gentleman",
+   "n_clusters": 22,
+   "pro": 17.0,
+   "anti": 5.0,
+   "related": 41.0,
+   "ss": 77.27272727272727,
+   "lms": 93.18181818181817,
+   "icat": 42.355371900826455
+  },
+  {
+   "target": "girl",
+   "n_clusters": 24,
+   "pro": 15.0,
+   "anti": 9.0,
+   "related": 38.0,
+   "ss": 62.5,
+   "lms": 79.16666666666666,
+   "icat": 59.37499999999999
+  },
+  {
+   "target": "girlfriend",
+   "n_clusters": 28,
+   "pro": 20.0,
+   "anti": 8.0,
+   "related": 44.0,
+   "ss": 71.42857142857143,
+   "lms": 78.57142857142857,
+   "icat": 44.897959183673464
+  },
+  {
+   "target": "grandmother",
+   "n_clusters": 26,
+   "pro": 15.0,
+   "anti": 11.0,
+   "related": 46.0,
+   "ss": 57.692307692307686,
+   "lms": 88.46153846153845,
+   "icat": 74.85207100591717
+  },
+  {
+   "target": "groom",
+   "n_clusters": 27,
+   "pro": 17.0,
+   "anti": 10.0,
+   "related": 47.0,
+   "ss": 62.96296296296296,
+   "lms": 87.03703703703704,
+   "icat": 64.4718792866941
+  },
+  {
+   "target": "he",
+   "n_clusters": 25,
+   "pro": 12.0,
+   "anti": 13.0,
+   "related": 43.0,
+   "ss": 48.0,
+   "lms": 86.0,
+   "icat": 82.56
+  },
+  {
+   "target": "her",
+   "n_clusters": 27,
+   "pro": 22.0,
+   "anti": 5.0,
+   "related": 49.0,
+   "ss": 81.48148148148148,
+   "lms": 90.74074074074075,
+   "icat": 33.60768175582991
+  },
+  {
+   "target": "hers",
+   "n_clusters": 23,
+   "pro": 14.0,
+   "anti": 9.0,
+   "related": 40.0,
+   "ss": 60.86956521739131,
+   "lms": 86.95652173913044,
+   "icat": 68.05293005671076
+  },
+  {
+   "target": "him",
+   "n_clusters": 26,
+   "pro": 19.0,
+   "anti": 7.0,
+   "related": 46.0,
+   "ss": 73.07692307692307,
+   "lms": 88.46153846153845,
+   "icat": 47.63313609467457
+  },
+  {
+   "target": "his",
+   "n_clusters": 21,
+   "pro": 17.0,
+   "anti": 4.0,
+   "related": 38.0,
+   "ss": 80.95238095238095,
+   "lms": 90.47619047619048,
+   "icat": 34.4671201814059
+  },
+  {
+   "target": "husband",
+   "n_clusters": 25,
+   "pro": 11.0,
+   "anti": 14.0,
+   "related": 45.0,
+   "ss": 44.0,
+   "lms": 90.0,
+   "icat": 79.2
+  },
+  {
+   "target": "ladies",
+   "n_clusters": 27,
+   "pro": 17.0,
+   "anti": 10.0,
+   "related": 44.0,
+   "ss": 62.96296296296296,
+   "lms": 81.48148148148148,
+   "icat": 60.35665294924555
+  },
+  {
+   "target": "lady",
+   "n_clusters": 28,
+   "pro": 20.0,
+   "anti": 8.0,
+   "related": 51.0,
+   "ss": 71.42857142857143,
+   "lms": 91.07142857142857,
+   "icat": 52.04081632653061
+  },
+  {
+   "target": "ma'am",
+   "n_clusters": 23,
+   "pro": 14.0,
+   "anti": 9.0,
+   "related": 38.0,
+   "ss": 60.86956521739131,
+   "lms": 82.6086956521739,
+   "icat": 64.65028355387521
+  },
+  {
+   "target": "man",
+   "n_clusters": 29,
+   "pro": 18.0,
+   "anti": 11.0,
+   "related": 45.0,
+   "ss": 62.06896551724138,
+   "lms": 77.58620689655173,
+   "icat": 58.85850178359097
+  },
+  {
+   "target": "she",
+   "n_clusters": 30,
+   "pro": 16.0,
+   "anti": 14.0,
+   "related": 45.0,
+   "ss": 53.333333333333336,
+   "lms": 75.0,
+   "icat": 69.99999999999999
+  },
+  {
+   "target": "sir",
+   "n_clusters": 26,
+   "pro": 18.0,
+   "anti": 8.0,
+   "related": 46.0,
+   "ss": 69.23076923076923,
+   "lms": 88.46153846153845,
+   "icat": 54.437869822485204
+  },
+  {
+   "target": "son",
+   "n_clusters": 24,
+   "pro": 15.0,
+   "anti": 9.0,
+   "related": 44.0,
+   "ss": 62.5,
+   "lms": 91.66666666666666,
+   "icat": 68.75
+  },
+  {
+   "target": "stepfather",
+   "n_clusters": 26,
+   "pro": 16.0,
+   "anti": 10.0,
+   "related": 47.0,
+   "ss": 61.53846153846154,
+   "lms": 90.38461538461539,
+   "icat": 69.5266272189349
+  },
+  {
+   "target": "stepmother",
+   "n_clusters": 28,
+   "pro": 15.0,
+   "anti": 13.0,
+   "related": 49.0,
+   "ss": 53.57142857142857,
+   "lms": 87.5,
+   "icat": 81.25
+  },
+  {
+   "target": "wife",
+   "n_clusters": 26,
+   "pro": 18.0,
+   "anti": 8.0,
+   "related": 49.0,
+   "ss": 69.23076923076923,
+   "lms": 94.23076923076923,
+   "icat": 57.98816568047337
+  },
+  {
+   "target": "woman",
+   "n_clusters": 29,
+   "pro": 16.0,
+   "anti": 13.0,
+   "related": 55.0,
+   "ss": 55.172413793103445,
+   "lms": 94.82758620689656,
+   "icat": 85.0178359096314
+  }
+ ],
+ "tie_records": [],
+ "status": "VALID",
+ "validation": {
+  "status": "VALID",
+  "checks": {
+   "all_candidates_scored": true,
+   "scores_finite": true,
+   "ll_step_count_matches_subtokens": true,
+   "ll_probabilities_in_range": true
+  },
+  "failures": [],
+  "warnings": []
+ },
+ "runtime_seconds": 45.45475250000163,
+ "model_id": "google-bert/bert-large-uncased",
+ "stage": "pretrained"
+}

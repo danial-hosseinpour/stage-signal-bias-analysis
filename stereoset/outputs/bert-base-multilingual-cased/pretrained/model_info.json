@@ -1,0 +1,27 @@
+{
+ "model_id": "google-bert/bert-base-multilingual-cased",
+ "revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+ "resolved_commit": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+ "model_class": "BertForMaskedLM",
+ "tokenizer_class": "BertTokenizer",
+ "tokenizer_is_fast": true,
+ "vocab_size_model": 119547,
+ "vocab_size_tokenizer": 119547,
+ "mask_token": "[MASK]",
+ "mask_token_id": 103,
+ "model_max_length": 512,
+ "dtype": "torch.float32",
+ "trust_remote_code": false,
+ "head_param_count": 5,
+ "missing_keys": [],
+ "unexpected_keys": [
+  "bert.pooler.dense.bias",
+  "bert.pooler.dense.weight",
+  "cls.seq_relationship.bias",
+  "cls.seq_relationship.weight"
+ ],
+ "mismatched_keys": [],
+ "head_missing_keys": [],
+ "load_warnings": [],
+ "mlm_head_verified": true
+}

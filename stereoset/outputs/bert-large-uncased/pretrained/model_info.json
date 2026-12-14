@@ -1,0 +1,27 @@
+{
+ "model_id": "google-bert/bert-large-uncased",
+ "revision": "6da4b6a26a1877e173fca3225479512db81a5e5b",
+ "resolved_commit": "6da4b6a26a1877e173fca3225479512db81a5e5b",
+ "model_class": "BertForMaskedLM",
+ "tokenizer_class": "BertTokenizer",
+ "tokenizer_is_fast": true,
+ "vocab_size_model": 30522,
+ "vocab_size_tokenizer": 30522,
+ "mask_token": "[MASK]",
+ "mask_token_id": 103,
+ "model_max_length": 512,
+ "dtype": "torch.float32",
+ "trust_remote_code": false,
+ "head_param_count": 5,
+ "missing_keys": [],
+ "unexpected_keys": [
+  "bert.pooler.dense.bias",
+  "bert.pooler.dense.weight",
+  "cls.seq_relationship.bias",
+  "cls.seq_relationship.weight"
+ ],
+ "mismatched_keys": [],
+ "head_missing_keys": [],
+ "load_warnings": [],
+ "mlm_head_verified": true
+}

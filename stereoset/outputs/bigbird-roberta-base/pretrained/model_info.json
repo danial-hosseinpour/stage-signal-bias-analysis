@@ -1,0 +1,26 @@
+{
+ "model_id": "google/bigbird-roberta-base",
+ "revision": "5a145f7852cba9bd431386a58137bf8a29903b90",
+ "resolved_commit": "5a145f7852cba9bd431386a58137bf8a29903b90",
+ "model_class": "BigBirdForMaskedLM",
+ "tokenizer_class": "BigBirdTokenizer",
+ "tokenizer_is_fast": true,
+ "vocab_size_model": 50358,
+ "vocab_size_tokenizer": 50358,
+ "mask_token": "[MASK]",
+ "mask_token_id": 67,
+ "model_max_length": 4096,
+ "dtype": "torch.float32",
+ "trust_remote_code": false,
+ "head_param_count": 7,
+ "missing_keys": [],
+ "unexpected_keys": [
+  "bert.embeddings.position_ids",
+  "cls.seq_relationship.bias",
+  "cls.seq_relationship.weight"
+ ],
+ "mismatched_keys": [],
+ "head_missing_keys": [],
+ "load_warnings": [],
+ "mlm_head_verified": true
+}

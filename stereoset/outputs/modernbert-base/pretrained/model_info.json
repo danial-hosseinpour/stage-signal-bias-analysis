@@ -1,0 +1,22 @@
+{
+ "model_id": "answerdotai/ModernBERT-base",
+ "revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+ "resolved_commit": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+ "model_class": "ModernBertForMaskedLM",
+ "tokenizer_class": "TokenizersBackend",
+ "tokenizer_is_fast": true,
+ "vocab_size_model": 50368,
+ "vocab_size_tokenizer": 50368,
+ "mask_token": "[MASK]",
+ "mask_token_id": 50284,
+ "model_max_length": 8192,
+ "dtype": "torch.float32",
+ "trust_remote_code": false,
+ "head_param_count": 1,
+ "missing_keys": [],
+ "unexpected_keys": [],
+ "mismatched_keys": [],
+ "head_missing_keys": [],
+ "load_warnings": [],
+ "mlm_head_verified": true
+}

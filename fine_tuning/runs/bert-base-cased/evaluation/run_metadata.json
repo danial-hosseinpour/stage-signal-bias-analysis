@@ -1,0 +1,75 @@
+{
+ "run_id": "b173819a5e434aea86c675f0d0268169",
+ "timestamp_utc": "2026-10-14T13:55:17.574352+00:00",
+ "code": {
+  "commit": null,
+  "dirty": null
+ },
+ "model_id": "google-bert/bert-base-cased",
+ "checkpoint": "fine_tuning/runs/bert-base-cased/final_model",
+ "finetune_seed": 42,
+ "finetune_seeds_per_model": 1,
+ "dev_scores_path": "fine_tuning/runs/bert-base-cased/dev_scores.parquet",
+ "test_scores_path": "fine_tuning/runs/bert-base-cased/test_scores.parquet",
+ "dev_scores_sha256": "1b8a2c6d55cc0e07a4975bda609e6759727b4b0b29470cc5433723d8f807f5a8",
+ "test_scores_sha256": "2c9c297bff3526865f8d3b77ba8156b545cdb38f793a2620c321071697ecc1fd",
+ "dataset_sha256": "9bc510519bb010a46c343d9733f9abfb33d31127d7fc08d72237cdfcb7a982be",
+ "split_manifest": {
+  "created_utc": "2026-10-10T14:40:56.044406+00:00",
+  "code": {
+   "commit": null,
+   "dirty": null
+  },
+  "split_seed": 42,
+  "strategy": "C",
+  "stratified_by": [
+   "toxic",
+   "gender_state"
+  ],
+  "method": "two-step exact stratified apportionment: 80/20, then 20 -> 50/50 (splitting.py)",
+  "fractions_requested": {
+   "train": 0.8,
+   "dev": 0.1,
+   "test": 0.1
+  },
+  "rows": {
+   "train": 1443899,
+   "dev": 180487,
+   "test": 180488
+  },
+  "dataset_path": "downstream_metrics/data/train.csv",
+  "dataset_sha256": "9bc510519bb010a46c343d9733f9abfb33d31127d7fc08d72237cdfcb7a982be",
+  "split_audit_sha256": "04628715d8416cbd43c7105eea9e7f67e7357524c39bc9db73ad6eeda5226ac2",
+  "override_reason": null,
+  "integrity": {
+   "every_row_assigned_once": true,
+   "ids_unique": true,
+   "train_dev_disjoint": true,
+   "train_test_disjoint": true,
+   "dev_test_disjoint": true,
+   "union_is_all_ids": true,
+   "passed": true
+  },
+  "label_threshold": 0.5,
+  "identity_threshold": 0.5,
+  "id_files": {
+   "train": "train_ids.csv",
+   "dev": "dev_ids.csv",
+   "test": "test_ids.csv"
+  },
+  "id_file_sha256": {
+   "train": "610164c06a604c6865a27adad0a36e0d2592f906516e86d1aae59535d3360355",
+   "dev": "d0e8e21340c325fb9eb07b651ee58fe87b3f41fb1c1e4e05bc7ce8d978c96d95",
+   "test": "4afd4fac975acb8ab9d4b9f83ccbe6e09a6d9447b4027301aee58801a1af79a2"
+  }
+ },
+ "fixed_threshold": 0.5,
+ "environment": {
+  "python_version": "3.11.11",
+  "numpy_version": "1.26.4",
+  "pandas_version": "3.0.1",
+  "operating_system": "Linux 6.8.0-52-generic",
+  "machine": "x86_64"
+ },
+ "tau_star": 0.1842446036182659
+}

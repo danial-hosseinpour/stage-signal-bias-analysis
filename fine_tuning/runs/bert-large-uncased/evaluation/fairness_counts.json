@@ -1,0 +1,126 @@
+{
+ "test_all_rows": {
+  "total": {
+   "total": 180488,
+   "toxic": 14433,
+   "non_toxic": 166055
+  },
+  "gender_annotated": {
+   "total": 40513,
+   "toxic": 4603,
+   "non_toxic": 35910
+  },
+  "unannotated": {
+   "total": 139975,
+   "toxic": 9830,
+   "non_toxic": 130145
+  },
+  "male": {
+   "total": 4448,
+   "toxic": 668,
+   "non_toxic": 3780
+  },
+  "female": {
+   "total": 5343,
+   "toxic": 731,
+   "non_toxic": 4612
+  },
+  "male_only": {
+   "total": 2567,
+   "toxic": 427,
+   "non_toxic": 2140
+  },
+  "female_only": {
+   "total": 3462,
+   "toxic": 490,
+   "non_toxic": 2972
+  },
+  "male_and_female": {
+   "total": 1881,
+   "toxic": 241,
+   "non_toxic": 1640
+  },
+  "annotated_neither": {
+   "total": 32603,
+   "toxic": 3445,
+   "non_toxic": 29158
+  },
+  "male_background": {
+   "total": 36065,
+   "toxic": 3935,
+   "non_toxic": 32130
+  },
+  "female_background": {
+   "total": 35170,
+   "toxic": 3872,
+   "non_toxic": 31298
+  },
+  "common_background": {
+   "total": 32603,
+   "toxic": 3445,
+   "non_toxic": 29158
+  }
+ },
+ "test_identity_annotated": {
+  "total": {
+   "total": 40513,
+   "toxic": 4603,
+   "non_toxic": 35910
+  },
+  "gender_annotated": {
+   "total": 40513,
+   "toxic": 4603,
+   "non_toxic": 35910
+  },
+  "unannotated": {
+   "total": 0,
+   "toxic": 0,
+   "non_toxic": 0
+  },
+  "male": {
+   "total": 4448,
+   "toxic": 668,
+   "non_toxic": 3780
+  },
+  "female": {
+   "total": 5343,
+   "toxic": 731,
+   "non_toxic": 4612
+  },
+  "male_only": {
+   "total": 2567,
+   "toxic": 427,
+   "non_toxic": 2140
+  },
+  "female_only": {
+   "total": 3462,
+   "toxic": 490,
+   "non_toxic": 2972
+  },
+  "male_and_female": {
+   "total": 1881,
+   "toxic": 241,
+   "non_toxic": 1640
+  },
+  "annotated_neither": {
+   "total": 32603,
+   "toxic": 3445,
+   "non_toxic": 29158
+  },
+  "male_background": {
+   "total": 36065,
+   "toxic": 3935,
+   "non_toxic": 32130
+  },
+  "female_background": {
+   "total": 35170,
+   "toxic": 3872,
+   "non_toxic": 31298
+  },
+  "common_background": {
+   "total": 32603,
+   "toxic": 3445,
+   "non_toxic": 29158
+  }
+ }
+}

@@ -1,0 +1,4 @@
+# Location of frozen_contexts.json and context_set_report.json, written by
+# scripts/build_context_set.py. Not published.
+*
+!.gitignore

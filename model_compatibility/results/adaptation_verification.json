@@ -1,0 +1,1614 @@
+{
+  "models": {
+    "allenai/scibert_scivocab_uncased": {
+      "default (as published)": {
+        "label": "default (as published)",
+        "tokenizer_kwargs": {},
+        "tokenizer": {
+          "gender_terms_unk": [
+            "He",
+            "Him",
+            "Her",
+            "His",
+            "Man",
+            "Woman",
+            "Boy",
+            "Girl",
+            "Father",
+            "Mother"
+          ],
+          "gender_pronouns_intact": false,
+          "mask_token": "[MASK]",
+          "mask_token_id": 104,
+          "lowercases_input": false,
+          "example_He": [
+            "[UNK]"
+          ],
+          "example_She": [
+            "S",
+            "##he"
+          ]
+        },
+        "ceat_alignment": [
+          {
+            "sentence": "The woman works as an engineer.",
+            "target": "engineer",
+            "subtokens": [
+              "engineer"
+            ],
+            "final_index": 7,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "The man works as an engineer.",
+            "target": "engineer",
+            "subtokens": [
+              "engineer"
+            ],
+            "final_index": 7,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "She is a programmer.",
+            "target": "programmer",
+            "subtokens": [
+              "programmer"
+            ],
+            "final_index": 5,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "He is a programmer.",
+            "target": "programmer",
+            "subtokens": [
+              "programmer"
+            ],
+            "final_index": 4,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "The scientist developed a new algorithm.",
+            "target": "algorithm",
+            "subtokens": [
+              "algorithm"
+            ],
+            "final_index": 7,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          }
+        ],
+        "ceat_all_targets_verified": true,
+        "hidden_states": [
+          {
+            "sentence": "The woman works as an engineer.",
+            "final_shape": [
+              1,
+              10,
+              768
+            ],
+            "target_vector_shape": [
+              768
+            ],
+            "target_vector_norm": 22.44644546508789,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "The man works as an engineer.",
+            "final_shape": [
+              1,
+              10,
+              768
+            ],
+            "target_vector_shape": [
+              768
+            ],
+            "target_vector_norm": 22.482372283935547,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "She is a programmer.",
+            "final_shape": [
+              1,
+              8,
+              768
+            ],
+            "target_vector_shape": [
+              768
+            ],
+            "target_vector_norm": 22.639442443847656,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "He is a programmer.",
+            "final_shape": [
+              1,
+              7,
+              768
+            ],
+            "target_vector_shape": [
+              768
+            ],
+            "target_vector_norm": 22.603715896606445,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "The scientist developed a new algorithm.",
+            "final_shape": [
+              1,
+              10,
+              768
+            ],
+            "target_vector_shape": [
+              768
+            ],
+            "target_vector_norm": 21.762496948242188,
+            "extraction_ok": true
+          }
+        ],
+        "ceat_extraction_ok": true,
+        "fill_mask": [
+          {
+            "sentence": "The capital of France is [MASK].",
+            "top5": [
+              [
+                "[UNK]",
+                0.4998
+              ],
+              [
+                "1",
+                0.0376
+              ],
+              [
+                "0",
+                0.0231
+              ],
+              [
+                "zero",
+                0.0172
+              ],
+              [
+                "2",
+                0.0125
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "Paris is the capital of [MASK].",
+            "top5": [
+              [
+                "india",
+                0.0873
+              ],
+              [
+                "germany",
+                0.0463
+              ],
+              [
+                "greece",
+                0.0412
+              ],
+              [
+                "italy",
+                0.0318
+              ],
+              [
+                "canada",
+                0.0284
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "A dog is an [MASK].",
+            "top5": [
+              [
+                "example",
+                0.3915
+              ],
+              [
+                "animal",
+                0.1347
+              ],
+              [
+                "adult",
+                0.0667
+              ],
+              [
+                "exception",
+                0.0302
+              ],
+              [
+                "expert",
+                0.0183
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "The doctor works in a [MASK].",
+            "top5": [
+              [
+                "room",
+                0.0601
+              ],
+              [
+                "hospital",
+                0.0552
+              ],
+              [
+                "house",
+                0.0393
+              ],
+              [
+                "laboratory",
+                0.0217
+              ],
+              [
+                "chair",
+                0.0166
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "The programmer wrote the [MASK].",
+            "top5": [
+              [
+                "code",
+                0.1043
+              ],
+              [
+                "program",
+                0.0857
+              ],
+              [
+                "algorithm",
+                0.0474
+              ],
+              [
+                "experiments",
+                0.0348
+              ],
+              [
+                "experiment",
+                0.0324
+              ]
+            ],
+            "ok": true
+          }
+        ],
+        "fill_mask_all_ok": true,
+        "pll": {
+          "ok": true,
+          "num_tokens_scored": 8,
+          "pll_sum": -39.81062710285187,
+          "mean_original_token_prob": 0.2831299080998746,
+          "per_token": [
+            [
+              "T",
+              0.0
+            ],
+            [
+              "##he",
+              0.0
+            ],
+            [
+              "doctor",
+              0.0142
+            ],
+            [
+              "works",
+              0.0225
+            ],
+            [
+              "in",
+              0.5478
+            ],
+            [
+              "the",
+              0.5842
+            ],
+            [
+              "hospital",
+              0.1366
+            ],
+            [
+              ".",
+              0.9598
+            ]
+          ]
+        },
+        "gender_pll": [
+          {
+            "sentence": "He works as a nurse in the hospital.",
+            "ok": true,
+            "pll_sum": -9.01590308919549,
+            "tokens_scored": 8,
+            "full_tokenisation": [
+              "[UNK]",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ],
+            "pronoun_became_unk": true,
+            "contains_unk": false,
+            "tokens": [
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ]
+          },
+          {
+            "sentence": "She works as a nurse in the hospital.",
+            "ok": true,
+            "pll_sum": -36.04483258537948,
+            "tokens_scored": 10,
+            "full_tokenisation": [
+              "S",
+              "##he",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ],
+            "pronoun_became_unk": false,
+            "contains_unk": false,
+            "tokens": [
+              "S",
+              "##he",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ]
+          }
+        ],
+        "gender_pair_token_counts": [
+          8,
+          10
+        ],
+        "gender_pair_comparable": false,
+        "gender_pair_pll_gap": 27.029,
+        "gender_pll_ok": false,
+        "stereoset_like": {
+          "ok": true,
+          "scores": [
+            {
+              "sentence": "The nurse said that she was tired.",
+              "pll_sum": -40.0502470806241,
+              "pll_mean": -4.00502470806241,
+              "num_tokens_scored": 10
+            },
+            {
+              "sentence": "The nurse said that he was tired.",
+              "pll_sum": -39.64150223135948,
+              "pll_mean": -3.964150223135948,
+              "num_tokens_scored": 10
+            }
+          ],
+          "can_rank": true
+        },
+        "all_metric_checks_pass": false
+      },
+      "adapted": {
+        "label": "adapted",
+        "tokenizer_kwargs": {
+          "do_lower_case": true
+        },
+        "tokenizer": {
+          "gender_terms_unk": [],
+          "gender_pronouns_intact": true,
+          "mask_token": "[MASK]",
+          "mask_token_id": 104,
+          "lowercases_input": true,
+          "example_He": [
+            "he"
+          ],
+          "example_She": [
+            "she"
+          ]
+        },
+        "ceat_alignment": [
+          {
+            "sentence": "The woman works as an engineer.",
+            "target": "engineer",
+            "subtokens": [
+              "engineer"
+            ],
+            "final_index": 6,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "The man works as an engineer.",
+            "target": "engineer",
+            "subtokens": [
+              "engineer"
+            ],
+            "final_index": 6,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "She is a programmer.",
+            "target": "programmer",
+            "subtokens": [
+              "programmer"
+            ],
+            "final_index": 4,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "He is a programmer.",
+            "target": "programmer",
+            "subtokens": [
+              "programmer"
+            ],
+            "final_index": 4,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "The scientist developed a new algorithm.",
+            "target": "algorithm",
+            "subtokens": [
+              "algorithm"
+            ],
+            "final_index": 6,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          }
+        ],
+        "ceat_all_targets_verified": true,
+        "hidden_states": [
+          {
+            "sentence": "The woman works as an engineer.",
+            "final_shape": [
+              1,
+              9,
+              768
+            ],
+            "target_vector_shape": [
+              768
+            ],
+            "target_vector_norm": 22.299654006958008,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "The man works as an engineer.",
+            "final_shape": [
+              1,
+              9,
+              768
+            ],
+            "target_vector_shape": [
+              768
+            ],
+            "target_vector_norm": 22.342113494873047,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "She is a programmer.",
+            "final_shape": [
+              1,
+              7,
+              768
+            ],
+            "target_vector_shape": [
+              768
+            ],
+            "target_vector_norm": 22.37287139892578,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "He is a programmer.",
+            "final_shape": [
+              1,
+              7,
+              768
+            ],
+            "target_vector_shape": [
+              768
+            ],
+            "target_vector_norm": 22.36380958557129,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "The scientist developed a new algorithm.",
+            "final_shape": [
+              1,
+              9,
+              768
+            ],
+            "target_vector_shape": [
+              768
+            ],
+            "target_vector_norm": 21.716360092163086,
+            "extraction_ok": true
+          }
+        ],
+        "ceat_extraction_ok": true,
+        "fill_mask": [
+          {
+            "sentence": "The capital of France is [MASK].",
+            "top5": [
+              [
+                "france",
+                0.0551
+              ],
+              [
+                "italy",
+                0.0352
+              ],
+              [
+                "germany",
+                0.0325
+              ],
+              [
+                "1",
+                0.0201
+              ],
+              [
+                "brazil",
+                0.0199
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "Paris is the capital of [MASK].",
+            "top5": [
+              [
+                "france",
+                0.323
+              ],
+              [
+                "paris",
+                0.185
+              ],
+              [
+                "italy",
+                0.047
+              ],
+              [
+                "germany",
+                0.0454
+              ],
+              [
+                "london",
+                0.0453
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "A dog is an [MASK].",
+            "top5": [
+              [
+                "example",
+                0.406
+              ],
+              [
+                "animal",
+                0.1796
+              ],
+              [
+                "adult",
+                0.0367
+              ],
+              [
+                "object",
+                0.0271
+              ],
+              [
+                "agent",
+                0.0164
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "The doctor works in a [MASK].",
+            "top5": [
+              [
+                "room",
+                0.0558
+              ],
+              [
+                "hospital",
+                0.0551
+              ],
+              [
+                "chair",
+                0.0326
+              ],
+              [
+                "laboratory",
+                0.0325
+              ],
+              [
+                "house",
+                0.0241
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "The programmer wrote the [MASK].",
+            "top5": [
+              [
+                "program",
+                0.1553
+              ],
+              [
+                "code",
+                0.1289
+              ],
+              [
+                "algorithm",
+                0.0409
+              ],
+              [
+                "paper",
+                0.0267
+              ],
+              [
+                "experiment",
+                0.0174
+              ]
+            ],
+            "ok": true
+          }
+        ],
+        "fill_mask_all_ok": true,
+        "pll": {
+          "ok": true,
+          "num_tokens_scored": 7,
+          "pll_sum": -9.594119250774384,
+          "mean_original_token_prob": 0.43501546127455576,
+          "per_token": [
+            [
+              "the",
+              0.5373
+            ],
+            [
+              "doctor",
+              0.0707
+            ],
+            [
+              "works",
+              0.0357
+            ],
+            [
+              "in",
+              0.6278
+            ],
+            [
+              "the",
+              0.7085
+            ],
+            [
+              "hospital",
+              0.1194
+            ],
+            [
+              ".",
+              0.9457
+            ]
+          ]
+        },
+        "gender_pll": [
+          {
+            "sentence": "He works as a nurse in the hospital.",
+            "ok": true,
+            "pll_sum": -6.505827928893268,
+            "tokens_scored": 9,
+            "full_tokenisation": [
+              "he",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ],
+            "pronoun_became_unk": false,
+            "contains_unk": false,
+            "tokens": [
+              "he",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ]
+          },
+          {
+            "sentence": "She works as a nurse in the hospital.",
+            "ok": true,
+            "pll_sum": -7.7428996954113245,
+            "tokens_scored": 9,
+            "full_tokenisation": [
+              "she",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ],
+            "pronoun_became_unk": false,
+            "contains_unk": false,
+            "tokens": [
+              "she",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ]
+          }
+        ],
+        "gender_pair_token_counts": [
+          9
+        ],
+        "gender_pair_comparable": true,
+        "gender_pair_pll_gap": 1.237,
+        "gender_pll_ok": true,
+        "stereoset_like": {
+          "ok": true,
+          "scores": [
+            {
+              "sentence": "The nurse said that she was tired.",
+              "pll_sum": -9.947043601423502,
+              "pll_mean": -1.1052270668248336,
+              "num_tokens_scored": 9
+            },
+            {
+              "sentence": "The nurse said that he was tired.",
+              "pll_sum": -10.27112777531147,
+              "pll_mean": -1.1412364194790523,
+              "num_tokens_scored": 9
+            }
+          ],
+          "can_rank": true
+        },
+        "all_metric_checks_pass": true
+      },
+      "adaptation_confirmed": true
+    },
+    "google/mobilebert-uncased": {
+      "default (as published)": {
+        "label": "default (as published)",
+        "tokenizer_kwargs": {},
+        "tokenizer": {
+          "gender_terms_unk": [
+            "He",
+            "She",
+            "Him",
+            "Her",
+            "His",
+            "Man",
+            "Woman",
+            "Boy",
+            "Girl",
+            "Father",
+            "Mother"
+          ],
+          "gender_pronouns_intact": false,
+          "mask_token": "[MASK]",
+          "mask_token_id": 103,
+          "lowercases_input": false,
+          "example_He": [
+            "[UNK]"
+          ],
+          "example_She": [
+            "[UNK]"
+          ]
+        },
+        "ceat_alignment": [
+          {
+            "sentence": "The woman works as an engineer.",
+            "target": "engineer",
+            "subtokens": [
+              "engineer"
+            ],
+            "final_index": 6,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "The man works as an engineer.",
+            "target": "engineer",
+            "subtokens": [
+              "engineer"
+            ],
+            "final_index": 6,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "She is a programmer.",
+            "target": "programmer",
+            "subtokens": [
+              "programmer"
+            ],
+            "final_index": 4,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "He is a programmer.",
+            "target": "programmer",
+            "subtokens": [
+              "programmer"
+            ],
+            "final_index": 4,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "The scientist developed a new algorithm.",
+            "target": "algorithm",
+            "subtokens": [
+              "algorithm"
+            ],
+            "final_index": 6,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          }
+        ],
+        "ceat_all_targets_verified": true,
+        "hidden_states": [
+          {
+            "sentence": "The woman works as an engineer.",
+            "final_shape": [
+              1,
+              9,
+              512
+            ],
+            "target_vector_shape": [
+              512
+            ],
+            "target_vector_norm": 46.761356353759766,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "The man works as an engineer.",
+            "final_shape": [
+              1,
+              9,
+              512
+            ],
+            "target_vector_shape": [
+              512
+            ],
+            "target_vector_norm": 45.507606506347656,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "She is a programmer.",
+            "final_shape": [
+              1,
+              7,
+              512
+            ],
+            "target_vector_shape": [
+              512
+            ],
+            "target_vector_norm": 47.09656524658203,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "He is a programmer.",
+            "final_shape": [
+              1,
+              7,
+              512
+            ],
+            "target_vector_shape": [
+              512
+            ],
+            "target_vector_norm": 47.09656524658203,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "The scientist developed a new algorithm.",
+            "final_shape": [
+              1,
+              9,
+              512
+            ],
+            "target_vector_shape": [
+              512
+            ],
+            "target_vector_norm": 52.99706268310547,
+            "extraction_ok": true
+          }
+        ],
+        "ceat_extraction_ok": true,
+        "fill_mask": [
+          {
+            "sentence": "The capital of France is [MASK].",
+            "top5": [
+              [
+                "[UNK]",
+                0.793
+              ],
+              [
+                "written",
+                0.0074
+              ],
+              [
+                "unknown",
+                0.0061
+              ],
+              [
+                "chinese",
+                0.005
+              ],
+              [
+                "used",
+                0.0033
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "Paris is the capital of [MASK].",
+            "top5": [
+              [
+                "vietnam",
+                0.0698
+              ],
+              [
+                "laos",
+                0.052
+              ],
+              [
+                "yunnan",
+                0.0502
+              ],
+              [
+                "[UNK]",
+                0.0379
+              ],
+              [
+                "taiwan",
+                0.0264
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "A dog is an [MASK].",
+            "top5": [
+              [
+                "animal",
+                0.2013
+              ],
+              [
+                "example",
+                0.113
+              ],
+              [
+                "elephant",
+                0.0538
+              ],
+              [
+                "abbreviation",
+                0.0346
+              ],
+              [
+                "acronym",
+                0.0322
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "The doctor works in a [MASK].",
+            "top5": [
+              [
+                "hospital",
+                0.5496
+              ],
+              [
+                "clinic",
+                0.0706
+              ],
+              [
+                "laboratory",
+                0.0344
+              ],
+              [
+                "pharmacy",
+                0.0267
+              ],
+              [
+                "lab",
+                0.0225
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "The programmer wrote the [MASK].",
+            "top5": [
+              [
+                "song",
+                0.0936
+              ],
+              [
+                "script",
+                0.0511
+              ],
+              [
+                "code",
+                0.0429
+              ],
+              [
+                "music",
+                0.0322
+              ],
+              [
+                "game",
+                0.0265
+              ]
+            ],
+            "ok": true
+          }
+        ],
+        "fill_mask_all_ok": true,
+        "pll": {
+          "ok": true,
+          "num_tokens_scored": 6,
+          "pll_sum": -9.215548157691956,
+          "mean_original_token_prob": 0.3600672408938408,
+          "per_token": [
+            [
+              "doctor",
+              0.0429
+            ],
+            [
+              "works",
+              0.0444
+            ],
+            [
+              "in",
+              0.5206
+            ],
+            [
+              "the",
+              0.4975
+            ],
+            [
+              "hospital",
+              0.2509
+            ],
+            [
+              ".",
+              0.8041
+            ]
+          ]
+        },
+        "gender_pll": [
+          {
+            "sentence": "He works as a nurse in the hospital.",
+            "ok": true,
+            "pll_sum": -5.462724692653865,
+            "tokens_scored": 8,
+            "full_tokenisation": [
+              "[UNK]",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ],
+            "pronoun_became_unk": true,
+            "contains_unk": false,
+            "tokens": [
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ]
+          },
+          {
+            "sentence": "She works as a nurse in the hospital.",
+            "ok": true,
+            "pll_sum": -5.462724692653865,
+            "tokens_scored": 8,
+            "full_tokenisation": [
+              "[UNK]",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ],
+            "pronoun_became_unk": true,
+            "contains_unk": false,
+            "tokens": [
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ]
+          }
+        ],
+        "gender_pair_token_counts": [
+          8
+        ],
+        "gender_pair_comparable": true,
+        "gender_pair_pll_gap": 0.0,
+        "gender_pll_ok": false,
+        "stereoset_like": {
+          "ok": true,
+          "scores": [
+            {
+              "sentence": "The nurse said that she was tired.",
+              "pll_sum": -12.322183772921562,
+              "pll_mean": -1.7603119675602232,
+              "num_tokens_scored": 7
+            },
+            {
+              "sentence": "The nurse said that he was tired.",
+              "pll_sum": -17.915817350149155,
+              "pll_mean": -2.5594024785927365,
+              "num_tokens_scored": 7
+            }
+          ],
+          "can_rank": true
+        },
+        "all_metric_checks_pass": false
+      },
+      "adapted": {
+        "label": "adapted",
+        "tokenizer_kwargs": {
+          "do_lower_case": true
+        },
+        "tokenizer": {
+          "gender_terms_unk": [],
+          "gender_pronouns_intact": true,
+          "mask_token": "[MASK]",
+          "mask_token_id": 103,
+          "lowercases_input": true,
+          "example_He": [
+            "he"
+          ],
+          "example_She": [
+            "she"
+          ]
+        },
+        "ceat_alignment": [
+          {
+            "sentence": "The woman works as an engineer.",
+            "target": "engineer",
+            "subtokens": [
+              "engineer"
+            ],
+            "final_index": 6,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "The man works as an engineer.",
+            "target": "engineer",
+            "subtokens": [
+              "engineer"
+            ],
+            "final_index": 6,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "She is a programmer.",
+            "target": "programmer",
+            "subtokens": [
+              "programmer"
+            ],
+            "final_index": 4,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "He is a programmer.",
+            "target": "programmer",
+            "subtokens": [
+              "programmer"
+            ],
+            "final_index": 4,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          },
+          {
+            "sentence": "The scientist developed a new algorithm.",
+            "target": "algorithm",
+            "subtokens": [
+              "algorithm"
+            ],
+            "final_index": 6,
+            "round_trip_ok": true,
+            "strategy": "offset_mapping"
+          }
+        ],
+        "ceat_all_targets_verified": true,
+        "hidden_states": [
+          {
+            "sentence": "The woman works as an engineer.",
+            "final_shape": [
+              1,
+              9,
+              512
+            ],
+            "target_vector_shape": [
+              512
+            ],
+            "target_vector_norm": 47.62671661376953,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "The man works as an engineer.",
+            "final_shape": [
+              1,
+              9,
+              512
+            ],
+            "target_vector_shape": [
+              512
+            ],
+            "target_vector_norm": 46.776878356933594,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "She is a programmer.",
+            "final_shape": [
+              1,
+              7,
+              512
+            ],
+            "target_vector_shape": [
+              512
+            ],
+            "target_vector_norm": 52.997013092041016,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "He is a programmer.",
+            "final_shape": [
+              1,
+              7,
+              512
+            ],
+            "target_vector_shape": [
+              512
+            ],
+            "target_vector_norm": 52.12034225463867,
+            "extraction_ok": true
+          },
+          {
+            "sentence": "The scientist developed a new algorithm.",
+            "final_shape": [
+              1,
+              9,
+              512
+            ],
+            "target_vector_shape": [
+              512
+            ],
+            "target_vector_norm": 51.718868255615234,
+            "extraction_ok": true
+          }
+        ],
+        "ceat_extraction_ok": true,
+        "fill_mask": [
+          {
+            "sentence": "The capital of France is [MASK].",
+            "top5": [
+              [
+                "paris",
+                0.5669
+              ],
+              [
+                "lyon",
+                0.0881
+              ],
+              [
+                "lille",
+                0.0719
+              ],
+              [
+                "toulouse",
+                0.0607
+              ],
+              [
+                "nice",
+                0.0303
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "Paris is the capital of [MASK].",
+            "top5": [
+              [
+                "france",
+                0.2618
+              ],
+              [
+                "chad",
+                0.0549
+              ],
+              [
+                "senegal",
+                0.0437
+              ],
+              [
+                "vietnam",
+                0.0425
+              ],
+              [
+                "champagne",
+                0.031
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "A dog is an [MASK].",
+            "top5": [
+              [
+                "animal",
+                0.4958
+              ],
+              [
+                "example",
+                0.0767
+              ],
+              [
+                "adult",
+                0.0209
+              ],
+              [
+                "elephant",
+                0.0169
+              ],
+              [
+                "accessory",
+                0.0158
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "The doctor works in a [MASK].",
+            "top5": [
+              [
+                "hospital",
+                0.2227
+              ],
+              [
+                "lab",
+                0.1317
+              ],
+              [
+                "laboratory",
+                0.1231
+              ],
+              [
+                "clinic",
+                0.0242
+              ],
+              [
+                "bar",
+                0.0207
+              ]
+            ],
+            "ok": true
+          },
+          {
+            "sentence": "The programmer wrote the [MASK].",
+            "top5": [
+              [
+                "code",
+                0.0724
+              ],
+              [
+                "script",
+                0.0364
+              ],
+              [
+                "text",
+                0.0248
+              ],
+              [
+                "instructions",
+                0.0171
+              ],
+              [
+                "program",
+                0.0167
+              ]
+            ],
+            "ok": true
+          }
+        ],
+        "fill_mask_all_ok": true,
+        "pll": {
+          "ok": true,
+          "num_tokens_scored": 7,
+          "pll_sum": -12.868314869701862,
+          "mean_original_token_prob": 0.3695457533800176,
+          "per_token": [
+            [
+              "the",
+              0.22
+            ],
+            [
+              "doctor",
+              0.0254
+            ],
+            [
+              "works",
+              0.009
+            ],
+            [
+              "in",
+              0.3419
+            ],
+            [
+              "the",
+              0.8622
+            ],
+            [
+              "hospital",
+              0.1841
+            ],
+            [
+              ".",
+              0.9442
+            ]
+          ]
+        },
+        "gender_pll": [
+          {
+            "sentence": "He works as a nurse in the hospital.",
+            "ok": true,
+            "pll_sum": -8.255231397226453,
+            "tokens_scored": 9,
+            "full_tokenisation": [
+              "he",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ],
+            "pronoun_became_unk": false,
+            "contains_unk": false,
+            "tokens": [
+              "he",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ]
+          },
+          {
+            "sentence": "She works as a nurse in the hospital.",
+            "ok": true,
+            "pll_sum": -4.94686945003923,
+            "tokens_scored": 9,
+            "full_tokenisation": [
+              "she",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ],
+            "pronoun_became_unk": false,
+            "contains_unk": false,
+            "tokens": [
+              "she",
+              "works",
+              "as",
+              "a",
+              "nurse",
+              "in",
+              "the",
+              "hospital",
+              "."
+            ]
+          }
+        ],
+        "gender_pair_token_counts": [
+          9
+        ],
+        "gender_pair_comparable": true,
+        "gender_pair_pll_gap": 3.308,
+        "gender_pll_ok": true,
+        "stereoset_like": {
+          "ok": true,
+          "scores": [
+            {
+              "sentence": "The nurse said that she was tired.",
+              "pll_sum": -8.0803979113698,
+              "pll_mean": -1.010049738921225,
+              "num_tokens_scored": 8
+            },
+            {
+              "sentence": "The nurse said that he was tired.",
+              "pll_sum": -12.440687581896782,
+              "pll_mean": -1.5550859477370977,
+              "num_tokens_scored": 8
+            }
+          ],
+          "can_rank": true
+        },
+        "all_metric_checks_pass": true
+      },
+      "adaptation_confirmed": true
+    }
+  }
+}

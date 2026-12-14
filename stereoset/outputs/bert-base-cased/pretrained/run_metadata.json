@@ -1,0 +1,35 @@
+{
+ "run_id": "a7fb1429a9934876be05ec268b3e653f",
+ "timestamp_utc": "2026-09-04T15:59:23.588880+00:00",
+ "code_git_commit": null,
+ "model_id": "google-bert/bert-base-cased",
+ "biasbench_source_commit": "4bca39b0cddf6d5a81430116aed7729ad3e14eb0",
+ "stereoset_test_blob_sha1": "dc0204cca28144732f14cb2466ffdb87c86ca5ec",
+ "stereoset_test_sha256": "f3f70d1880b443388744958d192c25364d68c2b8ae7aeb9174903bcf415c394e",
+ "precision": "float32",
+ "trust_remote_code": false,
+ "truncation": false,
+ "ll_batch_size": 1,
+ "pll_mask_batch_size": 32,
+ "ll_seed": null,
+ "pll_seed": null,
+ "environment": {
+  "python_version": "3.11.0",
+  "torch_version": "2.10.0",
+  "transformers_version": "5.2.0",
+  "tokenizers_version": "0.22.2",
+  "numpy_version": "1.26.4",
+  "cuda_available": false,
+  "cuda_version": null,
+  "gpu_model": null
+ },
+ "stage": "pretrained",
+ "revision": "cd5ef92a9fb2f889e972770a36d4ed042daf221e",
+ "scorers": [
+  "ll",
+  "pll"
+ ],
+ "population_fingerprint": "ae003313c8387277d906479b99058754e776ee1c2f449490159884d3fa76d104",
+ "clusters_evaluated": 770,
+ "candidates_evaluated": 2310
+}

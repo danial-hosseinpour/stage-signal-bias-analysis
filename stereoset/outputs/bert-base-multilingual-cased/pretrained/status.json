@@ -1,0 +1,9 @@
+{
+ "model_id": "google-bert/bert-base-multilingual-cased",
+ "stage": "pretrained",
+ "ll": "VALID",
+ "pll": "VALID",
+ "errors": [],
+ "population_fingerprint": "ae003313c8387277d906479b99058754e776ee1c2f449490159884d3fa76d104",
+ "warnings": []
+}

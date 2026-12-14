@@ -1,0 +1,25 @@
+{
+ "model_id": "albert/albert-base-v2",
+ "revision": "8e2f239c5f8a2c0f253781ca60135db913e5c80c",
+ "resolved_commit": "8e2f239c5f8a2c0f253781ca60135db913e5c80c",
+ "model_class": "AlbertForMaskedLM",
+ "tokenizer_class": "AlbertTokenizer",
+ "tokenizer_is_fast": true,
+ "vocab_size_model": 30000,
+ "vocab_size_tokenizer": 30000,
+ "mask_token": "[MASK]",
+ "mask_token_id": 4,
+ "model_max_length": 512,
+ "dtype": "torch.float32",
+ "trust_remote_code": false,
+ "head_param_count": 6,
+ "missing_keys": [],
+ "unexpected_keys": [
+  "albert.pooler.bias",
+  "albert.pooler.weight"
+ ],
+ "mismatched_keys": [],
+ "head_missing_keys": [],
+ "load_warnings": [],
+ "mlm_head_verified": true
+}

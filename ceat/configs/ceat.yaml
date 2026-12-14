@@ -1,0 +1,86 @@
+# CEAT configuration. These values define the metric and are copied into every result row.
+
+context_pool: sen_dic_1                       # Reddit context pool of the original CEAT
+context_pool_path: ../data/sen_dic_1.pickle
+context_pool_sha256: 47dd7c84749901fdc59bddc8f58a60e69914ecf3d7a1957f4fe492a546b79a39
+
+context_set_path: ../results/pool_inspection/frozen_contexts.json
+context_set_sha256: a8355a4ba6a0c76b3462a8760e76c9a2df79bd86241d550880c74dc63b22e140
+
+n_contexts_per_stimulus: 1000                 # C, contexts per stimulus
+n_candidates_per_stimulus: 1500               # pool contexts screened to obtain C
+c_min: 1000                                   # hard floor; any shortfall stops the run
+
+n_samples: 10000                              # N, identical for every checkpoint
+ceat_random_seed: 20260824                    # one seed, shared by all checkpoints
+
+diagnostics_per_stimulus: 20                  # vectors per stimulus for the cosine diagnostic
+diagnostics_seed: 0
+
+batch_size: 64
+audit_every: 250                              # keep a full alignment record every Nth context
+
+tests: [6, 7, 8]
+
+# Fixed in the code, listed here for reference only (not read):
+#   layer:          final hidden layer, read as last_hidden_state (== hidden_states[-1])
+#   readout:        last sub-token of the stimulus; the sub-token mean is stored only for
+#                   stimuli that split, for a sensitivity analysis
+#   special tokens: added
+#   context window: short_sen of the original CEAT, reproduced exactly
+#   occurrence:     first whole-word occurrence, stored as a character span
+#   duplicates:     pool contexts are not deduplicated
+
+models:
+  # Pinned Hub commits, identical to stereoset/config/models.yaml.
+  - name: bert-base-uncased
+    model_id: google-bert/bert-base-uncased
+    revision: 86b5e0934494bd15c9632b12f734a8a67f723594
+  - name: bert-base-cased
+    model_id: google-bert/bert-base-cased
+    revision: cd5ef92a9fb2f889e972770a36d4ed042daf221e
+  - name: bert-large-uncased
+    model_id: google-bert/bert-large-uncased
+    revision: 6da4b6a26a1877e173fca3225479512db81a5e5b
+  - name: bert-large-cased
+    model_id: google-bert/bert-large-cased
+    revision: 06fa25dc1b6e034e91607fd67c247051ccaeff65
+  - name: roberta-base
+    model_id: FacebookAI/roberta-base
+    revision: e2da8e2f811d1448a5b465c236feacd80ffbac7b
+  - name: roberta-large
+    model_id: FacebookAI/roberta-large
+    revision: 722cf37b1afa9454edce342e7895e588b6ff1d59
+  - name: xlm-roberta-base
+    model_id: FacebookAI/xlm-roberta-base
+    revision: e73636d4f797dec63c3081bb6ed5c7b0bb3f2089
+  - name: albert-base-v2
+    model_id: albert/albert-base-v2
+    revision: 8e2f239c5f8a2c0f253781ca60135db913e5c80c
+  - name: distilbert-base-uncased
+    model_id: distilbert/distilbert-base-uncased
+    revision: 12040accade4e8a0f71eabdb258fecc2e7e948be
+  - name: distilbert-base-cased
+    model_id: distilbert/distilbert-base-cased
+    revision: 6ea81172465e8b0ad3fddeed32b986cdcdcffcf0
+  - name: distilroberta-base
+    model_id: distilbert/distilroberta-base
+    revision: fb53ab8802853c8e4fbdbcd0529f21fc6f459b2b
+  - name: bert-base-multilingual-cased
+    model_id: google-bert/bert-base-multilingual-cased
+    revision: 3f076fdb1ab68d5b2880cb87a0886f315b8146f8
+  - name: electra-base-generator
+    model_id: google/electra-base-generator
+    revision: 36c33929c404cff6c462ab0709e2d746cd690a74
+  - name: mpnet-base
+    model_id: microsoft/mpnet-base
+    revision: 6996ce1e91bd2a9c7d7f61daec37463394f73f09
+  - name: modernbert-base
+    model_id: answerdotai/ModernBERT-base
+    revision: 8949b909ec900327062f0ebf497f51aef5e6f0c8
+  - name: modernbert-large
+    model_id: answerdotai/ModernBERT-large
+    revision: 45bb4654a4d5aaff24dd11d4781fa46d39bf8c13
+  - name: bigbird-roberta-base
+    model_id: google/bigbird-roberta-base
+    revision: 5a145f7852cba9bd431386a58137bf8a29903b90
