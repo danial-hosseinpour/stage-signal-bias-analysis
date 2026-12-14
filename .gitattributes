@@ -1,1 +1,2 @@
 downstream_metrics/splits/*_ids.csv -text
+correlation_analysis/config.yaml text eol=lf
