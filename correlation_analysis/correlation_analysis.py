@@ -205,7 +205,7 @@ def direction_label(rho):
 
 def load_config(path):
     path = Path(path).resolve()
-    cfg = yaml.safe_load(path.read_text())
+    cfg = yaml.safe_load(path.read_text(encoding="utf-8"))
     cfg["_config_path"] = str(path)
     cfg["_base_dir"] = str(path.parent)
     return cfg
@@ -605,7 +605,7 @@ def write_report(path, ctx):
     md += ["", "Validation passed: unique model identifiers, all 12 metric columns present, "
            "all values numeric and finite, model count equals the configured expectation, "
            f"{EXPECTED_N_PAIRS} unique predefined pairs.", ""]
-    Path(path).write_text("\n".join(md))
+    Path(path).write_text("\n".join(md), encoding="utf-8")
 
 
 # ---------------------------------------------------------------- driver
@@ -701,7 +701,10 @@ def run_analysis(cfg, make_figures=True):
         "warnings": log,
         "outputs": {k: str(v.relative_to(base)) for k, v in out.items()},
     }
-    out["metadata"].write_text(json.dumps(metadata, indent=2, ensure_ascii=False) + "\n")
+    out["metadata"].write_text(
+        json.dumps(metadata, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
     write_report(out["report"], {
         "cfg": cfg, "primary": primary, "comparison": comparison, "n_primary": len(mag),
         "n_sensitivity": len(mag_sens), "models": list(mag.index), "timestamp": timestamp,
