@@ -26,7 +26,6 @@ CEAT and StereoSet measure association bias. Downstream performance disparities 
 | [downstream_metrics/](downstream_metrics/) | Civil Comments partitions, classification and performance disparities |
 | [results/](results/) | Consolidated measurements |
 | [correlation_analysis/](correlation_analysis/) | Statistical methods, configuration, tests and figures |
-| [additional_analyses/](additional_analyses/) | Sensitivity analysis, multiplicity adjustments and extended classification reports |
 
 ## Reproducing the analysis
 
@@ -69,7 +68,7 @@ Reproducing the full experiment requires the original datasets, pre-trained chec
 | [Report](correlation_analysis/results/correlation_analysis_report.md) and [metadata](correlation_analysis/results/correlation_analysis_metadata.json) | Statistical settings, results, checksums and warnings |
 | [Heatmap PDF](correlation_analysis/figures/correlation_heatmap.pdf) and [PNG](correlation_analysis/figures/correlation_heatmap.png) | Descriptive 12 × 12 matrix |
 
-[Additional analyses](additional_analyses/) fall outside the manuscript’s primary statistical reporting.
+This distribution covers the manuscript’s 17-model analysis and retains the underlying experimental measurements. The complete research version, including analyses outside the manuscript, is preserved in the local research archive dated 24 December 2026 (Git revision `519fe4fea5bff71808f05ba8591552abed9a0846`).
 
 ## Data and model availability
 

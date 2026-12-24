@@ -1,3 +1,4 @@
+import json
 import sys
 from pathlib import Path
 
@@ -130,21 +131,46 @@ def synthetic_setup(tmp_path, n=8, mutate=None):
 
 
 def test_end_to_end_reproducible(tmp_path):
-    cfg = synthetic_setup(tmp_path)
-    cfg["_base_dir"] = str(tmp_path / "analysis")
-    cfg["input"]["path"] = "../in.csv"
+    cfg = synthetic_setup(tmp_path, n=17)
+    results = tmp_path / "results"
     ca.run_analysis(cfg, make_figures=False)
-    assert not (tmp_path / "additional_analyses").exists()
-    first = {p.name: p.read_bytes() for p in (tmp_path / "analysis/results").glob("*.csv")}
-    ca.run_analysis(cfg, make_figures=False, with_sensitivity=True)
-    extra = tmp_path / "additional_analyses/sensitivity_analysis"
-    sensitivity = pd.read_csv(extra / "correlation_results_sensitivity_excluding_roberta_large.csv")
-    assert len(sensitivity) == 51 and (sensitivity["n_models"] == 7).all()
-    assert (extra / "primary_vs_roberta_exclusion.csv").is_file()
-    second = {p.name: p.read_bytes() for p in (tmp_path / "analysis/results").glob("*.csv")}
+    first = {p.name: p.read_bytes() for p in results.glob("*.csv")}
+    ca.run_analysis(cfg, make_figures=False)
+    second = {p.name: p.read_bytes() for p in results.glob("*.csv")}
     assert first == second and len(first) == 3
-    prim = pd.read_csv(tmp_path / "analysis/results/correlation_results_primary.csv")
-    assert len(prim) == 51 and (prim["n_models"] == 8).all()
+    prim = pd.read_csv(results / "correlation_results_primary.csv")
+    assert len(prim) == 51 and (prim["n_models"] == 17).all()
+    assert prim[["p_perm_raw", "rho_ci_low", "rho_ci_high"]].notna().all().all()
+    metadata = json.loads((results / "correlation_analysis_metadata.json").read_text(encoding="utf-8"))
+    assert metadata["model_count_primary"] == 17
+    assert len(metadata["canonical_metrics"]) == 12
+    assert metadata["n_predefined_pairs"] == 51
+    assert (results / "correlation_analysis_report.md").is_file()
+
+
+def test_manuscript_matrix_and_heatmap_input(monkeypatch):
+    base = Path(ca.__file__).parent
+    cfg = ca.load_config(base / "config.yaml")
+    table, _ = ca.load_input(cfg, [])
+    assert table.shape == (17, 12)
+    assert cfg["protocol_exception"]["model"] in table.index
+    matrix = pd.read_csv(base / "results/spearman_correlation_matrix.csv",
+                         index_col=0, float_precision="round_trip")
+    assert list(matrix.columns) == list(matrix.index) == list(ca.METRICS)
+    np.testing.assert_array_equal(matrix, matrix.T)
+    np.testing.assert_array_equal(np.diag(matrix), np.ones(12))
+    magnitudes = ca.magnitude(table, cfg["stereoset_neutral"])
+    np.testing.assert_allclose(ca.full_matrix(magnitudes), matrix, rtol=0, atol=1e-14)
+    pairs = pd.read_csv(base / "results/correlation_results_primary.csv", float_precision="round_trip")
+    assert list(zip(pairs.analysis_group, pairs.metric_x, pairs.metric_y)) == ca.build_pairs()
+    for row in pairs.itertuples():
+        assert matrix.loc[row.metric_x, row.metric_y] == row.spearman_rho
+
+    plotted = []
+    monkeypatch.setattr(ca, "plot_heatmap", lambda mat, n, png, pdf: plotted.append((mat, n)))
+    ca.plot_stored_matrix(cfg)
+    assert len(plotted) == 1 and plotted[0][1] == 17
+    pd.testing.assert_frame_equal(plotted[0][0], matrix, check_exact=True)
 
 
 def test_rejects_duplicate_ids(tmp_path):

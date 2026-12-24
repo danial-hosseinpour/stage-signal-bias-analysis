@@ -7,7 +7,6 @@
   "input_sha256": "98abccd734260de1c894c18abbc53a67a05dc2b35ff7f67c39aef0b86b0bbe7c",
   "id_column": "model",
   "model_count_primary": 17,
-  "model_count_sensitivity": 16,
   "model_ids": [
     "BERT-base-uncased",
     "BERT-base-cased",
@@ -459,14 +458,11 @@
   "outputs": {
     "magnitude": "results/metric_matrix_magnitude.csv",
     "primary": "results/correlation_results_primary.csv",
-    "sensitivity": "../additional_analyses/sensitivity_analysis/correlation_results_sensitivity_excluding_roberta_large.csv",
-    "comparison": "../additional_analyses/sensitivity_analysis/primary_vs_roberta_exclusion.csv",
     "matrix": "results/spearman_correlation_matrix.csv",
     "metadata": "results/correlation_analysis_metadata.json",
     "report": "results/correlation_analysis_report.md",
     "heatmap_png": "figures/correlation_heatmap.png",
     "heatmap_pdf": "figures/correlation_heatmap.pdf",
-    "scatterplots": "figures/scatterplots",
-    "sensitivity_report": "../additional_analyses/sensitivity_analysis/sensitivity_report.md"
+    "scatterplots": "figures/scatterplots"
   }
 }

@@ -40,4 +40,4 @@ The 95% pointwise percentile bootstrap confidence intervals use the 2.5th and 97
 - [Report](results/correlation_analysis_report.md) and [metadata](results/correlation_analysis_metadata.json), including seeds, versions, checksums and warnings
 - [Scatterplots](figures/scatterplots/) labelled by model
 
-The [additional analyses](../additional_analyses/) include multiplicity adjustments and the optional `--with-sensitivity` run excluding RoBERTa-large. This model remains in the primary analysis. It used a peak learning rate of 1e-5 after training collapsed at 2e-5.
+The 17 models include RoBERTa-large. Training collapsed at the shared peak learning rate of 2e-5 with seeds 42 and 43. The [retained run](../fine_tuning/runs/roberta-large/run_metadata.json) used 1e-5 and seed 42. See the [training protocol](../fine_tuning/README.md) for the rationale.

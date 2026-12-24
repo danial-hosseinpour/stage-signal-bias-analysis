@@ -1,8 +1,7 @@
 """Model-level Spearman correlations among bias and fairness metrics.
 
 The primary analysis covers 51 specified metric pairs and a descriptive matrix.
-Use --with-sensitivity to repeat the tests without the protocol-exception model
-or --heatmap-only to plot the stored matrix.
+Use --heatmap-only to plot the stored matrix.
 """
 import argparse
 import hashlib
@@ -366,20 +365,6 @@ def full_matrix(mag):
     return mat
 
 
-def compare(primary, sens, n_primary, n_sens):
-    keys = ["pair_id", "analysis_group", "metric_x", "metric_y"]
-    merged = primary[keys + ["spearman_rho", "p_perm_raw"]].merge(
-        sens[keys + ["spearman_rho", "p_perm_raw"]], on=keys, suffixes=("_p", "_s"), validate="1:1")
-    return pd.DataFrame({
-        **{k: merged[k] for k in keys},
-        f"rho_primary_{n_primary}": merged["spearman_rho_p"],
-        f"rho_without_roberta_large_{n_sens}": merged["spearman_rho_s"],
-        "delta_rho": merged["spearman_rho_s"] - merged["spearman_rho_p"],
-        "p_primary": merged["p_perm_raw_p"],
-        "p_without_roberta_large": merged["p_perm_raw_s"],
-    })
-
-
 # ---------------------------------------------------------------- figures
 
 def _style(ax):
@@ -585,9 +570,6 @@ def write_report(path, ctx):
         f"The {EXPECTED_N_PAIRS} primary correlations are reported with unadjusted two-sided "
         f"permutation p-values and {st['ci_level']:.0%} pointwise percentile bootstrap confidence intervals.",
         "",
-        "[Additional analyses](../../additional_analyses/) include multiplicity adjustments "
-        "and a sensitivity analysis excluding the protocol-exception model.",
-        "",
         f"## 11. Primary results (N = {n})",
         "",
     ]
@@ -612,37 +594,9 @@ def write_report(path, ctx):
     Path(path).write_text("\n".join(md), encoding="utf-8")
 
 
-def write_sensitivity_report(path, comp, exc, n, n_s):
-    f3 = lambda v: "n/a" if np.isnan(v) else f"{v:.3f}"
-    d = comp["delta_rho"]
-    rp, rs = comp.columns[4], comp.columns[5]
-    sign_change = int((np.sign(comp[rp]) != np.sign(comp[rs])).sum())
-    md = [
-        f"# Additional sensitivity analysis: excluding {exc['model']} (N = {n_s})",
-        "",
-        f"{exc['model']}: {' '.join(exc['description'].split())}",
-        "",
-        f"The {EXPECTED_N_PAIRS} pairs were rerun without this model, with the same permutation and "
-        f"bootstrap settings. delta_rho = rho(N = {n_s}) - rho(N = {n}).",
-        "",
-        f"- Mean |delta_rho|: {d.abs().mean():.3f}; median {d.abs().median():.3f}; "
-        f"max {d.abs().max():.3f} (pair {int(comp.loc[d.abs().idxmax(), 'pair_id'])}).",
-        f"- Pairs whose sign of rho differs between the two analyses: {sign_change}.",
-        "",
-    ]
-    md += md_table(
-        comp,
-        [lambda r: r["pair_id"], lambda r: f"`{r['metric_x']}`", lambda r: f"`{r['metric_y']}`",
-         lambda r: f3(r[rp]), lambda r: f3(r[rs]), lambda r: f"{r['delta_rho']:+.3f}",
-         lambda r: fmt_p(r["p_primary"]), lambda r: fmt_p(r["p_without_roberta_large"])],
-        ["#", "Metric X", "Metric Y", f"rho (N={n})", f"rho (N={n_s})", "delta_rho",
-         f"p raw (N={n})", f"p raw (N={n_s})"])
-    path.write_text("\n".join(md) + "\n", encoding="utf-8")
-
-
 # ---------------------------------------------------------------- driver
 
-def run_analysis(cfg, make_figures=True, *, with_sensitivity=False):
+def run_analysis(cfg, make_figures=True):
     base = Path(cfg["_base_dir"])
     st = cfg["statistics"]
     if st["bootstrap_method"] != "percentile":
@@ -659,7 +613,6 @@ def run_analysis(cfg, make_figures=True, *, with_sensitivity=False):
     neutral = cfg["stereoset_neutral"]
     mag = magnitude(table, neutral)
     exc = cfg["protocol_exception"]["model"]
-    n_sensitivity = None
 
     out = {
         "magnitude": res_dir / "metric_matrix_magnitude.csv",
@@ -675,20 +628,6 @@ def run_analysis(cfg, make_figures=True, *, with_sensitivity=False):
     with warnings.catch_warnings(record=True) as caught:
         warnings.simplefilter("always")
         primary = correlate_pairs(mag, pairs, st, log, f"N={len(mag)}")
-        if with_sensitivity:
-            mag_sens = mag.drop(index=exc)
-            n_sensitivity = len(mag_sens)
-            sens = correlate_pairs(mag_sens, pairs, st, log, f"N={n_sensitivity}")
-            comparison = compare(primary, sens, len(mag), n_sensitivity)
-            extra = base / ".." / "additional_analyses" / "sensitivity_analysis"
-            extra.mkdir(parents=True, exist_ok=True)
-            out["sensitivity"] = extra / "correlation_results_sensitivity_excluding_roberta_large.csv"
-            out["comparison"] = extra / "primary_vs_roberta_exclusion.csv"
-            out["sensitivity_report"] = extra / "sensitivity_report.md"
-            sens.to_csv(out["sensitivity"], index=False)
-            comparison.to_csv(out["comparison"], index=False)
-            write_sensitivity_report(out["sensitivity_report"], comparison,
-                                     cfg["protocol_exception"], len(mag), n_sensitivity)
         matrix = full_matrix(mag)
     log += [f"runtime warning: {w.message}" for w in caught]
 
@@ -717,7 +656,6 @@ def run_analysis(cfg, make_figures=True, *, with_sensitivity=False):
         "input_sha256": input_hash,
         "id_column": cfg["input"]["id_column"],
         "model_count_primary": len(mag),
-        "model_count_sensitivity": n_sensitivity,
         "model_ids": list(mag.index),
         "canonical_metrics": {m: {**v, "raw_column": cfg["metric_columns"][m]} for m, v in METRICS.items()},
         "transformations": {f"{m}_mag": transformation_text(m, neutral) for m in METRICS},
@@ -750,20 +688,17 @@ def run_analysis(cfg, make_figures=True, *, with_sensitivity=False):
         "models": list(mag.index), "timestamp": timestamp,
         "input_rel": input_rel, "input_sha256": input_hash, "warnings": log,
     })
-    return {"n_primary": len(mag), "n_sensitivity": n_sensitivity, "n_pairs": len(pairs),
+    return {"n_primary": len(mag), "n_pairs": len(pairs),
             "outputs": out, "warnings": log, "base": base}
 
 
 def print_summary(s, cfg):
     st = cfg["statistics"]
-    exc = cfg["protocol_exception"]["model"]
     lines = [
         "Correlation analysis complete.",
         "",
         "Models:",
         f"  Primary: {s['n_primary']}",
-        f"  Additional sensitivity without {exc}: {s['n_sensitivity']}"
-        if s["n_sensitivity"] else "  Primary analysis only",
         "",
         f"Metrics:\n  {len(METRICS)}",
         "",
@@ -789,17 +724,14 @@ def print_summary(s, cfg):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--config", default=str(Path(__file__).resolve().parent / "config.yaml"))
-    mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--heatmap-only", action="store_true", help="Plot the stored correlation matrix")
-    mode.add_argument("--with-sensitivity", action="store_true",
-                      help="Also repeat the tests without the protocol-exception model")
+    parser.add_argument("--heatmap-only", action="store_true", help="Plot the stored correlation matrix")
     args = parser.parse_args(argv)
     cfg = load_config(args.config)
     try:
         if args.heatmap_only:
             plot_stored_matrix(cfg)
             return 0
-        summary = run_analysis(cfg, with_sensitivity=args.with_sensitivity)
+        summary = run_analysis(cfg)
     except ValidationError as e:
         print(f"Validation failed:\n{e}", file=sys.stderr)
         return 1

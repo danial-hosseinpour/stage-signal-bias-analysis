@@ -72,8 +72,6 @@ Two-sided Monte Carlo permutation test with 100,000 permutations of metric Y acr
 
 The 51 primary correlations are reported with unadjusted two-sided permutation p-values and 95% pointwise percentile bootstrap confidence intervals.
 
-[Additional analyses](../../additional_analyses/) include multiplicity adjustments and a sensitivity analysis excluding the protocol-exception model.
-
 ## 11. Primary results (N = 17)
 
 | # | Group | Metric X | Metric Y | N | rho | 95% CI | p (raw) | valid boot. |
