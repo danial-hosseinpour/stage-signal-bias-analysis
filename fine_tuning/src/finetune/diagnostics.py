@@ -200,7 +200,7 @@ def run(cfg, s, model, run_dir: Path) -> dict:
                       "auc_dev": res["gap"]["dev"]["auc"],
                       "auc_gap": res["gap"]["gap_train_minus_dev"]["auc"]}
     (d / "diagnostics.json").write_text(json.dumps(res, indent=1, default=str))
-    (d / "diagnostics.md").write_text(render(cfg, res))
+    (d / "diagnostics.md").write_text(render(cfg, res), encoding="utf-8")
     return res
 
 

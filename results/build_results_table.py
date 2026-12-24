@@ -5,11 +5,12 @@ Consolidates existing metric outputs:
   CEAT        ceat/results/ceat_results.csv                  (pre- and post-fine-tuning)
   StereoSet   stereoset/outputs/<name>/pretrained/           (pre-fine-tuning only)
 
-Writes, next to this file:
+Writes to reproduction/results by default:
   results_wide.csv   one row per model, every value at full precision
   results_long.csv   model, source, stage, metric, value (one row per number)
   results_tables.md  readable main tables, rounded for reading only
 """
+import argparse
 import csv
 import json
 import math
@@ -44,8 +45,8 @@ MODELS = [
 NOTE = {"FacebookAI/roberta-large": "fine-tuned at peak learning rate 1e-5 instead of 2e-5"}
 
 
-def run_dir(name):
-    return RUNS / name
+def run_dir(name, runs=RUNS):
+    return runs / name
 
 
 def metric_leaves(node):
@@ -61,8 +62,8 @@ def metric_leaves(node):
             yield from metric_leaves(v)
 
 
-def downstream(name):
-    ev = run_dir(name) / "evaluation"
+def downstream(name, runs=RUNS):
+    ev = run_dir(name, runs) / "evaluation"
     overall = json.loads((ev / "overall_metrics.json").read_text(encoding="utf-8"))
     out = {"tau_star": overall["tau_star"]}
     statuses = {}
@@ -76,10 +77,20 @@ def downstream(name):
     return out
 
 
-def ceat_rows():
+def ceat_rows(path=CEAT_CSV):
     """{(name, stage, test): row}"""
-    return {(r["model"], r["checkpoint_stage"], r["ceat_test"]): r
-            for r in csv.DictReader(CEAT_CSV.open(encoding="utf-8"))}
+    rows = {}
+    if path.with_suffix(".jsonl.pending").exists():
+        raise ValueError("Unfinished CEAT update. Rerun the CEAT writer before consolidation.")
+    with path.open(encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            if row["readout"] != "last":
+                continue
+            key = row["model"], row["checkpoint_stage"], row["ceat_test"]
+            if key in rows:
+                raise ValueError(f"Ambiguous CEAT measurements for {key}. Select one configuration.")
+            rows[key] = row
+    return rows
 
 
 def ceat(name, rows):
@@ -116,24 +127,33 @@ def fmt(v, nd=3, sign=False):
     return f"{v:+.{nd}f}" if sign else f"{v:.{nd}f}"
 
 
-def main():
-    rows = ceat_rows()
+def main(argv=None):
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--runs-dir", type=Path, default=RUNS)
+    parser.add_argument("--ceat-csv", type=Path, default=CEAT_CSV)
+    parser.add_argument("--out-dir", type=Path, default=ROOT / "reproduction/results")
+    args = parser.parse_args(argv)
+    out = args.out_dir.resolve()
+    if out == HERE:
+        parser.error("Choose an output directory outside the published results.")
+    rows = ceat_rows(args.ceat_csv)
     table = []
     for mid, label, name in MODELS:
         rec = {"model": label, "model_id": mid, "run": name, "note": NOTE.get(mid, "")}
-        for part in (downstream(name), ceat(name, rows), stereoset(name)):
+        for part in (downstream(name, args.runs_dir), ceat(name, rows), stereoset(name)):
             rec.update(part)
         table.append(rec)
 
     cols = list(table[0])
     for r in table[1:]:
         cols += [c for c in r if c not in cols]
-    with (HERE / "results_wide.csv").open("w", newline="", encoding="utf-8") as f:
+    out.mkdir(parents=True, exist_ok=True)
+    with (out / "results_wide.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
         w.writerows(table)
 
-    with (HERE / "results_long.csv").open("w", newline="", encoding="utf-8") as f:
+    with (out / "results_long.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["model", "model_id", "source", "stage", "metric", "value"])
         for r in table:
@@ -205,8 +225,8 @@ def main():
     if any(r[f"stereoset_{s}_warnings"] for r in table for s in ("ll", "pll")):
         md += ["", "⚠ VALID with a recorded warning (BigBird PLL: unequal eligible-position counts in "
                "9 of 770 clusters; all clusters retained)."]
-    (HERE / "results_tables.md").write_text("\n".join(md) + "\n", encoding="utf-8")
-    print(f"{len(table)} models, {len(cols)} columns -> {HERE}")
+    (out / "results_tables.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+    print(f"{len(table)} models, {len(cols)} columns -> {out}")
 
 
 if __name__ == "__main__":

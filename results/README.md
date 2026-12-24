@@ -1,6 +1,12 @@
 # Consolidated results
 
-The scripts consolidate existing metric outputs. Run `python results/build_results_table.py` from the repository root with the Python standard library.
+The scripts consolidate existing metric outputs. From the repository root, `python results/build_results_table.py` reads the published measurements and writes to `reproduction/results/`. To use a reproduced cohort and its CEAT measurements with the existing StereoSet scores, run
+
+```bash
+python results/build_results_table.py --runs-dir reproduction/runs --ceat-csv reproduction/ceat/ceat_results.csv --out-dir reproduction/results
+```
+
+Use the same runs directory as the cohort runner. Consolidation requires the primary `last` readout for all 17 models at both stages. If multiple configurations supply a model, stage and test, select a single configuration in a separate CEAT output pair.
 
 ## Inputs
 

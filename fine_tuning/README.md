@@ -30,23 +30,49 @@ are never evaluated.
 
 ## Running
 
-Run the commands from this directory on a system with a CUDA GPU. Install PyTorch 2.10.0 for your CUDA version first, then:
+From a fresh clone, place the [original training file](../DATA.md) at
+`downstream_metrics/data/train.csv`. The frozen split IDs are included. Use a CUDA GPU,
+install PyTorch 2.10.0 for your CUDA version and run these Bash commands from the repository root.
 
 ```bash
-pip install -r requirements.txt            # requirements-lock.txt lists the full environment
-# or, for the exact environment:
-# pip install -r requirements-lock.txt --extra-index-url https://download.pytorch.org/whl/cu128
-python scripts/download_models.py          # cache the 17 checkpoints at their pinned commits
+python -m pip install -r fine_tuning/requirements.txt
+# For the recorded environment use fine_tuning/requirements-lock.txt with --extra-index-url https://download.pytorch.org/whl/cu128
+python fine_tuning/scripts/download_models.py
+export PYTHONPATH="$PWD/fine_tuning/src:$PWD/downstream_metrics/src"
+export COHORT_RUNS="$PWD/reproduction/runs"
 
-export PYTHONPATH=src:../downstream_metrics/src
-python -m finetune.train --model-id google-bert/bert-base-uncased --run-dir runs/bert-base-uncased
-python -m finetune.run_cohort              # all 17 models in turn, resumable
+# Choose one model or the full cohort
+python -m finetune.run_cohort --only google-bert/bert-base-uncased
+python -m finetune.run_cohort
 ```
 
-`downstream_metrics/data/train.csv` must be present (see [data instructions](../DATA.md)). Unit tests:
+The default runs directory is `reproduction/runs/`. Set `COHORT_RUNS` to share another
+absolute path with [CEAT extraction](../ceat/README.md), or pass `--runs-dir` to both
+commands. Scoring and downstream evaluation write inside each selected model directory.
+Pass the same path to [consolidation](../results/README.md).
+
+Repeat the cohort command after an interruption. It resumes a recovery checkpoint
+(saved every 2,000 steps) with the optimiser, scheduler, training order and random state.
+Without a checkpoint, training starts from the pinned pre-trained model. A completed
+metadata record alone cannot skip training. A verified final model with missing or
+invalid evaluation files is rescored and evaluated without optimiser steps. The runner
+skips a model only after validating training, scores, predictions, metrics and diagnostics.
+It reports incompatible or damaged checkpoints in `cohort_status.json` and exits non-zero
+if any selected run failed. Inspect the affected directory or choose another runs directory.
+
+For a fresh individual run with explicit paths, the equivalent training command is
 
 ```bash
-PYTHONPATH=src python -m unittest discover -s tests -t tests
+python -m finetune.train --model-id google-bert/bert-base-uncased --run-dir "$COHORT_RUNS/bert-base-uncased" --checkpoint-every 2000
+```
+
+Use `--resume` for an interrupted training checkpoint or `--evaluate-only` for a verified
+final checkpoint awaiting evaluation. The cohort runner selects these modes automatically.
+
+Unit tests from the repository root:
+
+```bash
+python -m unittest discover -s fine_tuning/tests
 ```
 
 `test_cohort_manifest.py` checks that the pinned commits match `stereoset/` and `ceat/` and the
@@ -54,8 +80,11 @@ compatible models in `model_compatibility/results/`.
 
 ## Outputs
 
-`runs/<model>/` holds one folder per model. Model weights (`final_model/`) and the per-row
-prediction files are not included.
+The published `fine_tuning/runs/<model>/` folders are protected from training writes.
+They include the records below, including both per-ID score files. Training regenerates
+`final_model/` (weights, configuration and tokeniser). Evaluation regenerates
+`evaluation/dev_predictions.parquet` and `evaluation/test_predictions.parquet` with
+joined labels and subgroup fields. Recovery checkpoints are local to the reproduction.
 
 | file | contents |
 |---|---|
@@ -65,8 +94,9 @@ prediction files are not included.
 | `evaluation/` | `overall_metrics.json`, `fairness_metrics.json`, `fairness_counts.json`, `validation_status.json`, `run_metadata.json` from `downstream_metrics` |
 | `diagnostics/` | training curves, train/dev gap, score distributions and weight change (`diagnostics.md`, `diagnostics.json`, two plots) |
 
-The evaluation can be recomputed from the score files with `python -m civil_comments evaluate`
-(see `downstream_metrics/README.md`).
+To recompute only the [downstream metrics](../downstream_metrics/README.md) from
+existing scores, supply their absolute paths to `--dev-scores` and `--test-scores` and
+use a separate absolute `--out` directory.
 
 ## Layout
 

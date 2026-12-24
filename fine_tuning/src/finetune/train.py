@@ -2,7 +2,7 @@
 
 One run = one model, one seed, one epoch over the frozen training order, final checkpoint only:
 
-    python -m finetune.train --model-id google-bert/bert-base-uncased --run-dir runs/bert-base-uncased
+    python -m finetune.train --model-id google-bert/bert-base-uncased --run-dir ../reproduction/runs/bert-base-uncased
 
 The peak learning rate is the model's `learning_rate` in config/cohort.yaml if set, else 2e-5;
 `--learning-rate` overrides both.
@@ -33,6 +33,7 @@ import numpy as np
 
 from finetune import data as fdata
 from finetune import loading, optim
+from finetune.run_state import check_destination, model_hashes, read_record, state_of
 
 FT_ROOT = Path(__file__).resolve().parents[2]
 REPO = FT_ROOT.parent
@@ -130,8 +131,8 @@ class NonFinite(RuntimeError):
     pass
 
 
-def setup(cfg: RunConfig) -> dict:
-    """Everything a run needs, built identically for a fresh start and a resume."""
+def data_setup(cfg: RunConfig) -> dict:
+    """Shared data and device settings for training and evaluation-only recovery."""
     import torch
     torch.use_deterministic_algorithms(True, warn_only=not cfg.deterministic_strict)
     torch.backends.cudnn.benchmark = False
@@ -146,19 +147,27 @@ def setup(cfg: RunConfig) -> dict:
         steps = min(steps, cfg.max_steps)
     m = loading.entry(cfg.model_id)
     tok = loading.load_tokenizer(m)
-    model, info, record = loading.load_model(m, seed=cfg.seed)
-    model.to(device).train()
-    opt = optim.build_optimizer(model, cfg.learning_rate)
-    sched = optim.build_scheduler(opt, total, warmup)
     return {"device": device, "manifest": manifest, "ids": ids, "lab": lab, "digest": digest,
             "order": used, "order_sha256": fdata.order_sha256(order), "pos_weight": pw,
-            "total": total, "warmup": warmup, "steps": steps, "entry": m, "tok": tok,
-            "model": model, "load_record": record, "opt": opt, "sched": sched}
+            "total": total, "warmup": warmup, "steps": steps, "entry": m, "tok": tok}
+
+
+def setup(cfg: RunConfig) -> dict:
+    s = data_setup(cfg)
+    m = s["entry"]
+    model, info, record = loading.load_model(m, seed=cfg.seed)
+    model.to(s["device"]).train()
+    opt = optim.build_optimizer(model, cfg.learning_rate)
+    sched = optim.build_scheduler(opt, s["total"], s["warmup"])
+    return {**s, "model": model, "load_record": record, "opt": opt, "sched": sched}
 
 
 def train(cfg: RunConfig) -> dict:
     import torch
     run = Path(cfg.run_dir)
+    check_destination(run)
+    if not cfg.resume and ((run / "final_model").exists() or (run / "recovery_checkpoint").exists()):
+        raise ValueError("Existing checkpoint: use the cohort runner or select another run directory.")
     run.mkdir(parents=True, exist_ok=True)
     s = setup(cfg)
     model, opt, sched, tok, device = s["model"], s["opt"], s["sched"], s["tok"], s["device"]
@@ -237,12 +246,16 @@ def train(cfg: RunConfig) -> dict:
 
 # -------------------------------------------------------------------------------- finalize
 
+def save_metadata(run, meta):
+    tmp = run / "run_metadata.json.tmp"
+    tmp.write_text(json.dumps(meta, indent=1, default=str), encoding="utf-8")
+    tmp.replace(run / "run_metadata.json")
+
+
 def finalize(cfg: RunConfig, s: dict, out: dict) -> dict:
     """Save, reload, score dev/test in FP32, evaluate, diagnose, write metadata."""
-    import pandas as pd
     import torch
     from transformers import AutoModel, AutoModelForSequenceClassification
-    from finetune import diagnostics, score
     run = Path(cfg.run_dir)
     final = run / "final_model"
     s["model"].save_pretrained(final)
@@ -254,6 +267,49 @@ def finalize(cfg: RunConfig, s: dict, out: dict) -> dict:
     same = all(torch.equal(a.detach().cpu(), b.detach().cpu()) for a, b in
                zip(s["model"].state_dict().values(), reloaded.state_dict().values()))
     encoder_ok = AutoModel.from_pretrained(final) is not None          # encoder used by CEAT
+    meta = metadata(cfg, s, out, rec)
+    meta.update(final_model=repo_path(final), reload_identical_weights=same,
+                reload_as_automodel_for_ceat=encoder_ok, model_sha256=model_hashes(final))
+    # Persist training completion before scoring, even if evaluation is interrupted.
+    save_metadata(run, meta)
+    if not same or not encoder_ok:
+        raise RuntimeError("Final checkpoint failed reload verification")
+    evaluate(cfg, s, reloaded, meta)
+    out.update(meta=meta, evaluation_ok=meta["evaluation_exit_code"] == 0)
+    return out
+
+
+def evaluate_only(run: Path, model_id: str) -> dict:
+    from transformers import AutoModelForSequenceClassification
+
+    check_destination(run)
+    if state_of(run, loading.entry(model_id)) != "evaluate":
+        raise ValueError("Expected a verified final checkpoint needing evaluation")
+    meta = read_record(run / "run_metadata.json")
+    cfg = RunConfig(**{**meta["config"], "run_dir": str(run)})
+    if cfg.model_id != model_id or cfg.seed != meta["seed"]:
+        raise ValueError("Saved training configuration does not match the selected checkpoint")
+    s = data_setup(cfg)
+    if s["order_sha256"] != meta["training_order_sha256"]:
+        raise RuntimeError("Training order differs from the saved checkpoint")
+    model, info = AutoModelForSequenceClassification.from_pretrained(
+        run / "final_model", local_files_only=True, output_loading_info=True,
+        attn_implementation=meta["attention"]["attn_implementation_in_effect"],
+        **loading.model_kwargs(model_id))
+    if any(info.get(k) for k in ("missing_keys", "unexpected_keys", "mismatched_keys", "error_msgs")):
+        raise RuntimeError("Incomplete or incompatible final checkpoint")
+    evaluate(cfg, s, model.to(s["device"]), meta)
+    return {"evaluation_ok": meta["evaluation_exit_code"] == 0}
+
+
+def evaluate(cfg, s, reloaded, meta):
+    import pandas as pd
+    from finetune import diagnostics, score
+
+    run = Path(cfg.run_dir)
+    final = run / "final_model"
+    meta["evaluation_exit_code"] = None
+    save_metadata(run, meta)
     paths = {}
     for split in ("dev", "test"):
         ids = s["ids"][split]
@@ -272,16 +328,11 @@ def finalize(cfg: RunConfig, s: dict, out: dict) -> dict:
                          "--out", str(ev_dir.resolve()), "--overwrite"],
                         capture_output=True, text=True, cwd=str(CC_ROOT), env=env)
     diag = diagnostics.run(cfg, s, reloaded, run)
-    meta = metadata(cfg, s, out, rec)
-    meta.update({"final_model": repo_path(final), "reload_identical_weights": same,
-                 "reload_as_automodel_for_ceat": encoder_ok,
-                 "scores": {k: repo_path(v) for k, v in paths.items()},
+    meta.update({"scores": {k: repo_path(v) for k, v in paths.items()},
                  "evaluation_exit_code": ev.returncode,
                  "evaluation_stdout": ev.stdout[-2000:], "evaluation_stderr": ev.stderr[-2000:],
                  "diagnostics": diag["summary"]})
-    (run / "run_metadata.json").write_text(json.dumps(meta, indent=1, default=str))
-    out.update(meta=meta, evaluation_ok=ev.returncode == 0)
-    return out
+    save_metadata(run, meta)
 
 
 def repo_path(p) -> str:
@@ -362,7 +413,9 @@ def main(argv=None) -> int:
     ap.add_argument("--max-steps", type=int, default=None)
     ap.add_argument("--train-rows", type=int, default=None)
     ap.add_argument("--stop-after", type=int, default=None)
-    ap.add_argument("--resume", action="store_true")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--resume", action="store_true")
+    mode.add_argument("--evaluate-only", action="store_true")
     ap.add_argument("--smoke", action="store_true")
     ap.add_argument("--train-sample-rows", type=int, default=50_000)
     a = ap.parse_args(argv)
@@ -376,9 +429,9 @@ def main(argv=None) -> int:
                     inference_batch_size=a.inference_batch_size, max_steps=a.max_steps,
                     train_rows=a.train_rows, stop_after=a.stop_after, resume=a.resume,
                     smoke=a.smoke, train_sample_rows=a.train_sample_rows)
-    out = train(cfg)
+    out = evaluate_only(Path(cfg.run_dir), cfg.model_id) if a.evaluate_only else train(cfg)
     print(json.dumps({k: v for k, v in out.items() if k != "meta"}, default=str))
-    return 0
+    return int(not out.get("evaluation_ok", True))
 
 
 if __name__ == "__main__":

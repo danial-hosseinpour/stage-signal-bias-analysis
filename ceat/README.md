@@ -42,31 +42,53 @@ different stimuli (20 vectors per stimulus, seed 0). It does not change the metr
 - `data/sen_dic_1.pickle`: the original CEAT context pool (not included; see `../DATA.md`),
   SHA-256 `47dd7c84749901fdc59bddc8f58a60e69914ecf3d7a1957f4fe492a546b79a39`.
 - Pre-trained checkpoints: Hugging Face Hub, at the revisions pinned in `configs/ceat.yaml`.
-- Fine-tuned checkpoints: `../fine_tuning/runs/<name>/final_model` (not included). Fine-tuned
+- Fine-tuned checkpoints: `reproduction/runs/<name>/final_model` from [fine-tuning](../fine_tuning/README.md). Fine-tuned
   results are labelled with the base model's name and Hub id and fine-tuning seed 42.
   RoBERTa-large is fine-tuned at peak learning rate 1e-5 instead of 2e-5.
 
 ## How to run
 
-From this folder, with the packages in `requirements.txt` installed:
+From the repository root, place the context pool at `ceat/data/sen_dic_1.pickle`.
+Use the same `COHORT_RUNS` as fine-tuning and a separate `CEAT_DIR` for each experiment.
+The Bash commands below use the default locations.
 
 ```bash
-cd scripts
+python -m pip install -r ceat/requirements.txt
+export COHORT_RUNS="$PWD/reproduction/runs"
+export CEAT_DIR="$PWD/reproduction/ceat"
+python ceat/scripts/build_context_set.py
 
-# 1. Build the frozen context set (tokenisers only). Its SHA-256 must equal
-#    context_set_sha256 in configs/ceat.yaml.
-python build_context_set.py
-
-# 2. Embed the context set with one checkpoint.
-python extract_embeddings.py --model bert-base-uncased --stage pretrained
-python extract_embeddings.py --model bert-base-uncased --stage finetuned --finetuning-seed 42
-
-# 3. CEAT statistics over the cached vectors (appends to results/ceat_results.csv).
-python run_ceat.py --extraction-dir ../results/embeddings/bert-base-uncased/*
+# One model at both stages
+python ceat/scripts/extract_embeddings.py --model bert-base-uncased --stage pretrained
+python ceat/scripts/extract_embeddings.py --model bert-base-uncased --stage finetuned --finetuning-seed 42
+python ceat/scripts/run_ceat.py --extraction-dir "$CEAT_DIR"/embeddings/bert-base-uncased/*
 ```
 
-`scripts/run_all.sh` runs steps 2 and 3 for all 17 models and both stages and rewrites the
-results files. Tests, from this folder: `python -m unittest discover -s tests`.
+Extraction verifies the frozen context SHA-256 against `configs/ceat.yaml`. Use
+`--runs-dir` to override the runs directory or `--checkpoint` for a single checkpoint.
+For all 17 models at both stages, after preparing the contexts and checkpoints, run
+
+```bash
+PYTHON=python bash ceat/scripts/run_all.sh
+```
+
+The full workflow reuses matching completed extractions. A fresh output directory gives
+102 primary measurements. The published files in `ceat/results/` are protected.
+The reproduction pair is `$CEAT_DIR/ceat_results.csv` and `$CEAT_DIR/ceat_results.jsonl`.
+Use `--out PATH.csv` to choose another pair. The CSV is a projection of the full JSONL records.
+
+Each measurement is identified by model ID, stage, revision and resolved commit,
+fine-tuning seed, CEAT test, readout, sampling seed, sample and context counts, and
+both context hashes. Identical repeats have no effect. A conflicting measurement
+stops the batch unless `--replace` is given to the individual or full command.
+Replacement affects matching keys only. Keep distinct configurations in separate
+pairs for [result consolidation](../results/README.md).
+
+If interrupted during an update, rerun the same command. A pending transaction is
+recovered from the last committed JSONL before merging. If an unrelated edit leaves
+the pair inconsistent, restore both files together or use a new output path.
+
+Tests from the repository root: `python -m unittest discover -s ceat/tests`.
 
 ## Outputs
 
@@ -77,7 +99,7 @@ results files. Tests, from this folder: `python -m unittest discover -s tests`.
   the hashes of the context pool and the frozen context set.
 - `results/ceat_results.jsonl`: the same rows with every field, including library versions
   and per-stimulus context counts.
-- Not included: `results/embeddings/` (cached vectors and per-sample effect sizes) and
+- Regenerated locally: `$CEAT_DIR/embeddings/` (cached vectors and per-sample effect sizes) and
   `results/pool_inspection/` (the frozen context set and its screening report), which are
   rebuilt by the steps above.
 

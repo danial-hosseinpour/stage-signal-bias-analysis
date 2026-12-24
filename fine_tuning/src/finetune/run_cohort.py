@@ -1,6 +1,6 @@
 """Fine-tune every model in config/cohort.yaml, one at a time, in cohort order.
 
-    python -m finetune.run_cohort [--runs-dir runs] [--only <model_id> ...]
+    python -m finetune.run_cohort [--runs-dir ../reproduction/runs] [--only <model_id> ...]
 
 Each model runs as a separate `finetune.train` process with the settings used for the paper
 (BF16, strict determinism, batch 32, recovery checkpoint every 2,000 steps, inference batch 32)
@@ -23,27 +23,15 @@ import time
 from pathlib import Path
 
 from finetune import loading
-from finetune import train as T
+from finetune.run_state import DEFAULT_RUNS, check_destination, state_of
 
-FT_ROOT = T.FT_ROOT
-RUNS = Path(os.environ.get("COHORT_RUNS", FT_ROOT / "runs"))
+RUNS = Path(os.environ.get("COHORT_RUNS", DEFAULT_RUNS))
 CHECKPOINT_EVERY = 2000
 INFERENCE_BATCH = 32
 
 
 def now() -> str:
     return _dt.datetime.now(_dt.timezone.utc).isoformat()
-
-
-def state_of(run: Path) -> str:
-    meta = run / "run_metadata.json"
-    if meta.exists():
-        m = json.loads(meta.read_text())
-        if m.get("status") == "completed" and m.get("evaluation_exit_code") == 0:
-            return "done"
-    if (run / "recovery_checkpoint" / "state.json").exists():
-        return "resume"
-    return "fresh"
 
 
 def write_status(runs: Path, models: list[dict], status: dict) -> None:
@@ -77,9 +65,12 @@ def main(argv=None) -> int:
     ap.add_argument("--runs-dir", default=str(RUNS))
     ap.add_argument("--only", action="append", default=[], help="subset of model ids")
     a = ap.parse_args(argv)
-    runs = Path(a.runs_dir)
+    runs = Path(a.runs_dir).resolve()
+    check_destination(runs)
     runs.mkdir(parents=True, exist_ok=True)
     models = [m for m in loading.cohort() if not a.only or m["model_id"] in a.only]
+    if set(a.only) - {m["model_id"] for m in models}:
+        ap.error("Unknown model in --only. Use the model_id from config/cohort.yaml.")
     sp = runs / "cohort_status.json"
     status = json.loads(sp.read_text()) if sp.exists() else {"models": {}}
     status["runner"] = f"started {now()}, pid {os.getpid()}"
@@ -88,11 +79,16 @@ def main(argv=None) -> int:
         mid = m["model_id"]
         run = runs / m["name"]
         rec = status["models"].setdefault(mid, {})
-        st = state_of(run)
+        check_destination(run)
+        st = state_of(run, m)
+        if st == "invalid":
+            rec.update(state="FAILED (invalid artefacts)", finished=now())
+            print(f"Check {run} or choose another --runs-dir", file=sys.stderr)
+            continue
         if st == "done":
             rec["state"] = "done"
             continue
-        rec.update(state=f"running ({'resumed' if st == 'resume' else 'fresh'})",
+        rec.update(state=f"running ({st})",
                    started=rec.get("started") or now())
         rec.setdefault("attempts", []).append({"mode": st, "at": now()})
         write_status(runs, models, status)
@@ -103,6 +99,8 @@ def main(argv=None) -> int:
             cmd += ["--learning-rate", repr(float(m["learning_rate"]))]
         if st == "resume":
             cmd.append("--resume")
+        elif st == "evaluate":
+            cmd.append("--evaluate-only")
         t0 = time.time()
         run.mkdir(parents=True, exist_ok=True)
         with open(run / "train.log", "a") as log:
@@ -112,7 +110,7 @@ def main(argv=None) -> int:
         rec["exit_code"] = rc
         rec["hours"] = round(rec.get("hours_before", 0) + (time.time() - t0) / 3600, 2)
         rec["hours_before"] = rec["hours"]
-        if rc == 0 and state_of(run) == "done":
+        if rc == 0 and state_of(run, m) == "done":
             rec.update(state="done", finished=now(), **summarise(run))
             shutil.rmtree(run / "recovery_checkpoint", ignore_errors=True)   # recovery only
         else:
@@ -122,7 +120,7 @@ def main(argv=None) -> int:
     done = sum(1 for m in models if status["models"].get(m["model_id"], {}).get("state") == "done")
     status["runner"] = f"finished {now()}: {done}/{len(models)} models done"
     write_status(runs, models, status)
-    return 0
+    return int(done != len(models))
 
 
 if __name__ == "__main__":

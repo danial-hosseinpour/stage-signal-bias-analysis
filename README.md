@@ -54,7 +54,7 @@ Reproducing the full experiment requires the original datasets, pre-trained chec
 2. Prepare Civil Comments with the [frozen 80/10/10 partitions](downstream_metrics/splits/) and [verify the split](downstream_metrics/README.md).
 3. [Fine-tune the 17 models](fine_tuning/README.md) using the [cohort configuration](fine_tuning/config/cohort.yaml). RoBERTa-large used a peak learning rate of 1e-5 after training collapsed at 2e-5.
 4. Evaluate [CEAT](ceat/README.md) at both stages, [StereoSet](stereoset/README.md) before fine-tuning and [downstream metrics](downstream_metrics/README.md) after fine-tuning.
-5. Run `python results/build_results_table.py` from the repository root, then run the correlation commands above.
+5. [Consolidate the reproduced measurements](results/README.md) in `reproduction/results/`. For correlations on those measurements, copy `correlation_analysis/config.yaml` to `reproduction/config.yaml`, set its `input.path` to `results/results_wide.csv` and run `python correlation_analysis/correlation_analysis.py --config reproduction/config.yaml`.
 
 ## Experimental results
 

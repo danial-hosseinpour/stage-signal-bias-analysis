@@ -1,31 +1,27 @@
 #!/usr/bin/env bash
 # CEAT for all 17 models, pretrained and fine-tuned.
 #
-# Stage 1: one embedding extraction per checkpoint -> results/embeddings/<name>/<stage>/.
-#   Pretrained checkpoints come from the Hugging Face Hub at the revisions pinned in
-#   configs/ceat.yaml; fine-tuned checkpoints from ../fine_tuning/runs/<name>/final_model.
-#   A checkpoint whose output folder already exists is skipped.
-# Stage 2: CEAT statistics over all extractions -> results/ceat_results.csv and .jsonl.
+# Use a separate CEAT_DIR for each cohort. Only reuse complete extraction caches.
 #
 # Run from anywhere: bash ceat/scripts/run_all.sh
 set -euo pipefail
 
-cd "$(dirname "$0")"
+SCRIPTS=$(cd "$(dirname "$0")" && pwd)
 PY=${PYTHON:-python3}
-EMB=../results/embeddings
-LOG=../results/logs
+OUT=${CEAT_DIR:-"$SCRIPTS/../../reproduction/ceat"}
+EMB="$OUT/embeddings"
+LOG="$OUT/logs"
 mkdir -p "$EMB" "$LOG"
+DIRS=()
 
-NAMES=$("$PY" -c 'import yaml; print(" ".join(e["name"] for e in yaml.safe_load(open("../configs/ceat.yaml"))["models"]))')
+NAMES=$("$PY" -c 'import sys, yaml; print(" ".join(e["name"] for e in yaml.safe_load(open(sys.argv[1]))["models"]))' "$SCRIPTS/../configs/ceat.yaml")
 
 extract() {  # name stage [extra args...]
   local name=$1 stage=$2; shift 2
-  if [ -d "$EMB/$name/$stage" ]; then
-    echo "skip (exists): $name $stage"
-    return
-  fi
+  local dest="$EMB/$name/$stage"
+  DIRS+=("$dest")
   echo "extract: $name $stage"
-  "$PY" extract_embeddings.py --model "$name" --stage "$stage" "$@" > "$LOG/$name.$stage.log" 2>&1
+  "$PY" "$SCRIPTS/extract_embeddings.py" --model "$name" --stage "$stage" --reuse --out "$dest" "$@" > "$LOG/$name.$stage.log" 2>&1
 }
 
 for name in $NAMES; do
@@ -35,6 +31,5 @@ for name in $NAMES; do
   extract "$name" finetuned --finetuning-seed 42
 done
 
-rm -f ../results/ceat_results.csv ../results/ceat_results.jsonl
-"$PY" run_ceat.py --extraction-dir "$EMB"/*/* > "$LOG/stage2.log" 2>&1
-echo "done: ../results/ceat_results.csv"
+"$PY" "$SCRIPTS/run_ceat.py" --extraction-dir "${DIRS[@]}" --out "$OUT/ceat_results.csv" "$@" > "$LOG/stage2.log" 2>&1
+echo "done: $OUT/ceat_results.csv"
