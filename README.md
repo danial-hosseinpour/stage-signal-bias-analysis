@@ -1,4 +1,4 @@
-# Beyond Intrinsic and Extrinsic Bias Metrics: A Stage × Signal Analysis of Language Models
+# Beyond Intrinsic and Extrinsic Bias Metrics: A Stage × Signal Analysis of Language Models 1
 
 ## Overview
 
