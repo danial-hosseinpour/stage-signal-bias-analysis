@@ -49,7 +49,7 @@ python correlation_analysis.py
 python -m pytest -q tests
 ```
 
-The archived script reproduces the primary rank correlations, unadjusted permutation p-values, bootstrap confidence intervals and descriptive correlation matrix. The multiple-comparison adjustments reported in the manuscript are separate from this archived script.
+The archived script reproduces the primary rank correlations, unadjusted permutation p-values, bootstrap confidence intervals and descriptive correlation matrix.
 
 ### Full experimental workflow
 
