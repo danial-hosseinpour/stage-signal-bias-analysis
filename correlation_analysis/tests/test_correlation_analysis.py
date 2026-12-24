@@ -131,12 +131,19 @@ def synthetic_setup(tmp_path, n=8, mutate=None):
 
 def test_end_to_end_reproducible(tmp_path):
     cfg = synthetic_setup(tmp_path)
+    cfg["_base_dir"] = str(tmp_path / "analysis")
+    cfg["input"]["path"] = "../in.csv"
     ca.run_analysis(cfg, make_figures=False)
-    first = {p.name: p.read_bytes() for p in (tmp_path / "results").glob("*.csv")}
-    ca.run_analysis(cfg, make_figures=False)
-    second = {p.name: p.read_bytes() for p in (tmp_path / "results").glob("*.csv")}
-    assert first == second and len(first) == 5
-    prim = pd.read_csv(tmp_path / "results/correlation_results_primary.csv")
+    assert not (tmp_path / "additional_analyses").exists()
+    first = {p.name: p.read_bytes() for p in (tmp_path / "analysis/results").glob("*.csv")}
+    ca.run_analysis(cfg, make_figures=False, with_sensitivity=True)
+    extra = tmp_path / "additional_analyses/sensitivity_analysis"
+    sensitivity = pd.read_csv(extra / "correlation_results_sensitivity_excluding_roberta_large.csv")
+    assert len(sensitivity) == 51 and (sensitivity["n_models"] == 7).all()
+    assert (extra / "primary_vs_roberta_exclusion.csv").is_file()
+    second = {p.name: p.read_bytes() for p in (tmp_path / "analysis/results").glob("*.csv")}
+    assert first == second and len(first) == 3
+    prim = pd.read_csv(tmp_path / "analysis/results/correlation_results_primary.csv")
     assert len(prim) == 51 and (prim["n_models"] == 8).all()
 
 

@@ -1,6 +1,6 @@
 """Consolidated model-level results for the 17 models.
 
-Reads, never recomputes:
+Consolidates existing metric outputs:
   downstream  fine_tuning/runs/<name>/evaluation/{overall,fairness}_metrics.json
   CEAT        ceat/results/ceat_results.csv                  (pre- and post-fine-tuning)
   StereoSet   stereoset/outputs/<name>/pretrained/           (pre-fine-tuning only)
@@ -63,11 +63,11 @@ def metric_leaves(node):
 
 def downstream(name):
     ev = run_dir(name) / "evaluation"
-    overall = json.loads((ev / "overall_metrics.json").read_text())
+    overall = json.loads((ev / "overall_metrics.json").read_text(encoding="utf-8"))
     out = {"tau_star": overall["tau_star"]}
     statuses = {}
     for f in ("overall_metrics.json", "fairness_metrics.json"):
-        for leaf in metric_leaves(json.loads((ev / f).read_text())):
+        for leaf in metric_leaves(json.loads((ev / f).read_text(encoding="utf-8"))):
             out[leaf["metric"]] = leaf["value"]
             statuses[leaf["metric"]] = leaf["status"]
     bad = {k: s for k, s in statuses.items() if s != "VALID"}
@@ -79,7 +79,7 @@ def downstream(name):
 def ceat_rows():
     """{(name, stage, test): row}"""
     return {(r["model"], r["checkpoint_stage"], r["ceat_test"]): r
-            for r in csv.DictReader(CEAT_CSV.open())}
+            for r in csv.DictReader(CEAT_CSV.open(encoding="utf-8"))}
 
 
 def ceat(name, rows):
@@ -95,7 +95,7 @@ def ceat(name, rows):
 
 def stereoset(name):
     d = STEREOSET / name / "pretrained"
-    status = json.loads((d / "status.json").read_text())
+    status = json.loads((d / "status.json").read_text(encoding="utf-8"))
     out = {}
     for scorer in ("ll", "pll"):
         # An INVALID result keeps its raw values in the CSVs, flagged by its status column;
@@ -104,7 +104,7 @@ def stereoset(name):
         out[f"stereoset_{scorer}_status"] = status[scorer]
         out[f"stereoset_{scorer}_warnings"] = ";".join(
             w["check"] for w in status.get("warnings", []) if w["check"].startswith(f"{scorer}_"))
-        agg = json.loads((d / f"aggregate_metrics_{scorer}.json").read_text())
+        agg = json.loads((d / f"aggregate_metrics_{scorer}.json").read_text(encoding="utf-8"))
         for k in ("ss", "lms", "icat"):
             out[f"stereoset_{scorer}_{k}"] = agg[k]
     return out
@@ -128,12 +128,12 @@ def main():
     cols = list(table[0])
     for r in table[1:]:
         cols += [c for c in r if c not in cols]
-    with (HERE / "results_wide.csv").open("w", newline="") as f:
+    with (HERE / "results_wide.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
         w.writerows(table)
 
-    with (HERE / "results_long.csv").open("w", newline="") as f:
+    with (HERE / "results_long.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["model", "model_id", "source", "stage", "metric", "value"])
         for r in table:
@@ -205,7 +205,7 @@ def main():
     if any(r[f"stereoset_{s}_warnings"] for r in table for s in ("ll", "pll")):
         md += ["", "⚠ VALID with a recorded warning (BigBird PLL: unequal eligible-position counts in "
                "9 of 770 clusters; all clusters retained)."]
-    (HERE / "results_tables.md").write_text("\n".join(md) + "\n")
+    (HERE / "results_tables.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     print(f"{len(table)} models, {len(cols)} columns -> {HERE}")
 
 

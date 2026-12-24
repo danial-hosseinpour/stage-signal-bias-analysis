@@ -3,7 +3,7 @@
 Contextualized Embedding Association Test (Guo and Caliskan, 2021) for the 17 models, before
 and after fine-tuning: CEAT-6 (male/female names, career/family), CEAT-7 (mathematics/arts,
 male/female terms) and CEAT-8 (science/arts, male/female terms). The same code evaluates a
-pretrained and a fine-tuned checkpoint; only the weights and the stage label differ.
+pre-trained and a fine-tuned checkpoint; only the weights and the stage label differ.
 
 ## Method
 
@@ -41,7 +41,7 @@ different stimuli (20 vectors per stimulus, seed 0). It does not change the metr
 
 - `data/sen_dic_1.pickle`: the original CEAT context pool (not included; see `../DATA.md`),
   SHA-256 `47dd7c84749901fdc59bddc8f58a60e69914ecf3d7a1957f4fe492a546b79a39`.
-- Pretrained checkpoints: Hugging Face Hub, at the revisions pinned in `configs/ceat.yaml`.
+- Pre-trained checkpoints: Hugging Face Hub, at the revisions pinned in `configs/ceat.yaml`.
 - Fine-tuned checkpoints: `../fine_tuning/runs/<name>/final_model` (not included). Fine-tuned
   results are labelled with the base model's name and Hub id and fine-tuning seed 42.
   RoBERTa-large is fine-tuned at peak learning rate 1e-5 instead of 2e-5.
@@ -53,7 +53,7 @@ From this folder, with the packages in `requirements.txt` installed:
 ```bash
 cd scripts
 
-# 1. Build the frozen context set (tokenizers only). Its SHA-256 must equal
+# 1. Build the frozen context set (tokenisers only). Its SHA-256 must equal
 #    context_set_sha256 in configs/ceat.yaml.
 python build_context_set.py
 

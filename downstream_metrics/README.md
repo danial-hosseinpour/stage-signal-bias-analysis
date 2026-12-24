@@ -9,7 +9,7 @@ the frozen 80/10/10 train/dev/test split that every model is trained and evaluat
 - `toxic = target >= 0.5`
 - `gender_annotated = identity_annotator_count > 0`
 - `male_group = gender_annotated and male >= 0.5`, and likewise for `female_group`. The two
-  groups are independent, so a comment can be in both.
+  groups can overlap. Membership reflects mentions in the text and makes no inference about authors’ identities.
 - Missing identity values stay missing; they are never read as 0.
 
 ## Split
@@ -37,7 +37,7 @@ values are saved together with `signed = male - female` and `abs = |male - femal
 | Subgroup AUC | toxic vs non-toxic within the subgroup | primary |
 | BPSN / BNSP AUC, complement background | subgroup vs annotated rows outside it | primary |
 | BPSN / BNSP AUC, common background | subgroup vs annotated rows that are neither male nor female | robustness |
-| FPR / TPR / FNR at tau* | tau* maximises Youden's J on the full dev set | primary (`delta_fpr_youden_*`) |
+| FPR / TPR / FNR at tau* | tau* maximises Youden's J on the development set and remains fixed for test evaluation | FPR gap in the primary analysis (`delta_fpr_youden_*`) |
 | FPR / TPR / FNR at 0.5 | fixed threshold | robustness |
 
 AUCs use the continuous sigmoid scores. A prediction is toxic when `score >= threshold`. A

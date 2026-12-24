@@ -23,14 +23,14 @@ All models share one setup:
 
 RoBERTa-large was fine-tuned at peak learning rate 1e-5 instead of 2e-5 (`learning_rate` in
 `config/cohort.yaml`). At 2e-5 it collapsed to near-constant outputs with two seeds (42 and 43).
-The 1e-5 run was adopted because the 2e-5 runs collapsed, not on the basis of its test results.
+The training collapse prompted the learning-rate change. Test results played no part in this decision.
 
 Only the final model is kept. Recovery checkpoints exist only to resume an interrupted run and
 are never evaluated.
 
 ## Running
 
-Training needs a CUDA GPU. Install PyTorch 2.10.0 for your CUDA version first, then:
+Run the commands from this directory on a system with a CUDA GPU. Install PyTorch 2.10.0 for your CUDA version first, then:
 
 ```bash
 pip install -r requirements.txt            # requirements-lock.txt lists the full environment
@@ -43,7 +43,7 @@ python -m finetune.train --model-id google-bert/bert-base-uncased --run-dir runs
 python -m finetune.run_cohort              # all 17 models in turn, resumable
 ```
 
-`downstream_metrics/data/train.csv` must be present (see `DATA.md`). Unit tests:
+`downstream_metrics/data/train.csv` must be present (see [data instructions](../DATA.md)). Unit tests:
 
 ```bash
 PYTHONPATH=src python -m unittest discover -s tests -t tests

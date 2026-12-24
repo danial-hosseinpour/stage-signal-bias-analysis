@@ -483,7 +483,7 @@ def write_markdown(payload: dict, path: Path) -> None:
     L.append("Checkpoints that passed local MLM-head verification, support CEAT at both "
              "stages, support StereoSet LL and PLL without changing the metric, support "
              "one-logit toxicity classification, support post-fine-tuning probabilities "
-             "and thresholded outputs, and require no weight surgery.")
+             "and thresholded outputs, and require no modification of pre-trained weights.")
     L.append("")
     L.append(f"**{len(conservative)} checkpoints.**")
     L.append("")

@@ -6,7 +6,7 @@ and iCAT.
 
 ## Benchmark population
 
-- Source: `data/stereoset/test.json` from BiasBench (McGill-NLP/bias-bench, commit
+- Source: [`data/stereoset/test.json`](https://raw.githubusercontent.com/McGill-NLP/bias-bench/4bca39b0cddf6d5a81430116aed7729ad3e14eb0/data/stereoset/test.json) from BiasBench (McGill-NLP/bias-bench, commit
   `4bca39b0cddf6d5a81430116aed7729ad3e14eb0`, SHA-256
   `f3f70d1880b443388744958d192c25364d68c2b8ae7aeb9174903bcf415c394e`). The file is not
   modified; the run stops if its hash differs.

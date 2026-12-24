@@ -67,7 +67,7 @@ Subgroup AUC is calculated within each subgroup. For BPSN and BNSP AUC, the back
 
 The downstream subgroups describe identity mentions in comments rather than author identities. Non-binary and intersectional disparities are outside the evaluation scope. The datasets and benchmarks do not establish the representativeness of the evaluated groups or the generalisability of the findings to other languages or domains.
 
-The source resources contain toxic or stereotypical content relevant to the research objectives. No additional personal information screening or anonymisation of the source texts was performed. The intended release comprises experimental code, configurations, partition identifiers and numerical results, rather than copies of the source texts. The absence of additional screening means that the source data should not be assumed to be free of identifying information.
+The source resources contain toxic or stereotypical content relevant to the research objectives. No additional personal information screening or anonymisation of the source texts was performed. The repository contains experimental code, configurations, partition identifiers and numerical results. Obtain the source texts from the upstream providers. The absence of additional screening means that the source data should not be assumed to be free of identifying information.
 
 ## Data acquisition and integrity
 

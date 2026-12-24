@@ -134,7 +134,7 @@ def deberta_mlm_head_investigation(model_id: str) -> dict:
         out["usable_without_weight_surgery"] = True
         out["recommended_route"] = "default loading"
         out["notes"].append("Default loading already recovers a pretrained "
-                            "MLM head; no configuration change or weight surgery needed.")
+                            "MLM head; no configuration change or modification of pre-trained weights needed.")
     elif passing:
         out["usable_without_weight_surgery"] = True
         out["recommended_route"] = f"config.legacy = False ({passing})"
@@ -552,17 +552,13 @@ def luke_investigation(model_id: str) -> dict:
                     "this does not affect the recorded category.")
                 if probe["manual_tie_fixed_it"]:
                     out["notes"].append(
-                        "The checkpoint itself is INTACT. It omits "
-                        "lm_head.decoder.weight and relies on tie_word_embeddings=True, "
-                        "but the installed Transformers does not list that parameter "
-                        "among LUKE's tied keys, so it is left randomly initialised. "
-                        "model.tie_weights() does NOT repair it; only direct module "
-                        "assignment does, which is weight surgery outside the supported "
-                        "loading API. Masked-token predictions go from noise to sensible "
-                        "once tied, which proves the pretrained embeddings are present. "
-                        "On the supported path this checkpoint still cannot be used for "
-                        "StereoSet; a different Transformers version whose LUKE declares "
-                        "the tie should be tested before considering it.")
+                        "The LUKE checkpoint omits lm_head.decoder.weight and specifies "
+                        "tie_word_embeddings=True. The installed Transformers version leaves the "
+                        "decoder randomly initialised because LUKE's tied keys omit this parameter. "
+                        "Calling model.tie_weights() did not restore the tie. Direct assignment "
+                        "restored masked-token predictions but required modification of pre-trained "
+                        "weights outside the supported loading API. The checkpoint was therefore "
+                        "excluded from StereoSet evaluation with this version of Transformers.")
         except Exception as exc:
             probe["error"] = f"{type(exc).__name__}: {exc}"
         out["decoder_tying_diagnostic"] = probe
@@ -698,7 +694,7 @@ def scibert_casing_investigation(model_id: str) -> dict:
     """Does an explicit `do_lower_case=True` repair the gender-term tokenisation?
 
     Passing a documented tokenizer keyword is a deterministic configuration change, not
-    weight surgery, but it *is* an intervention and is recorded as one.
+    modification of pre-trained weights, but it *is* an intervention and is recorded as one.
     """
     from model_list import GENDER_PROBES
 

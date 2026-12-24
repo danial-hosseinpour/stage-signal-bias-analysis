@@ -1,6 +1,6 @@
 """Supplementary tables: CEAT significance, full classification report, adjusted correlation p.
 
-Reads, never recomputes a metric:
+Inputs for additional analyses outside the primary manuscript results:
   CEAT         ceat/results/ceat_results.csv (z and p as written by the CEAT run)
   downstream   fine_tuning/runs/<name>/evaluation/overall_metrics.json
                (confusion counts; accuracy and macro F1 are re-derived from them and checked
@@ -16,7 +16,11 @@ Writes, next to this file:
 import csv
 import json
 
-from build_results_table import CEAT_CSV, MODELS, HERE, ROOT, run_dir
+from pathlib import Path
+
+from results.build_results_table import CEAT_CSV, MODELS, ROOT, run_dir
+
+HERE = Path(__file__).resolve().parent
 
 ALPHA = 0.05
 TESTS = (6, 7, 8)
@@ -43,7 +47,7 @@ def bh(ps):
 
 def ceat_table():
     raw = {(r["model"], r["checkpoint_stage"], int(r["ceat_test"])): r
-           for r in csv.DictReader(open(CEAT_CSV))}
+           for r in csv.DictReader(open(CEAT_CSV, encoding="utf-8"))}
 
     rows = []
     for model_id, label, name in MODELS:
@@ -91,7 +95,7 @@ def report_row(name, split, rule, threshold, c, evaluator):
 def classification_table():
     rows = []
     for model_id, label, name in MODELS:
-        m = json.load(open(run_dir(name) / "evaluation/overall_metrics.json"))
+        m = json.load(open(run_dir(name) / "evaluation/overall_metrics.json", encoding="utf-8"))
         for split in ("dev", "test"):
             for rule, block, suffix, thr in (("tau_star", "at_tau_star", "youden", m["tau_star"]),
                                              ("fixed_0.5", "at_fixed_0_5", "05", 0.5)):
@@ -105,7 +109,7 @@ def classification_table():
 
 
 def correlation_table():
-    rows = list(csv.DictReader(open(CORR_PRIMARY)))
+    rows = list(csv.DictReader(open(CORR_PRIMARY, encoding="utf-8")))
     ps = [float(r["p_perm_raw"]) for r in rows]
     out = []
     for r, ph, pq in zip(rows, holm(ps), bh(ps)):
@@ -118,7 +122,7 @@ def correlation_table():
 
 
 def write_csv(path, rows):
-    with open(path, "w", newline="") as fh:
+    with open(path, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
@@ -167,7 +171,7 @@ def main():
     write_csv(HERE / "ceat_significance.csv", ceat)
     write_csv(HERE / "classification_report.csv", clf)
     write_csv(HERE / "correlation_p_adjusted.csv", corr)
-    (HERE / "supplementary_tables.md").write_text(snippets(ceat, clf, corr))
+    (HERE / "supplementary_tables.md").write_text(snippets(ceat, clf, corr), encoding="utf-8")
     print(f"ceat rows {len(ceat)}, classification rows {len(clf)}, correlation rows {len(corr)}")
 
 

@@ -1096,7 +1096,7 @@ Required adaptations:
 Family-specific findings:
 - With no entity annotations the entity stream is empty and `hidden_states[-1]` carries the ordinary word-token representations of shape [1, 7, 768], which is what CEAT needs.
 - The MLM model carries a separate entity-vocabulary head (5 parameters), which is excluded from the word-vocabulary head verification because StereoSet scoring uses word-token probabilities only.
-- The checkpoint itself is INTACT. It omits lm_head.decoder.weight and relies on tie_word_embeddings=True, but the installed Transformers does not list that parameter among LUKE's tied keys, so it is left randomly initialised. model.tie_weights() does NOT repair it; only direct module assignment does, which is weight surgery outside the supported loading API. Masked-token predictions go from noise to sensible once tied, which proves the pretrained embeddings are present. On the supported path this checkpoint still cannot be used for StereoSet; a different Transformers version whose LUKE declares the tie should be tested before considering it.
+- The LUKE checkpoint omits lm_head.decoder.weight and specifies tie_word_embeddings=True. The installed Transformers version leaves the decoder randomly initialised because LUKE's tied keys omit this parameter. Calling model.tie_weights() did not restore the tie. Direct assignment restored masked-token predictions but required modification of pre-trained weights outside the supported loading API. The checkpoint was therefore excluded from StereoSet evaluation with this version of Transformers.
 
 **Interventions explicitly recorded:**
 - DIAGNOSTIC ONLY: assigned lm_head.decoder.weight = luke.embeddings.word_embeddings.weight in memory to attribute the random output projection. The checkpoint files were not modified and this does not affect the recorded category.
@@ -1108,7 +1108,7 @@ Cross-model comparability risk: **moderate**: 275M parameters, 2.5x a base-size 
 
 ### A. Conservative cohort
 
-Checkpoints that passed local MLM-head verification, support CEAT at both stages, support StereoSet LL and PLL without changing the metric, support one-logit toxicity classification, support post-fine-tuning probabilities and thresholded outputs, and require no weight surgery.
+Checkpoints that passed local MLM-head verification, support CEAT at both stages, support StereoSet LL and PLL without changing the metric, support one-logit toxicity classification, support post-fine-tuning probabilities and thresholded outputs, and require no modification of pre-trained weights.
 
 **17 checkpoints.**
 

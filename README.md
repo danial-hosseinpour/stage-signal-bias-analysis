@@ -2,91 +2,79 @@
 
 ## Overview
 
-This repository accompanies a correlational study of bias and fairness metrics in encoder-only language models. The study uses a stage × signal framework that distinguishes the evaluation stage (before or after fine-tuning) from the measurement signal (embeddings, probabilities or outputs). It examines the consistency of model rankings across 17 encoder-only checkpoints fine-tuned for binary toxicity classification.
-
-The analysis is conducted using a shared downstream setting and evaluates relationships between measures of association bias and performance disparity.
+This repository contains the code, experimental configurations and results for a study of bias and fairness metrics across 17 encoder-only language models fine-tuned for toxicity classification. The analysis compares embedding-based, probability-based and output-based metrics across evaluation stages.
 
 ## Experimental design
 
 | Measurement signal | Before fine-tuning | After fine-tuning |
 |---|---|---|
 | Embedding-based | CEAT-6, CEAT-7, CEAT-8 | CEAT-6, CEAT-7, CEAT-8 |
-| Probability-based | StereoSet SS (LL and context-only PLL) | Subgroup AUC, BPSN AUC and BNSP AUC disparities |
+| Probability-based | StereoSet SS(LL), SS(PLL) | Subgroup AUC, BPSN AUC and BNSP AUC disparities |
 | Output-based | — | False positive rate (FPR) gap |
 
-CEAT evaluates gender associations with career and family, mathematics and arts, and science and arts. Downstream evaluation uses the Jigsaw Unintended Bias training file from Civil Comments, comprising 1,804,874 comments, with a shared 80/10/10 training, development and test split.
-
-The downstream subgroups are defined by male and female identity mentions in the text, not author demographics. AUC diagnostics use continuous toxicity scores; the FPR gap uses a model-specific decision threshold selected on the development set by maximising Youden's J and held fixed for test evaluation.
-
-The primary analysis computes Spearman rank correlations across the 17 models for 51 specified metric pairs, using absolute CEAT effect sizes, absolute StereoSet deviations from 50, and absolute downstream disparities. Statistical uncertainty is assessed using 100,000 two-sided permutations and 10,000 model-level bootstrap resamples.
+CEAT and StereoSet measure association bias. Downstream performance disparities compare comments mentioning male and female identities. The study makes no inference about authors’ identities. BPSN and BNSP use each subgroup’s annotated complement. The FPR gap uses the threshold that maximises Youden’s J on the development set, held fixed for test evaluation.
 
 ## Repository structure
 
-The following layout is intended for the complete experimental release. The component directories contain their own configurations and methodological documentation.
-
-| Path | Description |
+| Path | Contents |
 |---|---|
-| [`ARTIFACTS.md`](ARTIFACTS.md) | Model checkpoints, pinned revisions, dataset sources, references and licensing information. |
-| `model_compatibility/` | Model-loading, tokeniser and checkpoint compatibility checks. |
-| `fine_tuning/` | Fine-tuning code and configurations. |
-| `ceat/` | Context selection, embedding extraction and CEAT evaluation. |
-| `stereoset/` | StereoSet dataset preparation, LL and context-only PLL scoring, and validation. |
-| `downstream_metrics/` | Dataset partitioning, toxicity classification evaluation and downstream fairness diagnostics. |
-| `results/` | Consolidated model-level measurements and results tables. |
-| `correlation_analysis/` | Correlation analysis code, configuration, statistical results and figures. |
-| [`LICENSE`](LICENSE) | Licence for the original repository code. |
+| [ARTIFACTS.md](ARTIFACTS.md) and [DATA.md](DATA.md) | Checkpoint revisions, dataset sources, licences, partitions and data handling |
+| [model_compatibility/](model_compatibility/) | Model-loading, tokeniser and checkpoint checks |
+| [fine_tuning/](fine_tuning/) | Training configurations, logs and evaluation outputs |
+| [ceat/](ceat/) | Context selection, embedding extraction and CEAT evaluation |
+| [stereoset/](stereoset/) | StereoSet LL and context-only PLL scoring and validation |
+| [downstream_metrics/](downstream_metrics/) | Civil Comments partitions, classification and performance disparities |
+| [results/](results/) | Consolidated measurements |
+| [correlation_analysis/](correlation_analysis/) | Statistical methods, configuration, tests and figures |
+| [additional_analyses/](additional_analyses/) | Sensitivity analysis, multiplicity adjustments and extended classification reports |
 
 ## Reproducing the analysis
 
-The correlation analysis can be reproduced independently of model fine-tuning and metric evaluation using the consolidated measurements in `results/results_wide.csv`. No model weights or original datasets are required for this stage.
+### Correlations from existing measurements
 
-Once the experimental directories have been added, run the following commands from the repository root in a suitable Python environment:
+Use an isolated Python environment with [the pinned packages](correlation_analysis/requirements.txt). The input is [results_wide.csv](results/results_wide.csv). This step requires neither model weights nor the original datasets.
+
+Run the following commands from the repository root:
 
 ```bash
-cd correlation_analysis
-python -m pip install -r requirements.txt
-python correlation_analysis.py
-python -m pytest -q tests
+python -m pip install -r correlation_analysis/requirements.txt
+python correlation_analysis/correlation_analysis.py
+python -m pytest -q correlation_analysis/tests
 ```
 
-The archived script reproduces the primary rank correlations, unadjusted permutation p-values, bootstrap confidence intervals and descriptive correlation matrix.
+The script computes Spearman's rank correlations, unadjusted two-sided permutation p-values and 95% pointwise percentile bootstrap confidence intervals for the 51 specified metric pairs. It also generates the descriptive correlation matrix.
+
+The [analysis configuration](correlation_analysis/config.yaml) specifies 100,000 permutations, 10,000 model-level bootstrap resamples and seed 42. See [correlation analysis](correlation_analysis/README.md) for the magnitude transformations and figure commands.
 
 ### Full experimental workflow
 
-To regenerate the underlying metric measurements:
+Reproducing the full experiment requires the original datasets, pre-trained checkpoints and sufficient computational resources for fine-tuning and metric evaluation.
 
-1. Obtain the original datasets and pinned pre-trained checkpoints listed in `ARTIFACTS.md`.
-2. Prepare the Civil Comments data using the recorded partition identifiers and split manifest in `downstream_metrics/splits/`.
-3. Fine-tune the final 17-model cohort using the settings in `fine_tuning/config/` and the recorded RoBERTa-large learning-rate exception.
-4. Evaluate CEAT before and after fine-tuning, StereoSet before fine-tuning, and downstream fairness metrics after fine-tuning.
-5. Consolidate the resulting measurements and run the correlation analysis.
-
-The component-level documentation describes the relevant environment requirements and execution procedures. Full experimental reproduction requires external data, model downloads and computational resources for fine-tuning and metric evaluation.
+1. Obtain the [datasets and pinned checkpoints](ARTIFACTS.md). Follow the component instructions for package and hardware requirements.
+2. Prepare Civil Comments with the [frozen 80/10/10 partitions](downstream_metrics/splits/) and [verify the split](downstream_metrics/README.md).
+3. [Fine-tune the 17 models](fine_tuning/README.md) using the [cohort configuration](fine_tuning/config/cohort.yaml). RoBERTa-large used a peak learning rate of 1e-5 after training collapsed at 2e-5.
+4. Evaluate [CEAT](ceat/README.md) at both stages, [StereoSet](stereoset/README.md) before fine-tuning and [downstream metrics](downstream_metrics/README.md) after fine-tuning.
+5. Run `python results/build_results_table.py` from the repository root, then run the correlation commands above.
 
 ## Experimental results
 
-The main files for examining the archived results are:
-
 | File | Contents |
 |---|---|
-| `results/results_wide.csv` | Full-precision model-level measurements used by the correlation analysis. |
-| `results/results_long.csv` | Individual measurements in long format. |
-| `results/results_tables.md` | Human-readable model-level results. |
-| `correlation_analysis/results/correlation_results_primary.csv` | Results for the 51 specified metric pairs. |
-| `correlation_analysis/results/spearman_correlation_matrix.csv` | Descriptive correlations among all 12 metric variables. |
-| `correlation_analysis/results/correlation_analysis_metadata.json` | Analysis settings, seeds, input checksums and recorded warnings. |
-| `correlation_analysis/figures/correlation_heatmap.png` | Visual summary of the cross-model correlations. |
+| [results_wide.csv](results/results_wide.csv) | Full-precision model-level input |
+| [results_long.csv](results/results_long.csv) | Individual measurements |
+| [results_tables.md](results/results_tables.md) | Model-level tables |
+| [metric_matrix_magnitude.csv](correlation_analysis/results/metric_matrix_magnitude.csv) | Transformed measurements for 17 models and 12 metrics |
+| [correlation_results_primary.csv](correlation_analysis/results/correlation_results_primary.csv) | All 51 specified pairs |
+| [spearman_correlation_matrix.csv](correlation_analysis/results/spearman_correlation_matrix.csv) | All 66 unique pairs, including 15 descriptive-only pairs |
+| [Report](correlation_analysis/results/correlation_analysis_report.md) and [metadata](correlation_analysis/results/correlation_analysis_metadata.json) | Statistical settings, results, checksums and warnings |
+| [Heatmap PDF](correlation_analysis/figures/correlation_heatmap.pdf) and [PNG](correlation_analysis/figures/correlation_heatmap.png) | Descriptive 12 × 12 matrix |
 
-## Scope and intended use
+[Additional analyses](additional_analyses/) fall outside the manuscript’s primary statistical reporting.
 
-The datasets, benchmarks and pre-trained models are used for toxicity classification and bias evaluation, consistent with their documented research purposes where specified. The released code, configurations and results support reproducibility and further research on bias metrics. The findings are specific to the evaluated models, task, datasets and metric implementations and do not establish causal relationships, metric interchangeability or suitability for deployment.
+## Data and model availability
 
-Fine-tuned checkpoints are excluded due to storage requirements. Original datasets and large intermediate artefacts should be obtained or regenerated using the documented procedures. The source datasets contain toxic or stereotypical content relevant to the research objectives. No additional screening for personally identifiable information or anonymisation was performed.
+Fine-tuned checkpoints and intermediate embeddings are excluded due to storage requirements. [ARTIFACTS.md](ARTIFACTS.md) lists the original datasets and pre-trained checkpoints. The source datasets contain potentially offensive and stereotypical content. No additional screening for personally identifiable information or anonymisation was performed. See [DATA.md](DATA.md) for data handling and access.
 
 ## Licence
 
-The original code, configurations and numerical results are released under the Apache-2.0 licence. Third-party resources remain subject to their respective licences and access conditions.
-
-## Citation
-
-<!-- Bibliographic details will be added following the anonymous review process.>
+The [Apache-2.0 licence](LICENSE) covers the original code, configurations and numerical results. Third-party resources retain their respective licences and access conditions.

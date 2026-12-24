@@ -61,7 +61,7 @@ The final analysis includes 17 encoder-only checkpoints. All model and tokeniser
 
 ## Created and released artefacts
 
-| Artefact | Intended release | Licence or conditions |
+| Artefact | Included in repository | Licence or conditions |
 |---|---|---|
 | Original experimental code (fine-tuning, metric evaluation and correlation analysis) | Included | Apache-2.0; see [LICENSE](LICENSE) |
 | Experimental configurations and documentation | Included | Repository licence for original material; third-party content remains subject to its original terms |

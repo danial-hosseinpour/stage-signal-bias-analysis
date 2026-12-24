@@ -459,13 +459,14 @@
   "outputs": {
     "magnitude": "results/metric_matrix_magnitude.csv",
     "primary": "results/correlation_results_primary.csv",
-    "sensitivity": "results/correlation_results_sensitivity_excluding_roberta_large.csv",
-    "comparison": "results/primary_vs_roberta_exclusion.csv",
+    "sensitivity": "../additional_analyses/sensitivity_analysis/correlation_results_sensitivity_excluding_roberta_large.csv",
+    "comparison": "../additional_analyses/sensitivity_analysis/primary_vs_roberta_exclusion.csv",
     "matrix": "results/spearman_correlation_matrix.csv",
     "metadata": "results/correlation_analysis_metadata.json",
     "report": "results/correlation_analysis_report.md",
     "heatmap_png": "figures/correlation_heatmap.png",
     "heatmap_pdf": "figures/correlation_heatmap.pdf",
-    "scatterplots": "figures/scatterplots"
+    "scatterplots": "figures/scatterplots",
+    "sensitivity_report": "../additional_analyses/sensitivity_analysis/sensitivity_report.md"
   }
 }

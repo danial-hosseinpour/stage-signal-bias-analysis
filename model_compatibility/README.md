@@ -37,7 +37,7 @@ Technical eligibility and cross-model comparability are reported separately. Mul
 
 ## The study cohort
 
-The report's conservative cohort is the set of category-1 checkpoints that also pass MLM-head verification, support every metric requirement and need no weight surgery. It contains the 17 models listed, with their pinned commits, in `../fine_tuning/config/cohort.yaml`:
+The report's conservative cohort is the set of category-1 checkpoints that also pass MLM-head verification, support every metric requirement and need no modification of pre-trained weights. It contains the 17 models listed, with their pinned commits, in the [cohort configuration](../fine_tuning/config/cohort.yaml):
 
 bert-base-uncased, bert-base-cased, bert-large-uncased, bert-large-cased, roberta-base, roberta-large, xlm-roberta-base, albert-base-v2, distilbert-base-uncased, distilbert-base-cased, distilroberta-base, bert-base-multilingual-cased, electra-base-generator, mpnet-base, modernbert-base, modernbert-large, bigbird-roberta-base.
 
