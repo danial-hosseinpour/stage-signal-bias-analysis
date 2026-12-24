@@ -34,4 +34,3 @@ Both scripts use the Python standard library only.
 | `classification_report.csv` | Confusion counts, accuracy, balanced accuracy and per-class and averaged precision, recall and F1 for every model, split (dev, test) and threshold (tau*, 0.5). |
 | `correlation_p_adjusted.csv` | The 51 correlation pairs with raw permutation p over the 51 pairs. |
 
-† RoBERTa-large was fine-tuned at peak learning rate 1e-5 instead of 2e-5.
