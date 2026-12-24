@@ -89,4 +89,4 @@ The original code, configurations and numerical results are released under the A
 
 ## Citation
 
-% Bibliographic details will be added following the anonymous review process.
+!-- Bibliographic details will be added following the anonymous review process.
