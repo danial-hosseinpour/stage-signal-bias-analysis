@@ -22,4 +22,4 @@ Use the same runs directory as the cohort runner. Consolidation requires the pri
 |---|---|
 | `results_wide.csv` | One row per model, every measurement at full precision. Input to the correlation analysis. |
 | `results_long.csv` | The same measurements, one row per value (model, source, stage, metric, value). |
-| `results_tables.md` | Main tables, rounded for reading: classification, gender fairness gaps, CEAT before and after fine-tuning, StereoSet. |
+| `results_tables.md` | Main tables, rounded for reading: classification, performance disparities between male- and female-mention subgroups, CEAT before and after fine-tuning, StereoSet. |

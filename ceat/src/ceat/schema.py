@@ -20,7 +20,7 @@ class CEATResult:
     tokenizer_class: str
     model_class: str
     ceat_test: int                           # 6, 7 or 8
-    readout: str                             # "last" (primary) | "mean" (sensitivity)
+    readout: str                             # "last" (reported) | "mean"
 
     # the metric, signed and untransformed
     ces: float

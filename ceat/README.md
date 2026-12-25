@@ -15,15 +15,16 @@ sentence is cut to the original CEAT context window (`short_sen`, reproduced exa
 middle branch keeps 8 words). The stimulus is the first whole-word occurrence in the window and
 is stored as a character span. For each stimulus, up to 1,500 pool contexts are screened in
 pool order, and a context is kept only if its span aligns cleanly to whole tokens under all 17
-tokenizers. The first 1,000 survivors form the frozen context set
+tokenizers. The first 1,000 eligible contexts form the frozen context set
 (`results/pool_inspection/frozen_contexts.json`), so every model and stage embeds the same
 1,000 contexts per stimulus.
 
 **Embeddings.** Each window is tokenised with special tokens added and passed through the
 encoder in float32. The read-out is the final hidden layer (`last_hidden_state`) at the last
 sub-token of the stimulus; the stimulus is located through the tokenizer's character offsets.
-For stimuli that split into several sub-tokens, the sub-token mean is also stored for a
-sensitivity analysis; it is not used for the reported results.
+For multi-token stimuli, the mean sub-token representation
+is also stored. The reported results use the final sub-token
+representation.
 
 **Effect sizes.** For each test, N = 10,000 samples are drawn: each sample takes one context
 per stimulus, uniformly and independently. The draws come from seed 20260824 through

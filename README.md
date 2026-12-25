@@ -68,7 +68,9 @@ Reproducing the full experiment requires the original datasets, pre-trained chec
 | [Report](correlation_analysis/results/correlation_analysis_report.md) and [metadata](correlation_analysis/results/correlation_analysis_metadata.json) | Statistical settings, results, checksums and warnings |
 | [Heatmap PDF](correlation_analysis/figures/correlation_heatmap.pdf) and [PNG](correlation_analysis/figures/correlation_heatmap.png) | Descriptive 12 × 12 matrix |
 
-This distribution covers the manuscript’s 17-model analysis and retains the underlying experimental measurements. The complete research version, including analyses outside the manuscript, is preserved in the local research archive dated 24 December 2026 (Git revision `519fe4fea5bff71808f05ba8591552abed9a0846`).
+This repository contains the implementation and experimental
+measurements supporting the 17-model analysis reported in the
+manuscript.
 
 ## Data and model availability
 

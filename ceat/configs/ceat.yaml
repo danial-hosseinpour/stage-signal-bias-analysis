@@ -24,8 +24,8 @@ tests: [6, 7, 8]
 
 # Fixed in the code, listed here for reference only (not read):
 #   layer:          final hidden layer, read as last_hidden_state (== hidden_states[-1])
-#   readout:        last sub-token of the stimulus; the sub-token mean is stored only for
-#                   stimuli that split, for a sensitivity analysis
+#   readout:        final sub-token representation for reported results
+#                   mean representation also stored for multi-token stimuli
 #   special tokens: added
 #   context window: short_sen of the original CEAT, reproduced exactly
 #   occurrence:     first whole-word occurrence, stored as a character span

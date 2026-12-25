@@ -4,10 +4,9 @@ Architecture-neutral: `AutoTokenizer` / `AutoModel`, `output_hidden_states`, and
 hidden layer read as `last_hidden_state`. No model class is named anywhere. A checkpoint that
 fails the load checks raises an error.
 
-Read-out: the primary vector is the stimulus's last sub-token, as in the original CEAT. The
-mean over the stimulus's sub-tokens is also stored for any stimulus that ever splits, for a
-sensitivity analysis. For a single-token stimulus the two are identical, so nothing extra is
-stored.
+The reported results use the final sub-token representation, as in the original CEAT.
+For multi-token stimuli, the mean sub-token representation is also stored. For a single-token
+stimulus the two are identical, so nothing extra is stored.
 """
 from __future__ import annotations
 
